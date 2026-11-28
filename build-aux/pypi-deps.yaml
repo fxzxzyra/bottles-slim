@@ -1,6 +1,9 @@
 # Python 3.14 / x86_64 dependencies and offline build backends.
 name: python3-package-installation
 buildsystem: simple
+cleanup:
+- /bin
+- /lib/python*/site-packages/*/include
 build-commands:
 - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
   --prefix=${FLATPAK_DEST} --no-build-isolation PyYAML pycurl chardet requests

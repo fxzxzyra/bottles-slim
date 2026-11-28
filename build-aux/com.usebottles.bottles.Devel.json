@@ -53,6 +53,11 @@
     "/share/gir-1.0",
     "/share/man",
     "/share/pkgconfig",
+    "/lib/cmake",
+    "/share/aclocal",
+    "/share/gtk-doc",
+    "/share/info",
+    "/share/vala",
     "*.la",
     "*.a"
   ],
@@ -105,6 +110,9 @@
             "/lib/cmake"
           ]
         }
+      ],
+      "cleanup": [
+        "/bin"
       ]
     },
     "pypi-deps.yaml",
@@ -191,7 +199,9 @@
         }
       ],
       "cleanup": [
-        "/bin/*-config"
+        "/bin/*-config",
+        "/share/applications",
+        "/share/icons"
       ]
     },
     {
