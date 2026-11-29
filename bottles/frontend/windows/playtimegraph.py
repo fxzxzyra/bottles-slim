@@ -128,8 +128,7 @@ class PlaytimeGraphDialog(Adw.Window):
         if not self.bottle_id or not self.program_id:
             return
 
-        dialog = Adw.MessageDialog(
-            transient_for=self,
+        dialog = Adw.AlertDialog(
             heading=_("Reset Usage Time Statistics?"),
             body=_(
                 'This will permanently delete all usage time data for "{}". '
@@ -142,9 +141,9 @@ class PlaytimeGraphDialog(Adw.Window):
         dialog.set_default_response("cancel")
         dialog.set_close_response("cancel")
         dialog.connect("response", self.__on_reset_confirmed)
-        dialog.present()
+        dialog.present(self)
 
-    def __on_reset_confirmed(self, _dialog: Adw.MessageDialog, response: str) -> None:
+    def __on_reset_confirmed(self, _dialog: Adw.AlertDialog, response: str) -> None:
         """Handle confirmation of the reset action."""
         if response != "reset":
             return
@@ -196,15 +195,14 @@ class PlaytimeGraphDialog(Adw.Window):
         else:
             body = _("Something went wrong while resetting the statistics.")
 
-        dialog = Adw.MessageDialog(
-            transient_for=self,
+        dialog = Adw.AlertDialog(
             heading=_("Could Not Reset Usage Time Statistics"),
             body=body,
         )
         dialog.add_response("ok", _("OK"))
         dialog.set_default_response("ok")
         dialog.set_close_response("ok")
-        dialog.present()
+        dialog.present(self)
 
     def __load_data(self) -> None:
         """Load and display usage time data from the database."""

@@ -20,17 +20,17 @@ msgid "\"{0}\" added"
 msgstr "„{0}“ е добавена"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:904
+#: bottles/frontend/widgets/program.py:905
 msgid "\"{0}\" added to your Steam library"
 msgstr "„{0}“ е добавена към Вашата библиотека в „Steam“"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:836
+#: bottles/frontend/widgets/program.py:837
 msgid "\"{0}\" added to your library"
 msgstr "„{0}“ е добавена към Вашата библиотека"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:379
+#: bottles/frontend/widgets/program.py:378
 msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for missing dependencies, packers or known threats?"
 msgstr "„{0}“ затвори веднага след стартиране. Да го сканирате с Eagle, за да проверите за липсващи зависимости, пакети или известни заплахи?"
 
@@ -40,7 +40,7 @@ msgid "\"{0}\" failed to install"
 msgstr "Инсталирането на „{0}“ е неуспешно"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:524
+#: bottles/frontend/widgets/program.py:522
 msgid "\"{0}\" hidden"
 msgstr "„{0}“ е скрита"
 
@@ -50,12 +50,12 @@ msgid "\"{0}\" installed"
 msgstr "„{0}“ е инсталирана"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:457
+#: bottles/frontend/widgets/program.py:455
 msgid "\"{0}\" matches patterns associated with malware ({1}). Bottles strongly advises against running it."
 msgstr "„{0}“ съответства на модели, свързани със зловреден софтуер ({1}). Bottles силно препоръчва да не го стартирате."
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:559
+#: bottles/frontend/widgets/program.py:557
 msgid "\"{0}\" removed"
 msgstr "„{0}“ е премахната"
 
@@ -65,17 +65,17 @@ msgid "\"{0}\" removed from the library."
 msgstr "„{0}“ премахнат от библиотеката."
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:886
+#: bottles/frontend/widgets/program.py:887
 msgid "\"{0}\" removed from your library"
 msgstr "„{0}“ премахнат от вашата библиотека"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:594
+#: bottles/frontend/widgets/program.py:592
 msgid "\"{0}\" renamed to \"{1}\""
 msgstr "„{0}“ е преименувана на „{1}“"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:526
+#: bottles/frontend/widgets/program.py:524
 msgid "\"{0}\" showed"
 msgstr "„{0}“ е показана"
 
@@ -95,7 +95,7 @@ msgid "%s Available"
 msgstr "%s наличен"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:747
+#: bottles/frontend/views/preferences.py:745
 msgid "%s template"
 msgstr "Шаблон %s"
 
@@ -111,7 +111,7 @@ msgstr "0%"
 msgid "00:00"
 msgstr "00:00"
 
-#: bottles/frontend/windows/playtimegraph.py:373 bottles/frontend/windows/playtimegraph.py:368
+#: bottles/frontend/windows/playtimegraph.py:371 bottles/frontend/windows/playtimegraph.py:366
 msgid "0h 0m"
 msgstr "0 ч. 0 мин"
 
@@ -119,7 +119,7 @@ msgstr "0 ч. 0 мин"
 msgid "64-bit is recommended for most users"
 msgstr "64-bit се препоръчва за повечето потребители"
 
-#: bottles/frontend/windows/playtimegraph.py:451
+#: bottles/frontend/windows/playtimegraph.py:449
 msgid "<1m"
 msgstr "<1m"
 
@@ -177,7 +177,7 @@ msgstr "Активен за {0}"
 msgid "Add"
 msgstr "Добавяне"
 
-#: bottles/frontend/ui/program-entry.blp:57 bottles/frontend/widgets/program.py:709
+#: bottles/frontend/ui/program-entry.blp:57 bottles/frontend/widgets/program.py:707
 msgid "Add Desktop Entry"
 msgstr "Добавяне на пряк път на работния плот"
 
@@ -206,7 +206,7 @@ msgstr "Добавяне и стартиране на програма"
 msgid "Add launch argument {argument} (community evidence x{evidence})"
 msgstr "Добавете аргумент за стартиране {argument} (доказателство на общността x{evidence})"
 
-#: bottles/frontend/ui/program-entry.blp:53 bottles/frontend/widgets/program.py:896
+#: bottles/frontend/ui/program-entry.blp:53 bottles/frontend/widgets/program.py:897
 msgid "Add to Library"
 msgstr "Добавяне към библиотеката"
 
@@ -266,7 +266,7 @@ msgstr "Всички съобщения"
 msgid "All prefix templates"
 msgstr "Всички префиксни шаблони"
 
-#: bottles/frontend/windows/envvars.py:268
+#: bottles/frontend/windows/envvars.py:240
 msgid "All system environment variables will be inherited"
 msgstr "Всички променливи на системната среда ще бъдат наследени"
 
@@ -274,7 +274,7 @@ msgstr "Всички променливи на системната среда �
 msgid "All triggers"
 msgstr "Всички тригери"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155 bottles/frontend/windows/generic.py:24
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
 msgid "An error has occurred."
 msgstr "Възникна грешка."
 
@@ -287,7 +287,7 @@ msgstr "Възникна грешка при създаването на мом�
 msgid "An installation error occurred. Restart Bottles to read the Crash Report or run it via terminal to read the output."
 msgstr "Възникна грешка по време на инсталацията. Рестартирайте „Bottles“, за да прочетете доклада за срив или го изпълнете чрез терминала."
 
-#: bottles/frontend/views/bottle_details.py:721
+#: bottles/frontend/views/bottle_details.py:720
 msgid "Analyse"
 msgstr "Анализирайте"
 
@@ -369,16 +369,16 @@ msgstr "Прилагане на средата: {0}…"
 msgid "Architecture"
 msgstr "Архитектура"
 
-#: bottles/frontend/views/bottle_details.py:953
+#: bottles/frontend/views/bottle_details.py:942
 msgid "Are you sure you want to force stop all processes?"
 msgstr "Искате ли да спрете принудително всички процеси?"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:853
+#: bottles/frontend/views/bottle_details.py:849
 msgid "Are you sure you want to permanently delete \"{}\"?"
 msgstr "Искате ли да изтриете завинаги „{}“?"
 
-#: bottles/frontend/widgets/state.py:121
+#: bottles/frontend/widgets/state.py:119
 msgid "Are you sure you want to restore this state?"
 msgstr "Сигурни ли сте, че искате да възстановите това състояние?"
 
@@ -420,7 +420,7 @@ msgstr "Средно: 0h 0m"
 msgid "Backing up {0}"
 msgstr "Архивиране на {0}"
 
-#: bottles/frontend/views/bottle_details.py:747
+#: bottles/frontend/views/bottle_details.py:746
 msgid "Backup"
 msgstr "Резервно копие"
 
@@ -429,17 +429,17 @@ msgid "Backup Folder"
 msgstr "Архивна папка"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:753
+#: bottles/frontend/views/bottle_details.py:752
 msgid "Backup cancelled for \"{0}\""
 msgstr "Архивирането е отменено за „{0}“"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:758
+#: bottles/frontend/views/bottle_details.py:757
 msgid "Backup created for \"{0}\""
 msgstr "Създадено е резервно копие на „{0}“"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:762
+#: bottles/frontend/views/bottle_details.py:761
 msgid "Backup failed for \"{0}\""
 msgstr "Неуспешно създаване на резервно копие на „{0}“"
 
@@ -460,7 +460,7 @@ msgstr "Резервни копия"
 msgid "Backups to Keep"
 msgstr "Резервни копия за съхранение"
 
-#: bottles/frontend/views/bottle_details.py:685
+#: bottles/frontend/views/bottle_details.py:684
 msgid "Be Aware of Sandbox"
 msgstr "Внимавайте с пясъчника"
 
@@ -498,7 +498,7 @@ msgstr "„Bottles“ претърпя срив. Моля, попълнете д
 msgid "Bottles has a whole new Versioning System that is not backwards compatible.\n\nTo continue using versioning we need to re-initialize the container repository. This will not delete data from your container but will delete all existing snapshots and create a new one.\n\nIf you need to go back to a previous snapshot before continuing, close this window and restore the snapshot, then reopen the container to show this window again.\n\nThe old system will be discontinued in one of the next releases."
 msgstr "„Bottles“ вече има нова система за версии, която няма обратна съвместимост.\n\nТрябва да инициализираме повторно хранилището на средата на Wine. Това действие ще запази данните на Вашата среда на Wine и ще създаде нова моментна снимка, но ще изтрие всички съществуващи моментни снимки.\n\nАко имате нужда от предишна моментна снимка на средата на Wine, затворете този прозорец, възстановете моментната снимка и отворете средата на Wine за повторно показване на прозореца.\n\nСтарата система за версии ще бъде премахната в близко бъдеще."
 
-#: bottles/frontend/views/bottle_details.py:686
+#: bottles/frontend/views/bottle_details.py:685
 msgid "Bottles is running in a sandbox, a restricted permission environment needed to keep you safe. If the program won't run, consider moving inside the container (3 dots icon on the top), then launch from there."
 msgstr "„Bottles“ се изпълнява в пясъчник (изолирана среда). Ако програмата не се изпълнява, отворете средата на Wine (иконата с 3 точки) и опитайте отново."
 
@@ -510,11 +510,11 @@ msgstr "„Bottles“ се изпълнява в офлайн режим, так
 msgid "Bottles is running in offline mode, so dependencies are not available."
 msgstr "„Bottles“ се изпълнява в офлайн режим, така че зависимостите не са налични."
 
-#: bottles/frontend/utils/flatpak.py:68
+#: bottles/frontend/utils/flatpak.py:67
 msgid "Bottles needs direct Flatpak access to this folder for reliable container storage. Grant access, restart Bottles, then select the folder again."
 msgstr "Bottles се нуждае от директен Flatpak достъп до тази папка за надеждно съхранение на среда на Wine. Предоставете достъп, рестартирайте Bottles, след което изберете папката отново."
 
-#: bottles/frontend/views/preferences.py:362
+#: bottles/frontend/views/preferences.py:360
 msgid "Bottles needs to be relaunched to use the updated repositories.\n\nBe sure to close every program launched from Bottles before relaunching Bottles, as not doing so can cause data loss, corruption and programs to malfunction."
 msgstr "Bottles трябва да се рестартира, за да използва актуализираните хранилища.\n\nНе забравяйте да затворите всяка програма, стартирана от Bottles, преди да рестартирате Bottles, тъй като ако не го направите, това може да доведе до загуба на данни, повреда и неизправност на програмите."
 
@@ -595,12 +595,12 @@ msgid "Cache work directory"
 msgstr "Кеш работна директория"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:759
+#: bottles/frontend/views/preferences.py:757
 msgid "Cached prefix for the %s environment"
 msgstr "Кеширан префикс за средата %s"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:754
+#: bottles/frontend/views/preferences.py:752
 msgid "Cached prefix for the %s environment, created on %s"
 msgstr "Кеширан префикс за средата %s, създаден на %s"
 
@@ -616,15 +616,15 @@ msgstr "Изчислява се..."
 msgid "Calculating…"
 msgstr "Изчислява се..."
 
-#: bottles/frontend/utils/sandbox_guard.py:148
+#: bottles/frontend/utils/sandbox_guard.py:146
 msgid "Can't reach this program in the sandbox"
 msgstr "Не мога да достигна тази програма в пясъчника"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:75 bottles/frontend/utils/sandbox_guard.py:171 bottles/frontend/views/preferences.py:580 bottles/frontend/windows/playtimegraph.py:139
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "Отказ"
 
-#: bottles/frontend/views/new_bottle_dialog.py:441
+#: bottles/frontend/views/new_bottle_dialog.py:439
 msgid "Cancel Container Creation?"
 msgstr "Отмяна на създаването на среда на Wine?"
 
@@ -636,11 +636,11 @@ msgstr "Отмяна на задачата"
 msgid "Cancellation requested. Stopping after the current step…"
 msgstr "Поискано анулиране. Спиране след текущата стъпка..."
 
-#: bottles/frontend/views/new_bottle_dialog.py:473
+#: bottles/frontend/views/new_bottle_dialog.py:471
 msgid "Cancellation requested. Waiting for current step to finish before cleaning up…"
 msgstr "Поискано анулиране. Изчаква се текущата стъпка да завърши преди почистване..."
 
-#: bottles/frontend/views/new_bottle_dialog.py:442
+#: bottles/frontend/views/new_bottle_dialog.py:440
 msgid "Cancelling now will stop the setup once the current step finishes and remove any files created so far."
 msgstr "Отмяната сега ще спре настройката, след като текущата стъпка приключи, и ще премахне всички създадени досега файлове."
 
@@ -648,7 +648,7 @@ msgstr "Отмяната сега ще спре настройката, след
 msgid "Cancelling..."
 msgstr "Отменя се..."
 
-#: bottles/frontend/views/new_bottle_dialog.py:462 bottles/frontend/views/new_bottle_dialog.py:465 bottles/frontend/widgets/component.py:279 bottles/frontend/windows/winebridgeupdate.py:102
+#: bottles/frontend/views/new_bottle_dialog.py:460 bottles/frontend/views/new_bottle_dialog.py:463 bottles/frontend/widgets/component.py:279 bottles/frontend/windows/winebridgeupdate.py:102
 msgid "Cancelling…"
 msgstr "Отменя се..."
 
@@ -813,7 +813,7 @@ msgstr "Изчистване на DLL пътя"
 msgid "Clear Selection"
 msgstr "Изчистване на селекцията"
 
-#: bottles/frontend/views/preferences.py:789
+#: bottles/frontend/views/preferences.py:787
 msgid "Clearing the temp cache removes downloaded archives and extracted files, so future installs may take longer."
 msgstr "Изчистването на временния кеш премахва изтеглените архиви и извлечените файлове, така че бъдещите инсталации може да отнемат повече време."
 
@@ -1011,15 +1011,15 @@ msgstr "Контролирайте кои променливи от вашата
 msgid "Copied to clipboard"
 msgstr "Копирано в клипборда"
 
-#: bottles/frontend/utils/sandbox_guard.py:163
+#: bottles/frontend/utils/sandbox_guard.py:161
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "Копира файла във временна папка в средата на Wine. Файловете, съхранявани до него, не са включени, така че може да не работи напълно."
 
-#: bottles/frontend/utils/flatpak.py:92 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:730
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "Команда за копиране"
 
-#: bottles/frontend/utils/sandbox_guard.py:162
+#: bottles/frontend/utils/sandbox_guard.py:160
 msgid "Copy into the container and keep the sandbox"
 msgstr "Копирайте в средата на Wine и запазете пясъчника"
 
@@ -1027,7 +1027,7 @@ msgstr "Копирайте в средата на Wine и запазете пя�
 msgid "Copy only the selected save data instead of creating a snapshot of the whole container."
 msgstr "Копирайте само избраните данни за запис, вместо да създавате моментна снимка на цялата среда на Wine."
 
-#: bottles/frontend/windows/generic.py:90 bottles/frontend/windows/generic.py:135 bottles/frontend/windows/generic.py:180
+#: bottles/frontend/windows/generic.py:72 bottles/frontend/windows/generic.py:117 bottles/frontend/windows/generic.py:162
 msgid "Copy to clipboard"
 msgstr "Копиране в клипборда"
 
@@ -1035,7 +1035,7 @@ msgstr "Копиране в клипборда"
 msgid "Copying files…"
 msgstr "Копиране на файлове..."
 
-#: bottles/frontend/utils/sandbox_guard.py:63
+#: bottles/frontend/utils/sandbox_guard.py:62
 msgid "Copying into the container"
 msgstr "Копиране в средата на Wine"
 
@@ -1044,12 +1044,12 @@ msgstr "Копиране в средата на Wine"
 msgid "Copyright © 2017 {developer_name}"
 msgstr "Авторско право © 2017 {developer_name}"
 
-#: bottles/frontend/windows/playtimegraph.py:201
+#: bottles/frontend/windows/playtimegraph.py:199
 msgid "Could Not Reset Usage Time Statistics"
 msgstr "Не може да се нулира статистиката за времето на използване"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:572
+#: bottles/frontend/widgets/program.py:570
 msgid "Could not access the desktop entry for \"{0}\""
 msgstr "Няма достъп до записа на работния плот за „{0}“"
 
@@ -1061,12 +1061,12 @@ msgstr "Не може да се анализира този файл."
 msgid "Could not change the synchronization mode."
 msgstr "Не може да се промени режимът на синхронизиране."
 
-#: bottles/frontend/utils/sandbox_guard.py:116
+#: bottles/frontend/utils/sandbox_guard.py:115
 msgid "Could not copy the file into the container."
 msgstr "Файлът не можа да се копира в средата на Wine."
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:643
+#: bottles/frontend/widgets/program.py:641
 msgid "Could not create a Desktop Entry for \"{0}\""
 msgstr "Не може да се създаде запис на работния плот за „{0}“"
 
@@ -1083,12 +1083,12 @@ msgstr "Инсталационната програма не можа да се 
 msgid "Could not read the DPI scaling mode."
 msgstr "Не може да се прочете режимът на мащабиране на DPI."
 
-#: bottles/frontend/views/bottle_details.py:837
+#: bottles/frontend/views/bottle_details.py:834
 msgid "Could not remove the container."
 msgstr "Не може да се премахне средата на Wine."
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:547 bottles/frontend/widgets/program.py:676
+#: bottles/frontend/widgets/program.py:545 bottles/frontend/widgets/program.py:674
 msgid "Could not remove the desktop entry for \"{0}\""
 msgstr "Не може да се премахне записът на работния плот за „{0}“"
 
@@ -1106,12 +1106,12 @@ msgid "Could not update Wine HIDRAW preferences"
 msgstr "Не може да се актуализират предпочитанията за Wine HIDRAW"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:807
+#: bottles/frontend/widgets/program.py:808
 msgid "Could not update file associations for \"{0}\""
 msgstr "Не можаха да се актуализират файловите асоциации за „{0}“"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:610
+#: bottles/frontend/widgets/program.py:608
 msgid "Could not update the desktop entry for \"{0}\""
 msgstr "Не можа да се актуализира записът на работния плот за „{0}“"
 
@@ -1265,12 +1265,12 @@ msgstr "DXVK"
 msgid "DXVK NVAPI"
 msgstr "DXVK с NVAPI"
 
-#: bottles/frontend/windows/playtimegraph.py:265
+#: bottles/frontend/windows/playtimegraph.py:263
 msgid "Daily"
 msgstr "Ежедневно"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:253
+#: bottles/frontend/windows/playtimegraph.py:251
 msgid "Daily Average: {}"
 msgstr "Средна дневна стойност: {}"
 
@@ -1350,20 +1350,20 @@ msgstr "Изтриване на клон"
 msgid "Delete Container…"
 msgstr "Изтриване на средата на Wine…"
 
-#: bottles/frontend/views/preferences.py:777
+#: bottles/frontend/views/preferences.py:775
 msgid "Delete all caches?"
 msgstr "Изтриване на всички кешове?"
 
-#: bottles/frontend/views/preferences.py:799
+#: bottles/frontend/views/preferences.py:797
 msgid "Delete all prefix templates?"
 msgstr "Изтриване на всички шаблони на префикс?"
 
-#: bottles/frontend/views/preferences.py:788
+#: bottles/frontend/views/preferences.py:786
 msgid "Delete temp cache?"
 msgstr "Изтриване на временния кеш?"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:810
+#: bottles/frontend/views/preferences.py:808
 msgid "Delete the %s template?"
 msgstr "Изтриване на шаблона %s?"
 
@@ -1416,21 +1416,21 @@ msgstr "Наименование на зависимостта"
 msgid "Description"
 msgstr "Описание"
 
-#: bottles/frontend/widgets/program.py:766
+#: bottles/frontend/widgets/program.py:767
 msgid "Desktop Entry Could Not Be Created"
 msgstr "Записът за настолен компютър не може да бъде създаден"
 
-#: bottles/frontend/widgets/program.py:752
+#: bottles/frontend/widgets/program.py:753
 msgid "Desktop Entry Created Manually"
 msgstr "Запис за настолен компютър, създаден ръчно"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:650
+#: bottles/frontend/widgets/program.py:648
 msgid "Desktop Entry created for \"{0}\""
 msgstr "Създаден е пряк път на работния плот за „{0}“"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:684
+#: bottles/frontend/widgets/program.py:682
 msgid "Desktop Entry removed for \"{0}\""
 msgstr "Премахнат запис за настолен компютър за „{0}“"
 
@@ -1446,11 +1446,11 @@ msgstr "Подробности"
 msgid "Detect Crashes"
 msgstr "Откриване на сривове"
 
-#: bottles/frontend/widgets/program.py:378
+#: bottles/frontend/widgets/program.py:377
 msgid "Did the app close unexpectedly?"
 msgstr "Приложението затвори ли се неочаквано?"
 
-#: bottles/frontend/views/preferences.py:573
+#: bottles/frontend/views/preferences.py:571
 msgid "Directory"
 msgstr "Директория"
 
@@ -1503,7 +1503,7 @@ msgstr "Настройките на екрана са обновени"
 msgid "Display unstable versions of components and installers."
 msgstr "Показване на нестабилни версии на компоненти и инсталатори."
 
-#: bottles/frontend/widgets/program.py:462
+#: bottles/frontend/widgets/program.py:460
 msgid "Do Not Run"
 msgstr "Не стартирайте"
 
@@ -1638,11 +1638,11 @@ msgstr "Откриване на ръбове"
 msgid "Edit"
 msgstr "Редактиране"
 
-#: bottles/frontend/views/preferences.py:570
+#: bottles/frontend/views/preferences.py:568
 msgid "Edit Runner"
 msgstr "Редактиране на Стартираща програма"
 
-#: bottles/frontend/views/preferences.py:640 bottles/frontend/views/preferences.py:654
+#: bottles/frontend/views/preferences.py:638 bottles/frontend/views/preferences.py:652
 msgid "Edit Runner Registration"
 msgstr "Редактиране на Стартираща програма Регистрация"
 
@@ -1781,7 +1781,7 @@ msgstr "Експерименти"
 msgid "Explorer"
 msgstr "Търсачка"
 
-#: bottles/frontend/views/bottle_details.py:743
+#: bottles/frontend/views/bottle_details.py:742
 msgid "Export"
 msgstr "Експортиране"
 
@@ -1894,7 +1894,7 @@ msgid "File Extensions"
 msgstr "Разширения на файлове"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:800
+#: bottles/frontend/widgets/program.py:801
 msgid "File associations updated for \"{0}\""
 msgstr "Актуализирани файлови асоциации за „{0}“"
 
@@ -1934,7 +1934,7 @@ msgstr "Полетни контролери (HIDRAW)"
 msgid "Flow Scale"
 msgstr "Скала на потока"
 
-#: bottles/frontend/utils/flatpak.py:67
+#: bottles/frontend/utils/flatpak.py:66
 msgid "Folder Access Required"
 msgstr "Изисква се достъп до папка"
 
@@ -1954,7 +1954,7 @@ msgstr "Принудително спиране на всички процеси
 msgid "Force Stop all Processes (Native method)"
 msgstr "Принудително спиране на всички процеси (Собствен метод)"
 
-#: bottles/frontend/views/bottle_details.py:957
+#: bottles/frontend/views/bottle_details.py:946
 msgid "Force _Stop"
 msgstr "_Принудително спиране"
 
@@ -2030,7 +2030,7 @@ msgstr "Gamescope"
 msgid "Gamescope Settings"
 msgstr "Настройки на „Gamescope“"
 
-#: bottles/frontend/utils/common.py:40 bottles/frontend/views/preferences.py:763
+#: bottles/frontend/utils/common.py:40 bottles/frontend/views/preferences.py:761
 msgid "Gaming"
 msgstr "Игри"
 
@@ -2058,7 +2058,7 @@ msgstr "Назад"
 msgid "Got It"
 msgstr "Разбрах"
 
-#: bottles/frontend/views/preferences.py:597
+#: bottles/frontend/views/preferences.py:595
 msgid "Grant Bottles direct access to the runner directory, then select it again."
 msgstr "Предоставете на Bottles директен достъп до директорията за изпълнение, след което го изберете отново."
 
@@ -2103,7 +2103,7 @@ msgid "High Dynamic Range"
 msgstr "Висок динамичен обхват"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:266
+#: bottles/frontend/windows/playtimegraph.py:264
 msgid "Hourly Average: {}"
 msgstr "Средно на час: {}"
 
@@ -2622,7 +2622,7 @@ msgstr "Минимална версия на операционната сист
 msgid "Miscellaneous"
 msgstr "Разни"
 
-#: bottles/frontend/views/bottle_details.py:876
+#: bottles/frontend/views/bottle_details.py:868
 msgid "Missing Runner"
 msgstr "Липсваща стартираща програма"
 
@@ -2631,7 +2631,7 @@ msgid "Monitor Performance"
 msgstr "Наблюдение на производителността"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:277
+#: bottles/frontend/windows/playtimegraph.py:275
 msgid "Monthly Average: {}"
 msgstr "Средна месечна стойност: {}"
 
@@ -2656,7 +2656,7 @@ msgid "Move to Top"
 msgstr "Преместване най-горе"
 
 #, python-brace-format
-#: bottles/frontend/utils/sandbox_guard.py:64
+#: bottles/frontend/utils/sandbox_guard.py:63
 msgid "Moving “{0}” into a temporary folder inside the container so the dedicated sandbox can reach it. Files stored next to it are not included, so the program may not work fully."
 msgstr "Преместване на „{0}“ във временна папка в средата на Wine, така че специалната пясъчна среда да може да я достигне. Файловете, съхранявани до него, не са включени, така че програмата може да не работи напълно."
 
@@ -2680,7 +2680,7 @@ msgstr "NTSync"
 msgid "NVAPI"
 msgstr "NVAPI"
 
-#: bottles/frontend/ui/details-preferences.blp:7 bottles/frontend/ui/dialog-duplicate.blp:40 bottles/frontend/ui/dialog-registry-rules.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:45 bottles/frontend/views/preferences.py:572
+#: bottles/frontend/ui/details-preferences.blp:7 bottles/frontend/ui/dialog-duplicate.blp:40 bottles/frontend/ui/dialog-registry-rules.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:45 bottles/frontend/views/preferences.py:570
 msgid "Name"
 msgstr "Наименование"
 
@@ -2700,7 +2700,7 @@ msgstr "Оригинални и вградени"
 msgid "Needs Administrator"
 msgstr "Има нужда от администратор"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:318 bottles/frontend/utils/playtime.py:491 bottles/frontend/windows/playtimegraph.py:375 bottles/frontend/windows/playtimegraph.py:370
+#: bottles/frontend/ui/dialog-playtime-graph.blp:318 bottles/frontend/utils/playtime.py:491 bottles/frontend/windows/playtimegraph.py:373 bottles/frontend/windows/playtimegraph.py:368
 msgid "Never"
 msgstr "Никога"
 
@@ -2765,7 +2765,7 @@ msgstr "Няма избран DLL"
 msgid "No DXVK version available."
 msgstr "Няма налична версия DXVK."
 
-#: bottles/frontend/windows/playtimegraph.py:451
+#: bottles/frontend/windows/playtimegraph.py:449
 msgid "No Data"
 msgstr "Няма данни"
 
@@ -2813,7 +2813,7 @@ msgstr "Няма съвпадение на разузнаването на об�
 msgid "No description provided"
 msgstr "Няма предоставено описание"
 
-#: bottles/frontend/windows/envvars.py:209
+#: bottles/frontend/windows/envvars.py:181
 msgid "No environment variables defined"
 msgstr "Няма дефинирани променливи на средата"
 
@@ -2841,11 +2841,11 @@ msgstr "Няма посочено местоположение"
 msgid "No rules yet"
 msgstr "Все още няма правила"
 
-#: bottles/frontend/views/preferences.py:710
+#: bottles/frontend/views/preferences.py:708
 msgid "No templates cached yet."
 msgstr "Все още няма кеширани шаблони."
 
-#: bottles/frontend/ui/dialog-env-vars.blp:60 bottles/frontend/windows/envvars.py:263
+#: bottles/frontend/ui/dialog-env-vars.blp:60 bottles/frontend/windows/envvars.py:235
 msgid "No variables selected"
 msgstr "Няма избрани променливи"
 
@@ -2853,7 +2853,7 @@ msgstr "Няма избрани променливи"
 msgid "Norwegian"
 msgstr "норвежки"
 
-#: bottles/frontend/widgets/program.py:390
+#: bottles/frontend/widgets/program.py:389
 msgid "Not Now"
 msgstr "Не сега"
 
@@ -2886,7 +2886,7 @@ msgstr "Известия"
 msgid "OBS Game Capture"
 msgstr "Игрално прихващане от OBS"
 
-#: bottles/frontend/views/bottle_versioning.py:278 bottles/frontend/windows/playtimegraph.py:204
+#: bottles/frontend/views/bottle_versioning.py:277 bottles/frontend/windows/playtimegraph.py:202
 msgid "OK"
 msgstr "Добре"
 
@@ -2922,7 +2922,7 @@ msgstr "Наследява само променливите, изброени �
 msgid "Open Backup Folder"
 msgstr "Отворете папката за архивиране"
 
-#: bottles/frontend/utils/flatpak.py:101
+#: bottles/frontend/utils/flatpak.py:100
 msgid "Open Documentation"
 msgstr "Отворена документация"
 
@@ -3086,7 +3086,7 @@ msgstr "Скрипт за последващо изпълнение"
 msgid "Post-run Script Arguments"
 msgstr "Аргументи на скрипта след изпълнение"
 
-#: bottles/frontend/widgets/program.py:456
+#: bottles/frontend/widgets/program.py:454
 msgid "Potential threat detected"
 msgstr "Potential threat detected"
 
@@ -3262,7 +3262,7 @@ msgstr "Изход"
 msgid "Quit and reopen Bottles to apply changes."
 msgstr "Излезте и отворете отново Bottles, за да приложите промените."
 
-#: bottles/frontend/views/preferences.py:457
+#: bottles/frontend/views/preferences.py:455
 msgid "Quit and reopen Bottles to apply the language."
 msgstr "Излезте и отворете отново Bottles, за да приложите езика."
 
@@ -3302,7 +3302,7 @@ msgstr "Записва статистика за времето за възпр�
 msgid "Refresh"
 msgstr "Опресняване"
 
-#: bottles/frontend/ui/preferences.blp:293 bottles/frontend/views/preferences.py:570
+#: bottles/frontend/ui/preferences.blp:293 bottles/frontend/views/preferences.py:568
 msgid "Register Runner"
 msgstr "Регистриране на стартираща програма"
 
@@ -3358,7 +3358,7 @@ msgstr "Правилата на регистъра се съхраняват л�
 msgid "Reinstall"
 msgstr "Преинсталиране"
 
-#: bottles/frontend/views/preferences.py:361
+#: bottles/frontend/views/preferences.py:359
 msgid "Relaunch Bottles?"
 msgstr "Рестартиране на „Bottles“?"
 
@@ -3370,7 +3370,7 @@ msgstr "Тестова версия"
 msgid "Remove"
 msgstr "Премахване"
 
-#: bottles/frontend/widgets/program.py:709
+#: bottles/frontend/widgets/program.py:707
 msgid "Remove Desktop Entry"
 msgstr "Премахване на запис на работния плот"
 
@@ -3386,7 +3386,7 @@ msgstr "Премахнете всяко кеширано изтегляне и �
 msgid "Remove every cached prefix template. Bottles will rebuild them when a new container is created, which may take longer."
 msgstr "Премахнете всеки кеширан префикс шаблон. Bottles ще ги възстанови, когато бъде създадена нова среда на Wine, което може да отнеме повече време."
 
-#: bottles/frontend/ui/library-entry.blp:121 bottles/frontend/widgets/program.py:896
+#: bottles/frontend/ui/library-entry.blp:121 bottles/frontend/widgets/program.py:897
 msgid "Remove from Library"
 msgstr "Премахване от библиотеката"
 
@@ -3394,19 +3394,19 @@ msgstr "Премахване от библиотеката"
 msgid "Remove from List"
 msgstr "Премахване от списъка"
 
-#: bottles/frontend/views/preferences.py:644
+#: bottles/frontend/views/preferences.py:642
 msgid "Remove from list (keep files)"
 msgstr "Премахване от списъка (запазване на файлове)"
 
-#: bottles/frontend/views/bottle_details.py:854
+#: bottles/frontend/views/bottle_details.py:850
 msgid "Remove this container from your list, or permanently delete its directory and all files."
 msgstr "Премахнете тази среда на Wine от списъка си или изтрийте за постоянно нейната директория и всички файлове."
 
-#: bottles/frontend/views/preferences.py:800
+#: bottles/frontend/views/preferences.py:798
 msgid "Removing all prefix templates will slow down the next container creation while Bottles rebuilds them."
 msgstr "Премахването на всички префиксни шаблони ще забави следващото създаване на среда на Wine, докато Bottles ги възстановява."
 
-#: bottles/frontend/views/preferences.py:778
+#: bottles/frontend/views/preferences.py:776
 msgid "Removing every cache will make Bottles re-download resources and rebuild templates, which can take longer."
 msgstr "Премахването на всеки кеш ще накара Bottles да изтегли отново ресурси и да изгради отново шаблони, което може да отнеме повече време."
 
@@ -3459,7 +3459,7 @@ msgstr "Изисква инсталирането на „Steam“ за „Windo
 msgid "Requires Ubisoft Connect installed in the container."
 msgstr "Изисква инсталирането на „Ubisoft Connect“ в средата на Wine."
 
-#: bottles/frontend/ui/dialog-program-backups.blp:82 bottles/frontend/windows/playtimegraph.py:140
+#: bottles/frontend/ui/dialog-program-backups.blp:82 bottles/frontend/windows/playtimegraph.py:139
 msgid "Reset"
 msgstr "Нулиране"
 
@@ -3467,7 +3467,7 @@ msgstr "Нулиране"
 msgid "Reset Usage Time Statistics"
 msgstr "Нулирайте статистиката за времето на използване"
 
-#: bottles/frontend/windows/playtimegraph.py:133
+#: bottles/frontend/windows/playtimegraph.py:132
 msgid "Reset Usage Time Statistics?"
 msgstr "Нулиране на статистиката за времето на използване?"
 
@@ -3512,7 +3512,7 @@ msgstr "Възстановяване на състоянието {}…"
 msgid "Restoring state..."
 msgstr "Възстановява се състояние..."
 
-#: bottles/frontend/widgets/state.py:122
+#: bottles/frontend/widgets/state.py:120
 msgid "Restoring this state will overwrite the current configuration and cannot be undone."
 msgstr "Възстановяването на това състояние ще презапише текущата конфигурация и не може да бъде отменено."
 
@@ -3541,11 +3541,11 @@ msgstr "Подробности за правилото"
 msgid "Rule name"
 msgstr "Име на правилото"
 
-#: bottles/frontend/ui/dialog-run-args.blp:33 bottles/frontend/utils/sandbox_guard.py:172 bottles/frontend/views/bottle_details.py:669 bottles/frontend/views/list.py:151
+#: bottles/frontend/ui/dialog-run-args.blp:33 bottles/frontend/utils/sandbox_guard.py:170 bottles/frontend/views/bottle_details.py:669 bottles/frontend/views/list.py:151
 msgid "Run"
 msgstr "Изпълняване"
 
-#: bottles/frontend/widgets/program.py:463
+#: bottles/frontend/widgets/program.py:461
 msgid "Run Anyway"
 msgstr "Стартирайте въпреки това"
 
@@ -3590,11 +3590,11 @@ msgstr "Стартирайте веднъж"
 msgid "Run setup and programs in a restricted environment"
 msgstr "Стартирайте настройката и програмите в ограничена среда"
 
-#: bottles/frontend/utils/flatpak.py:76
+#: bottles/frontend/utils/flatpak.py:75
 msgid "Run this command on the host:"
 msgstr "Изпълнете тази команда на хоста:"
 
-#: bottles/frontend/utils/sandbox_guard.py:157
+#: bottles/frontend/utils/sandbox_guard.py:155
 msgid "Run without the dedicated sandbox"
 msgstr "Стартирайте без специалната пясъчна среда"
 
@@ -3621,7 +3621,7 @@ msgstr "Изпълнява се {0}..."
 msgid "Running {0}…"
 msgstr "Изпълнява се {0}..."
 
-#: bottles/frontend/utils/sandbox_guard.py:158
+#: bottles/frontend/utils/sandbox_guard.py:156
 msgid "Runs with the same access as Bottles, without the extra isolation."
 msgstr "Работи със същия достъп като Bottles, без допълнителна изолация."
 
@@ -3653,7 +3653,7 @@ msgstr "Прагът на СМИ посочва чувствителността
 msgid "Sandbox Settings"
 msgstr "Настройки на пясъчника"
 
-#: bottles/frontend/ui/dialog-display.blp:32 bottles/frontend/ui/dialog-gamescope.blp:31 bottles/frontend/ui/dialog-launch-options.blp:33 bottles/frontend/ui/dialog-lsfg-vk.blp:32 bottles/frontend/ui/dialog-mangohud.blp:32 bottles/frontend/ui/dialog-rename.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:34 bottles/frontend/ui/dialog-vmtouch.blp:31 bottles/frontend/views/preferences.py:581
+#: bottles/frontend/ui/dialog-display.blp:32 bottles/frontend/ui/dialog-gamescope.blp:31 bottles/frontend/ui/dialog-launch-options.blp:33 bottles/frontend/ui/dialog-lsfg-vk.blp:32 bottles/frontend/ui/dialog-mangohud.blp:32 bottles/frontend/ui/dialog-rename.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:34 bottles/frontend/ui/dialog-vmtouch.blp:31 bottles/frontend/views/preferences.py:579
 msgid "Save"
 msgstr "Запазване"
 
@@ -3677,7 +3677,7 @@ msgstr "Сканирайте файлове за заплахи"
 msgid "Scan executables for malware patterns before running them."
 msgstr "Сканирайте изпълнимите файлове за модели на зловреден софтуер, преди да ги стартирате."
 
-#: bottles/frontend/widgets/program.py:391
+#: bottles/frontend/widgets/program.py:390
 msgid "Scan with Eagle"
 msgstr "Сканиране с Eagle"
 
@@ -3749,7 +3749,7 @@ msgstr "Избиране на местоположение на дяла"
 msgid "Select Executable"
 msgstr "Избиране на изпълним файл"
 
-#: bottles/frontend/views/bottle_details.py:718
+#: bottles/frontend/views/bottle_details.py:717
 msgid "Select Executable for Eagle Analysis"
 msgstr "Изберете изпълним файл за анализ Eagle"
 
@@ -3781,7 +3781,7 @@ msgstr "Избор на скрипт преди стартиране"
 msgid "Select Resource File"
 msgstr "Избиране на файл с ресурси"
 
-#: bottles/frontend/views/preferences.py:575 bottles/frontend/views/preferences.py:602
+#: bottles/frontend/views/preferences.py:573 bottles/frontend/views/preferences.py:600
 msgid "Select Runner Directory"
 msgstr "Изберете Стартираща програма Directory"
 
@@ -3825,11 +3825,11 @@ msgstr "Изберете празна директория"
 msgid "Select files and folders within the container, not the container itself."
 msgstr "Изберете файлове и папки в средата на Wine, а не самата среда на Wine."
 
-#: bottles/frontend/views/bottle_details.py:745
+#: bottles/frontend/views/bottle_details.py:744
 msgid "Select the location where to save the backup archive"
 msgstr "Избиране на местоположението за запазване на резервното копие на архива"
 
-#: bottles/frontend/views/bottle_details.py:741
+#: bottles/frontend/views/bottle_details.py:740
 msgid "Select the location where to save the backup config"
 msgstr "Избиране на местоположението за запазване на резервното копие на конфигурацията"
 
@@ -4019,7 +4019,7 @@ msgstr "словашки"
 msgid "Slovenian"
 msgstr "словенски"
 
-#: bottles/frontend/views/bottle_versioning.py:275
+#: bottles/frontend/views/bottle_versioning.py:274
 msgid "Snapshot Failed"
 msgstr "Моментната снимка е неуспешна"
 
@@ -4039,7 +4039,7 @@ msgstr "Моментни снимки"
 msgid "Social and DRM"
 msgstr "Социални и DRM"
 
-#: bottles/frontend/views/preferences.py:764
+#: bottles/frontend/views/preferences.py:762
 msgid "Software"
 msgstr "Софтуер"
 
@@ -4051,7 +4051,7 @@ msgstr "Някои настройки на дисплея не можаха да
 msgid "Some registered containers are unavailable:"
 msgstr "Някои регистрирани среди на Wine не са налични:"
 
-#: bottles/frontend/windows/playtimegraph.py:197
+#: bottles/frontend/windows/playtimegraph.py:196
 msgid "Something went wrong while resetting the statistics."
 msgstr "Нещо се обърка при нулирането на статистиката."
 
@@ -4161,7 +4161,7 @@ msgid "Stop program"
 msgstr "Спрете програмата"
 
 #, python-brace-format
-#: bottles/frontend/widgets/library.py:291 bottles/frontend/widgets/program.py:488
+#: bottles/frontend/widgets/library.py:291 bottles/frontend/widgets/program.py:486
 msgid "Stopping \"{0}\"…"
 msgstr "Спиране на „{0}“…"
 
@@ -4233,7 +4233,7 @@ msgstr "Взаимодействие със системата"
 msgid "System Runners"
 msgstr "Системни програми"
 
-#: bottles/frontend/views/preferences.py:663
+#: bottles/frontend/views/preferences.py:661
 msgid "System Wine is unavailable"
 msgstr "Системата Wine не е налична"
 
@@ -4265,7 +4265,7 @@ msgstr "Временни файлове"
 msgid "Template found, applying…"
 msgstr "Намерен е шаблон, прилагане…"
 
-#: bottles/frontend/views/preferences.py:712
+#: bottles/frontend/views/preferences.py:710
 msgid "Templates are created after you make the first container for each environment."
 msgstr "Шаблоните се създават, след като направите първата среда на Wine за всяка среда."
 
@@ -4295,19 +4295,19 @@ msgstr "Изображението на корицата не можа да се
 msgid "The cover image could not be saved."
 msgstr "Изображението на корицата не можа да бъде запазено."
 
-#: bottles/frontend/widgets/program.py:774
+#: bottles/frontend/widgets/program.py:775
 msgid "The desktop portal and the manual fallback both failed. Check that your desktop entry folders are writable and try again."
 msgstr "Десктоп порталът и ръчният резервен вариант са неуспешни. Проверете дали вашите входни папки на работния плот могат да се записват и опитайте отново."
 
-#: bottles/frontend/widgets/program.py:768
+#: bottles/frontend/widgets/program.py:769
 msgid "The desktop portal and the manual fallback both failed. Close Bottles, run the command below, reopen Bottles and try again."
 msgstr "Десктоп порталът и ръчният резервен вариант са неуспешни. Затворете Bottles, изпълнете командата по-долу, отворете отново Bottles и опитайте отново."
 
-#: bottles/frontend/widgets/program.py:760
+#: bottles/frontend/widgets/program.py:761
 msgid "The desktop portal was unavailable, so Bottles used its manual fallback. If the entry does not appear, check the permissions of your desktop entry folders and try again."
 msgstr "Порталът за работния плот беше недостъпен, така че Bottles използва своя ръчен резервен вариант. Ако записът не се появи, проверете разрешенията на папките за запис на вашия работен плот и опитайте отново."
 
-#: bottles/frontend/widgets/program.py:754
+#: bottles/frontend/widgets/program.py:755
 msgid "The desktop portal was unavailable, so Bottles used its manual fallback. If the entry does not appear, close Bottles, run the command below, reopen Bottles and try again."
 msgstr "Порталът за работния плот беше недостъпен, така че Bottles използва своя ръчен резервен вариант. Ако записът не се появи, затворете Bottles, изпълнете командата по-долу, отворете отново Bottles и опитайте отново."
 
@@ -4319,7 +4319,7 @@ msgstr "Инсталацията е неуспешна. Това може да �
 msgid "The new container versioning system has landed."
 msgstr "Новата система за версии на средите на Wine вече е тук."
 
-#: bottles/frontend/views/preferences.py:811
+#: bottles/frontend/views/preferences.py:809
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "Създаването на следващата среда на Wine за тази среда ще отнеме повече време, защото Bottles трябва да изгради отново шаблона."
 
@@ -4344,7 +4344,7 @@ msgstr "Програмният файл не може да бъде намере
 msgid "The repository is unreachable or no installer is compatible with this container."
 msgstr "Хранилището е недостъпно или няма съвместим инсталатор с тази среда на Wine."
 
-#: bottles/frontend/views/bottle_details.py:877
+#: bottles/frontend/views/bottle_details.py:869
 msgid "The runner requested by this container is missing. Restore it using your package manager, add its local directory in Preferences, or explicitly choose another runner for this container."
 msgstr "Бегачът, поискан от тази среда на Wine, липсва. Възстановете го с помощта на вашия мениджър на пакети, добавете неговата локална директория в Предпочитания или изрично изберете друг бегач за тази среда на Wine."
 
@@ -4394,11 +4394,11 @@ msgstr "Тези настройки ще заменят настройките �
 msgid "Third-Party Libraries and Special Thanks"
 msgstr "Библиотеки от трети страни и специални благодарности"
 
-#: bottles/frontend/windows/playtimegraph.py:251
+#: bottles/frontend/windows/playtimegraph.py:249
 msgid "This Week"
 msgstr "Тази седмица"
 
-#: bottles/frontend/windows/playtimegraph.py:275
+#: bottles/frontend/windows/playtimegraph.py:273
 msgid "This Year"
 msgstr "Тази година"
 
@@ -4406,7 +4406,7 @@ msgstr "Тази година"
 msgid "This application may work poorly. The installer was configured to provide the best possible experience, but expect glitches, instability and lack of working features."
 msgstr "Програмата вероятно няма да работи. Инсталаторът е конфигуриран да предостави най-добрия резултат, но може да очаквате неизправности, нестабилност и неработещи функции."
 
-#: bottles/frontend/views/bottle_details.py:954
+#: bottles/frontend/views/bottle_details.py:943
 msgid "This can cause data loss, corruption, and programs to malfunction."
 msgstr "Това може да създаде потенциални проблеми."
 
@@ -4454,7 +4454,7 @@ msgstr "Това наименование не е налично."
 msgid "This override is already managed by Bottles."
 msgstr "Това заместване вече се управлява от Bottles."
 
-#: bottles/frontend/utils/sandbox_guard.py:144
+#: bottles/frontend/utils/sandbox_guard.py:143
 msgid "This program"
 msgstr "Тази програма"
 
@@ -4511,7 +4511,7 @@ msgid "This version of Bottles does not seem to provide all the necessary core d
 msgstr "Тази версия на „Bottles“не предоставя всички необходими зависимости, моля, свържете се с отговорното лице или използвайте официалната версия."
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:134
+#: bottles/frontend/windows/playtimegraph.py:133
 msgid "This will permanently delete all usage time data for \"{}\". This action cannot be undone."
 msgstr "Това ще изтрие за постоянно всички данни за време на използване за „{}“. Това действие не може да бъде отменено."
 
@@ -4531,7 +4531,7 @@ msgstr "Времево клеймо"
 msgid "To add it, please run:"
 msgstr "За да го добавите, моля, стартирайте:"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:106 bottles/frontend/utils/playtime.py:498 bottles/frontend/windows/playtimegraph.py:265
+#: bottles/frontend/ui/dialog-playtime-graph.blp:106 bottles/frontend/utils/playtime.py:498 bottles/frontend/windows/playtimegraph.py:263
 msgid "Today"
 msgstr "Днес"
 
@@ -4596,7 +4596,7 @@ msgstr "Тригери: {}"
 msgid "Troubleshooting"
 msgstr "Отстраняване на неизправности"
 
-#: bottles/frontend/widgets/program.py:468
+#: bottles/frontend/widgets/program.py:466
 msgid "Trust this file and do not warn again"
 msgstr "Доверете се на този файл и не предупреждавайте отново"
 
@@ -4629,7 +4629,7 @@ msgid "Unable to Create Container"
 msgstr "средата на Wine не е създадена"
 
 #, python-brace-format
-#: bottles/frontend/views/preferences.py:652
+#: bottles/frontend/views/preferences.py:650
 msgid "Unavailable: {0}"
 msgstr "Недостъпно: {0}"
 
@@ -4645,7 +4645,7 @@ msgstr "Деинсталиране"
 msgid "Uninstaller"
 msgstr "Деинсталираща програма"
 
-#: bottles/backend/managers/dependency.py:320 bottles/frontend/ui/installer-entry.blp:42 bottles/frontend/views/preferences.py:772
+#: bottles/backend/managers/dependency.py:320 bottles/frontend/ui/installer-entry.blp:42 bottles/frontend/views/preferences.py:770
 msgid "Unknown"
 msgstr "Неизвестно"
 
@@ -4766,11 +4766,11 @@ msgid "Usage Time Tracking"
 msgstr "Проследяване на времето за използване"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:190
+#: bottles/frontend/windows/playtimegraph.py:189
 msgid "Usage time statistics cannot be reset while \"{}\" is running. Close the program and try again."
 msgstr "Статистиката за време на използване не може да бъде нулирана, докато \"{}\" работи. Затворете програмата и опитайте отново."
 
-#: bottles/frontend/windows/playtimegraph.py:195
+#: bottles/frontend/windows/playtimegraph.py:194
 msgid "Usage time tracking is disabled."
 msgstr "Проследяването на времето за използване е деактивирано."
 
@@ -4862,7 +4862,7 @@ msgstr "Намерихме един или повече подобни (или �
 msgid "Week"
 msgstr "Седмица"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:142 bottles/frontend/windows/playtimegraph.py:251
+#: bottles/frontend/ui/dialog-playtime-graph.blp:142 bottles/frontend/windows/playtimegraph.py:249
 msgid "Weekly"
 msgstr "Ежеседмично"
 
@@ -4972,7 +4972,7 @@ msgstr "Записване на ключове в системния регис�
 msgid "Year"
 msgstr "Година"
 
-#: bottles/frontend/windows/playtimegraph.py:275
+#: bottles/frontend/windows/playtimegraph.py:273
 msgid "Yearly"
 msgstr "Годишно"
 
@@ -5028,7 +5028,7 @@ msgstr "[Изключване] започва почистване."
 msgid "_Application"
 msgstr "_Програми"
 
-#: bottles/frontend/ui/bulk-update-dialog.blp:22 bottles/frontend/ui/dialog-crash-report.blp:19 bottles/frontend/ui/dialog-display.blp:25 bottles/frontend/ui/dialog-duplicate.blp:20 bottles/frontend/ui/dialog-file-associations.blp:17 bottles/frontend/ui/dialog-gamescope.blp:24 bottles/frontend/ui/dialog-launch-options.blp:17 bottles/frontend/ui/dialog-lsfg-vk.blp:25 bottles/frontend/ui/dialog-mangohud.blp:25 bottles/frontend/ui/dialog-program-backups.blp:16 bottles/frontend/ui/dialog-upgrade-versioning.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:27 bottles/frontend/ui/dialog-vmtouch.blp:24 bottles/frontend/ui/dialog-winebridge-update.blp:19 bottles/frontend/ui/new-bottle-dialog.blp:23 bottles/frontend/views/bottle_details.py:858 bottles/frontend/views/bottle_details.py:956 bottles/frontend/views/preferences.py:366 bottles/frontend/views/preferences.py:828 bottles/frontend/widgets/state.py:126
+#: bottles/frontend/ui/bulk-update-dialog.blp:22 bottles/frontend/ui/dialog-crash-report.blp:19 bottles/frontend/ui/dialog-display.blp:25 bottles/frontend/ui/dialog-duplicate.blp:20 bottles/frontend/ui/dialog-file-associations.blp:17 bottles/frontend/ui/dialog-gamescope.blp:24 bottles/frontend/ui/dialog-launch-options.blp:17 bottles/frontend/ui/dialog-lsfg-vk.blp:25 bottles/frontend/ui/dialog-mangohud.blp:25 bottles/frontend/ui/dialog-program-backups.blp:16 bottles/frontend/ui/dialog-upgrade-versioning.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:27 bottles/frontend/ui/dialog-vmtouch.blp:24 bottles/frontend/ui/dialog-winebridge-update.blp:19 bottles/frontend/ui/new-bottle-dialog.blp:23 bottles/frontend/views/bottle_details.py:854 bottles/frontend/views/bottle_details.py:945 bottles/frontend/views/preferences.py:364 bottles/frontend/views/preferences.py:825 bottles/frontend/widgets/state.py:124
 msgid "_Cancel"
 msgstr "_Отказ"
 
@@ -5036,11 +5036,11 @@ msgstr "_Отказ"
 msgid "_Cancel Creation"
 msgstr "_Отказ от създаването"
 
-#: bottles/frontend/ui/dialog-dependency-install.blp:80 bottles/frontend/ui/dialog-winebridge-update.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:276 bottles/frontend/widgets/program.py:744
+#: bottles/frontend/ui/dialog-dependency-install.blp:80 bottles/frontend/ui/dialog-winebridge-update.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:276 bottles/frontend/widgets/program.py:745
 msgid "_Close"
 msgstr "_Затваряне"
 
-#: bottles/frontend/ui/preferences.blp:379 bottles/frontend/ui/preferences.blp:412 bottles/frontend/views/preferences.py:829 bottles/frontend/views/preferences.py:735
+#: bottles/frontend/ui/preferences.blp:379 bottles/frontend/ui/preferences.blp:412 bottles/frontend/views/preferences.py:826 bottles/frontend/views/preferences.py:733
 msgid "_Delete"
 msgstr "_Изтриване"
 
@@ -5048,15 +5048,15 @@ msgstr "_Изтриване"
 msgid "_Delete All"
 msgstr "_Изтриване на всички"
 
-#: bottles/frontend/views/bottle_details.py:860
+#: bottles/frontend/views/bottle_details.py:856
 msgid "_Delete Files"
 msgstr "_Изтриване на файлове"
 
-#: bottles/frontend/views/new_bottle_dialog.py:447
+#: bottles/frontend/views/new_bottle_dialog.py:445
 msgid "_Delete and Cancel"
 msgstr "_Изтриване и Отказ"
 
-#: bottles/frontend/utils/flatpak.py:112 bottles/frontend/views/bottle_details.py:881 bottles/frontend/views/bottle_details.py:690
+#: bottles/frontend/utils/flatpak.py:111 bottles/frontend/views/bottle_details.py:873 bottles/frontend/views/bottle_details.py:689
 msgid "_Dismiss"
 msgstr "_Отхвърляне"
 
@@ -5064,19 +5064,19 @@ msgstr "_Отхвърляне"
 msgid "_Gaming"
 msgstr "_Игри"
 
-#: bottles/frontend/views/new_bottle_dialog.py:446
+#: bottles/frontend/views/new_bottle_dialog.py:444
 msgid "_Keep Waiting"
 msgstr "_Продължете да чакате"
 
-#: bottles/frontend/views/preferences.py:367
+#: bottles/frontend/views/preferences.py:365
 msgid "_Relaunch"
 msgstr "_Рестартиране"
 
-#: bottles/frontend/views/bottle_details.py:859
+#: bottles/frontend/views/bottle_details.py:855
 msgid "_Remove from List"
 msgstr "_Премахване от списъка"
 
-#: bottles/frontend/widgets/state.py:127
+#: bottles/frontend/widgets/state.py:125
 msgid "_Restore"
 msgstr "_Възстановяване"
 
@@ -5299,12 +5299,12 @@ msgid "{} saved"
 msgstr "{} запазен"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:221
+#: bottles/frontend/windows/playtimegraph.py:219
 msgid "{} – {}"
 msgstr "{} – {}"
 
 #, python-brace-format
-#: bottles/frontend/utils/sandbox_guard.py:149
+#: bottles/frontend/utils/sandbox_guard.py:147
 msgid "“{0}” is stored outside the container, where the dedicated sandbox can't reach it. Choose how to launch it this time:"
 msgstr "„{0}“ се съхранява извън средата на Wine, където специалната пясъчна кутия не може да го достигне. Изберете как да го стартирате този път:"
 

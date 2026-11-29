@@ -114,12 +114,10 @@ class StateEntry(Adw.ActionRow):
                     state_id=self.state[0],
                     after=_after,
                 )
-            dialog.destroy()
 
-        dialog = Adw.MessageDialog.new(
-            self.window,
-            _("Are you sure you want to restore this state?"),
-            _(
+        dialog = Adw.AlertDialog(
+            heading=_("Are you sure you want to restore this state?"),
+            body=_(
                 "Restoring this state will overwrite the current configuration and cannot be undone."
             ),
         )
@@ -127,7 +125,7 @@ class StateEntry(Adw.ActionRow):
         dialog.add_response("ok", _("_Restore"))
         dialog.set_response_appearance("ok", Adw.ResponseAppearance.SUGGESTED)
         dialog.connect("response", handle_response)
-        dialog.present()
+        dialog.present(self.window)
 
     @GtkUtils.run_in_main_loop
     def set_completed(self, result, error=False):

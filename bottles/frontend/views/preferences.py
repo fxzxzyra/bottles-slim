@@ -353,13 +353,11 @@ class PreferencesDialog(Adw.PreferencesDialog):
             )
             subprocess.Popen("sleep 1 && bottles & disown", shell=True, env=environment)
             self.window.proper_close()
-        widget.destroy()
 
     def prompt_restart(self):
-        dialog = Adw.MessageDialog.new(
-            self.window,
-            _("Relaunch Bottles?"),
-            _(
+        dialog = Adw.AlertDialog(
+            heading=_("Relaunch Bottles?"),
+            body=_(
                 "Bottles needs to be relaunched to use the updated repositories.\n\nBe sure to close every program launched from Bottles before relaunching Bottles, as not doing so can cause data loss, corruption and programs to malfunction."
             ),
         )
@@ -369,7 +367,7 @@ class PreferencesDialog(Adw.PreferencesDialog):
             "restart", Adw.ResponseAppearance.DESTRUCTIVE
         )
         dialog.connect("response", self.handle_restart)
-        dialog.present()
+        dialog.present(self.window)
 
     def __on_personal_repo_changed(self, row, repo_name):
         if row.get_text() == self.__personal_repo_values.get(repo_name, ""):
@@ -820,17 +818,15 @@ class PreferencesDialog(Adw.PreferencesDialog):
         )
 
     def __confirm_cache_action(self, title: str, description: str, action, button=None):
-        dialog = Adw.MessageDialog.new(
-            self.window,
-            title,
-            description,
+        dialog = Adw.AlertDialog(
+            heading=title,
+            body=description,
         )
         dialog.add_response("cancel", _("_Cancel"))
         dialog.add_response("delete", _("_Delete"))
         dialog.set_response_appearance("delete", Adw.ResponseAppearance.DESTRUCTIVE)
 
         def handle_response(dlg, response):
-            dlg.destroy()
             if response != "delete":
                 if button:
                     button.set_sensitive(True)
@@ -844,7 +840,7 @@ class PreferencesDialog(Adw.PreferencesDialog):
             )
 
         dialog.connect("response", handle_response)
-        dialog.present()
+        dialog.present(self.window)
 
     def __cache_action_finished(self, result, button=None):
         if button:

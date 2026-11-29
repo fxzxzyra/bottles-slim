@@ -58,10 +58,9 @@ def _copy_into_bottle(parent, config, exec_path, on_launch):
     staging_dir = os.path.join(ManagerUtils.get_bottle_path(config), STAGING_DIR_NAME)
     dst = os.path.join(staging_dir, name)
 
-    dialog = Adw.MessageDialog.new(
-        parent,
-        _("Copying into the container"),
-        _(
+    dialog = Adw.AlertDialog(
+        heading=_("Copying into the container"),
+        body=_(
             "Moving “{0}” into a temporary folder inside the container so the dedicated sandbox can reach it. Files stored next to it are not included, so the program may not work fully."
         ).format(name),
     )
@@ -107,7 +106,7 @@ def _copy_into_bottle(parent, config, exec_path, on_launch):
     def done(result=False, error=False):
         state["done"] = True
         dialog.close()
-        if error or not result:
+        if error or not result or state["cancel"]:
             try:
                 os.remove(dst)
             except OSError:
@@ -117,7 +116,7 @@ def _copy_into_bottle(parent, config, exec_path, on_launch):
             return
         on_launch(None, result)
 
-    dialog.present()
+    dialog.present(parent)
     RunAsync(worker, callback=done)
 
 
@@ -143,10 +142,9 @@ def guard_sandbox_launch(parent, config, exec_path, on_launch):
 
     name = os.path.basename(exec_path) if exec_path else _("This program")
 
-    dialog = Adw.MessageDialog.new(
-        parent,
-        _("Can't reach this program in the sandbox"),
-        _(
+    dialog = Adw.AlertDialog(
+        heading=_("Can't reach this program in the sandbox"),
+        body=_(
             "“{0}” is stored outside the container, where the dedicated sandbox can't reach it. Choose how to launch it this time:"
         ).format(name),
     )
@@ -183,4 +181,4 @@ def guard_sandbox_launch(parent, config, exec_path, on_launch):
             on_launch("off", resolved_path)
 
     dialog.connect("response", on_response)
-    dialog.present()
+    dialog.present(parent)

@@ -270,13 +270,12 @@ class VersioningView(Adw.Bin):
                 self._refresh_details_badge()
                 return
             if result and not result.status and result.message:
-                dialog = Adw.MessageDialog.new(
-                    self.window,
-                    _("Snapshot Failed"),
-                    result.message,
+                dialog = Adw.AlertDialog(
+                    heading=_("Snapshot Failed"),
+                    body=result.message,
                 )
                 dialog.add_response("ok", _("OK"))
-                dialog.present()
+                dialog.present(self.window)
             self.update()
             self._refresh_details_badge()
 

@@ -20,17 +20,17 @@ msgid "\"{0}\" added"
 msgstr "{0} hozzáadva"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:904
+#: bottles/frontend/widgets/program.py:905
 msgid "\"{0}\" added to your Steam library"
 msgstr "A(z) „{0}” hozzá lett adva a Steam könyvtárához"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:836
+#: bottles/frontend/widgets/program.py:837
 msgid "\"{0}\" added to your library"
 msgstr "A(z) „{0}” hozzá lett adva a könyvtárához"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:379
+#: bottles/frontend/widgets/program.py:378
 msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for missing dependencies, packers or known threats?"
 msgstr "A \"{0}\" közvetlenül az indítás után zárva. Szkennelje be a Eagle segítségével, hogy ellenőrizze, nincsenek-e hiányzó függőségek, csomagolók vagy ismert fenyegetések?"
 
@@ -40,7 +40,7 @@ msgid "\"{0}\" failed to install"
 msgstr "\\\"{0}\\\"-t nem sikerült telepíteni"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:524
+#: bottles/frontend/widgets/program.py:522
 msgid "\"{0}\" hidden"
 msgstr "A(z) „{0}” elrejtve"
 
@@ -50,12 +50,12 @@ msgid "\"{0}\" installed"
 msgstr "\\\"{0}\\\" telepítve"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:457
+#: bottles/frontend/widgets/program.py:455
 msgid "\"{0}\" matches patterns associated with malware ({1}). Bottles strongly advises against running it."
 msgstr "A „{0}” a rosszindulatú programokhoz ({1}) társított mintáknak felel meg. A Bottles határozottan nem javasolja a futtatását."
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:559
+#: bottles/frontend/widgets/program.py:557
 msgid "\"{0}\" removed"
 msgstr "A(z) „{0}” eltávolítva"
 
@@ -65,17 +65,17 @@ msgid "\"{0}\" removed from the library."
 msgstr "\"{0}\" eltávolítva a könyvtárból."
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:886
+#: bottles/frontend/widgets/program.py:887
 msgid "\"{0}\" removed from your library"
 msgstr "A „{0}” eltávolítva a könyvtárából"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:594
+#: bottles/frontend/widgets/program.py:592
 msgid "\"{0}\" renamed to \"{1}\""
 msgstr "A(z) „{0}” átnevezve erre: „{1}”"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:526
+#: bottles/frontend/widgets/program.py:524
 msgid "\"{0}\" showed"
 msgstr "A(z) „{0}” megjelenítve"
 
@@ -95,7 +95,7 @@ msgid "%s Available"
 msgstr "%s Elérhető"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:747
+#: bottles/frontend/views/preferences.py:745
 msgid "%s template"
 msgstr "%s sablon"
 
@@ -111,7 +111,7 @@ msgstr "0%"
 msgid "00:00"
 msgstr "00:00"
 
-#: bottles/frontend/windows/playtimegraph.py:373 bottles/frontend/windows/playtimegraph.py:368
+#: bottles/frontend/windows/playtimegraph.py:371 bottles/frontend/windows/playtimegraph.py:366
 msgid "0h 0m"
 msgstr "0h 0p"
 
@@ -119,7 +119,7 @@ msgstr "0h 0p"
 msgid "64-bit is recommended for most users"
 msgstr "64 bites a legtöbb felhasználó számára ajánlott"
 
-#: bottles/frontend/windows/playtimegraph.py:451
+#: bottles/frontend/windows/playtimegraph.py:449
 msgid "<1m"
 msgstr "<1 m"
 
@@ -177,7 +177,7 @@ msgstr "Aktív {0} esetén"
 msgid "Add"
 msgstr "Hozzáadás"
 
-#: bottles/frontend/ui/program-entry.blp:57 bottles/frontend/widgets/program.py:709
+#: bottles/frontend/ui/program-entry.blp:57 bottles/frontend/widgets/program.py:707
 msgid "Add Desktop Entry"
 msgstr "Asztalbejegyzés hozzáadása"
 
@@ -206,7 +206,7 @@ msgstr "Program hozzáadása és indítása"
 msgid "Add launch argument {argument} (community evidence x{evidence})"
 msgstr "{argument} indító argumentum hozzáadása (közösségi bizonyíték x{evidence})"
 
-#: bottles/frontend/ui/program-entry.blp:53 bottles/frontend/widgets/program.py:896
+#: bottles/frontend/ui/program-entry.blp:53 bottles/frontend/widgets/program.py:897
 msgid "Add to Library"
 msgstr "Pillanatkép visszaállítása"
 
@@ -266,7 +266,7 @@ msgstr "Összes üzenet"
 msgid "All prefix templates"
 msgstr "Minden előtag sablon"
 
-#: bottles/frontend/windows/envvars.py:268
+#: bottles/frontend/windows/envvars.py:240
 msgid "All system environment variables will be inherited"
 msgstr "Minden rendszerkörnyezeti változó öröklődik"
 
@@ -274,7 +274,7 @@ msgstr "Minden rendszerkörnyezeti változó öröklődik"
 msgid "All triggers"
 msgstr "Minden trigger"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155 bottles/frontend/windows/generic.py:24
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
 msgid "An error has occurred."
 msgstr "Hiba történt."
 
@@ -287,7 +287,7 @@ msgstr "Hiba történt a pillanatkép létrehozásakor: {0}"
 msgid "An installation error occurred. Restart Bottles to read the Crash Report or run it via terminal to read the output."
 msgstr "Telepítési hiba történt. Indítsa újra a Bottles-et a hibajelentés olvasásához, vagy futtassa a terminálon keresztül a kimenet olvasásához."
 
-#: bottles/frontend/views/bottle_details.py:721
+#: bottles/frontend/views/bottle_details.py:720
 msgid "Analyse"
 msgstr "Elemzés"
 
@@ -369,16 +369,16 @@ msgstr "Környezet alkalmazása: {0}…"
 msgid "Architecture"
 msgstr "Architektúra"
 
-#: bottles/frontend/views/bottle_details.py:953
+#: bottles/frontend/views/bottle_details.py:942
 msgid "Are you sure you want to force stop all processes?"
 msgstr "Biztos erőltetetten meg szeretné szakítani az összes folyamatot?"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:853
+#: bottles/frontend/views/bottle_details.py:849
 msgid "Are you sure you want to permanently delete \"{}\"?"
 msgstr "Biztosan végelegesen törölni szeretné ezt: \\\"{}\\\"?"
 
-#: bottles/frontend/widgets/state.py:121
+#: bottles/frontend/widgets/state.py:119
 msgid "Are you sure you want to restore this state?"
 msgstr "Biztosan vissza szeretné állítani ezt az állapotot?"
 
@@ -420,7 +420,7 @@ msgstr "Átlag: 0h 0p"
 msgid "Backing up {0}"
 msgstr "{0} biztonsági mentése"
 
-#: bottles/frontend/views/bottle_details.py:747
+#: bottles/frontend/views/bottle_details.py:746
 msgid "Backup"
 msgstr "Biztonsági mentése"
 
@@ -429,17 +429,17 @@ msgid "Backup Folder"
 msgstr "Biztonsági mentés mappa"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:753
+#: bottles/frontend/views/bottle_details.py:752
 msgid "Backup cancelled for \"{0}\""
 msgstr "A \"{0}\" biztonsági mentése megszakítva"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:758
+#: bottles/frontend/views/bottle_details.py:757
 msgid "Backup created for \"{0}\""
 msgstr "Biztonsági mentés létrehozva {0} számára"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:762
+#: bottles/frontend/views/bottle_details.py:761
 msgid "Backup failed for \"{0}\""
 msgstr "{0} biztonsági mentése sikertelen"
 
@@ -460,7 +460,7 @@ msgstr "Biztonsági mentések"
 msgid "Backups to Keep"
 msgstr "Biztonsági mentések a Keepbe"
 
-#: bottles/frontend/views/bottle_details.py:685
+#: bottles/frontend/views/bottle_details.py:684
 msgid "Be Aware of Sandbox"
 msgstr "Legyen tisztában a homokozóval"
 
@@ -498,7 +498,7 @@ msgstr "A Bottles legutóbb összeomlott. Kérjük, töltsön ki egy jelentést,
 msgid "Bottles has a whole new Versioning System that is not backwards compatible.\n\nTo continue using versioning we need to re-initialize the container repository. This will not delete data from your container but will delete all existing snapshots and create a new one.\n\nIf you need to go back to a previous snapshot before continuing, close this window and restore the snapshot, then reopen the container to show this window again.\n\nThe old system will be discontinued in one of the next releases."
 msgstr "A Bottles egy teljesen új verziókezelő rendszerrel rendelkezik, amely nem kompatibilis visszafelé.\n\nA verziókezelés folytatásához újra kell inicializálnunk a palacktárat. Ez nem törli az adatokat az üvegből, de törli az összes meglévő pillanatképet, és újat hoz létre.\n\nHa a folytatás előtt vissza kell térnie egy korábbi pillanatképhez, zárja be ezt az ablakot, állítsa vissza a pillanatképet, majd nyissa ki újra a Wine-környezetet, hogy ismét megjelenjen ez az ablak.\n\nA régi rendszer a következő kiadások egyikében megszűnik."
 
-#: bottles/frontend/views/bottle_details.py:686
+#: bottles/frontend/views/bottle_details.py:685
 msgid "Bottles is running in a sandbox, a restricted permission environment needed to keep you safe. If the program won't run, consider moving inside the container (3 dots icon on the top), then launch from there."
 msgstr "A Bottles homokozóban fut, egy korlátozott engedélyű környezet, amely az Ön biztonsága érdekében szükséges. Ha a program nem fut, fontolja meg, hogy a Wine-környezet belsejében mozogjon (3 pont a tetején), majd indítsa el onnan."
 
@@ -510,11 +510,11 @@ msgstr "A Bottles offline módban fut, így a DLL-ek nem érhetők el."
 msgid "Bottles is running in offline mode, so dependencies are not available."
 msgstr "A Bottles offline módban fut, így a függőségek nem érhetők el."
 
-#: bottles/frontend/utils/flatpak.py:68
+#: bottles/frontend/utils/flatpak.py:67
 msgid "Bottles needs direct Flatpak access to this folder for reliable container storage. Grant access, restart Bottles, then select the folder again."
 msgstr "A Bottles-nek közvetlen Flatpak hozzáférésre van szüksége ehhez a mappához a Wine-környezetek megbízható tárolása érdekében. Adjon hozzáférést, indítsa újra a Bottles-et, majd válassza ki újra a mappát."
 
-#: bottles/frontend/views/preferences.py:362
+#: bottles/frontend/views/preferences.py:360
 msgid "Bottles needs to be relaunched to use the updated repositories.\n\nBe sure to close every program launched from Bottles before relaunching Bottles, as not doing so can cause data loss, corruption and programs to malfunction."
 msgstr "A Bottles programot újra kell indítani a frissített adattárak használatához.\n\nA Bottles újraindítása előtt feltétlenül zárjon be minden, a Bottles-ről elindított programot, mivel ennek elmulasztása adatvesztést, sérülést és a programok hibás működését okozhatja."
 
@@ -595,12 +595,12 @@ msgid "Cache work directory"
 msgstr ""
 
 #, python-format
-#: bottles/frontend/views/preferences.py:759
+#: bottles/frontend/views/preferences.py:757
 msgid "Cached prefix for the %s environment"
 msgstr ""
 
 #, python-format
-#: bottles/frontend/views/preferences.py:754
+#: bottles/frontend/views/preferences.py:752
 msgid "Cached prefix for the %s environment, created on %s"
 msgstr ""
 
@@ -616,15 +616,15 @@ msgstr ""
 msgid "Calculating…"
 msgstr ""
 
-#: bottles/frontend/utils/sandbox_guard.py:148
+#: bottles/frontend/utils/sandbox_guard.py:146
 msgid "Can't reach this program in the sandbox"
 msgstr ""
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:75 bottles/frontend/utils/sandbox_guard.py:171 bottles/frontend/views/preferences.py:580 bottles/frontend/windows/playtimegraph.py:139
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "Mégse"
 
-#: bottles/frontend/views/new_bottle_dialog.py:441
+#: bottles/frontend/views/new_bottle_dialog.py:439
 msgid "Cancel Container Creation?"
 msgstr ""
 
@@ -636,11 +636,11 @@ msgstr ""
 msgid "Cancellation requested. Stopping after the current step…"
 msgstr "Törlés kérve. Leállítás az aktuális lépés után…"
 
-#: bottles/frontend/views/new_bottle_dialog.py:473
+#: bottles/frontend/views/new_bottle_dialog.py:471
 msgid "Cancellation requested. Waiting for current step to finish before cleaning up…"
 msgstr "Törlés kérve. Várakozás az aktuális lépés befejezésére a tisztítás előtt…"
 
-#: bottles/frontend/views/new_bottle_dialog.py:442
+#: bottles/frontend/views/new_bottle_dialog.py:440
 msgid "Cancelling now will stop the setup once the current step finishes and remove any files created so far."
 msgstr "A mostani megszakítás leállítja a telepítést, amint az aktuális lépés befejeződik, és eltávolítja az eddig létrehozott fájlokat."
 
@@ -648,7 +648,7 @@ msgstr "A mostani megszakítás leállítja a telepítést, amint az aktuális l
 msgid "Cancelling..."
 msgstr "Törlés..."
 
-#: bottles/frontend/views/new_bottle_dialog.py:462 bottles/frontend/views/new_bottle_dialog.py:465 bottles/frontend/widgets/component.py:279 bottles/frontend/windows/winebridgeupdate.py:102
+#: bottles/frontend/views/new_bottle_dialog.py:460 bottles/frontend/views/new_bottle_dialog.py:463 bottles/frontend/widgets/component.py:279 bottles/frontend/windows/winebridgeupdate.py:102
 msgid "Cancelling…"
 msgstr "Törlés…"
 
@@ -813,7 +813,7 @@ msgstr "DLL elérési út törlése"
 msgid "Clear Selection"
 msgstr "Tiszta kijelölés"
 
-#: bottles/frontend/views/preferences.py:789
+#: bottles/frontend/views/preferences.py:787
 msgid "Clearing the temp cache removes downloaded archives and extracted files, so future installs may take longer."
 msgstr "Az ideiglenes gyorsítótár törlése eltávolítja a letöltött archívumokat és a kicsomagolt fájlokat, így a jövőbeni telepítések tovább tarthatnak."
 
@@ -1011,15 +1011,15 @@ msgstr "Szabályozza, hogy a rendszer mely változói legyenek láthatók a pala
 msgid "Copied to clipboard"
 msgstr "Vágólapra másolva"
 
-#: bottles/frontend/utils/sandbox_guard.py:163
+#: bottles/frontend/utils/sandbox_guard.py:161
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "A fájlt a Wine-környezet belsejében lévő ideiglenes mappába másolja. A mellette tárolt fájlok nem tartoznak bele, így előfordulhat, hogy nem működik teljesen."
 
-#: bottles/frontend/utils/flatpak.py:92 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:730
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "Másolás parancs"
 
-#: bottles/frontend/utils/sandbox_guard.py:162
+#: bottles/frontend/utils/sandbox_guard.py:160
 msgid "Copy into the container and keep the sandbox"
 msgstr "Másolja be az üvegbe, és tartsa meg a homokozót"
 
@@ -1027,7 +1027,7 @@ msgstr "Másolja be az üvegbe, és tartsa meg a homokozót"
 msgid "Copy only the selected save data instead of creating a snapshot of the whole container."
 msgstr "Csak a kiválasztott mentési adatokat másolja, ahelyett, hogy a teljes palackról készítene pillanatfelvételt."
 
-#: bottles/frontend/windows/generic.py:90 bottles/frontend/windows/generic.py:135 bottles/frontend/windows/generic.py:180
+#: bottles/frontend/windows/generic.py:72 bottles/frontend/windows/generic.py:117 bottles/frontend/windows/generic.py:162
 msgid "Copy to clipboard"
 msgstr "Másolás vágólapra"
 
@@ -1035,7 +1035,7 @@ msgstr "Másolás vágólapra"
 msgid "Copying files…"
 msgstr "Fájlok másolása…"
 
-#: bottles/frontend/utils/sandbox_guard.py:63
+#: bottles/frontend/utils/sandbox_guard.py:62
 msgid "Copying into the container"
 msgstr "Másolás az üvegbe"
 
@@ -1044,12 +1044,12 @@ msgstr "Másolás az üvegbe"
 msgid "Copyright © 2017 {developer_name}"
 msgstr "Copyright © 2017 {developer_name}"
 
-#: bottles/frontend/windows/playtimegraph.py:201
+#: bottles/frontend/windows/playtimegraph.py:199
 msgid "Could Not Reset Usage Time Statistics"
 msgstr "Nem sikerült visszaállítani a használati idő statisztikáját"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:572
+#: bottles/frontend/widgets/program.py:570
 msgid "Could not access the desktop entry for \"{0}\""
 msgstr "Nem sikerült elérni a \"{0}\" asztali bejegyzést"
 
@@ -1061,12 +1061,12 @@ msgstr "Nem sikerült elemezni ezt a fájlt."
 msgid "Could not change the synchronization mode."
 msgstr "Nem sikerült megváltoztatni a szinkronizálási módot."
 
-#: bottles/frontend/utils/sandbox_guard.py:116
+#: bottles/frontend/utils/sandbox_guard.py:115
 msgid "Could not copy the file into the container."
 msgstr "Nem sikerült a fájlt a palackba másolni."
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:643
+#: bottles/frontend/widgets/program.py:641
 msgid "Could not create a Desktop Entry for \"{0}\""
 msgstr "Nem sikerült asztali bejegyzést létrehozni a \"{0}\" számára"
 
@@ -1083,12 +1083,12 @@ msgstr "Nem sikerült betölteni a telepítőt. Kérjük, próbálja újra."
 msgid "Could not read the DPI scaling mode."
 msgstr "Nem sikerült beolvasni a DPI skálázási módot."
 
-#: bottles/frontend/views/bottle_details.py:837
+#: bottles/frontend/views/bottle_details.py:834
 msgid "Could not remove the container."
 msgstr "Nem sikerült eltávolítani az üveget."
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:547 bottles/frontend/widgets/program.py:676
+#: bottles/frontend/widgets/program.py:545 bottles/frontend/widgets/program.py:674
 msgid "Could not remove the desktop entry for \"{0}\""
 msgstr "Nem sikerült eltávolítani a \"{0}\" asztali bejegyzést"
 
@@ -1106,12 +1106,12 @@ msgid "Could not update Wine HIDRAW preferences"
 msgstr "Nem sikerült frissíteni a Wine HIDRAW beállításait"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:807
+#: bottles/frontend/widgets/program.py:808
 msgid "Could not update file associations for \"{0}\""
 msgstr "Nem sikerült frissíteni a \"{0}\" fájl társításait"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:610
+#: bottles/frontend/widgets/program.py:608
 msgid "Could not update the desktop entry for \"{0}\""
 msgstr "Nem sikerült frissíteni a \"{0}\" asztali bejegyzést"
 
@@ -1265,12 +1265,12 @@ msgstr "DXVK"
 msgid "DXVK NVAPI"
 msgstr "DXVK NVAPI"
 
-#: bottles/frontend/windows/playtimegraph.py:265
+#: bottles/frontend/windows/playtimegraph.py:263
 msgid "Daily"
 msgstr "Naponta"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:253
+#: bottles/frontend/windows/playtimegraph.py:251
 msgid "Daily Average: {}"
 msgstr "Napi átlag: {}"
 
@@ -1350,20 +1350,20 @@ msgstr "Elágazás törlése"
 msgid "Delete Container…"
 msgstr "Wine-környezet törlése…"
 
-#: bottles/frontend/views/preferences.py:777
+#: bottles/frontend/views/preferences.py:775
 msgid "Delete all caches?"
 msgstr "Törli az összes gyorsítótárat?"
 
-#: bottles/frontend/views/preferences.py:799
+#: bottles/frontend/views/preferences.py:797
 msgid "Delete all prefix templates?"
 msgstr "Törli az összes előtagsablont?"
 
-#: bottles/frontend/views/preferences.py:788
+#: bottles/frontend/views/preferences.py:786
 msgid "Delete temp cache?"
 msgstr "Törli az ideiglenes gyorsítótárat?"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:810
+#: bottles/frontend/views/preferences.py:808
 msgid "Delete the %s template?"
 msgstr "Törli a %s sablont?"
 
@@ -1416,21 +1416,21 @@ msgstr "Függőség neve"
 msgid "Description"
 msgstr "Leírás"
 
-#: bottles/frontend/widgets/program.py:766
+#: bottles/frontend/widgets/program.py:767
 msgid "Desktop Entry Could Not Be Created"
 msgstr "Asztali bejegyzést nem sikerült létrehozni"
 
-#: bottles/frontend/widgets/program.py:752
+#: bottles/frontend/widgets/program.py:753
 msgid "Desktop Entry Created Manually"
 msgstr "Kézzel létrehozott asztali bejegyzés"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:650
+#: bottles/frontend/widgets/program.py:648
 msgid "Desktop Entry created for \"{0}\""
 msgstr "Asztalbejegyzés létrehozva a(z) „{0}” számára"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:684
+#: bottles/frontend/widgets/program.py:682
 msgid "Desktop Entry removed for \"{0}\""
 msgstr "A „{0}” asztali bejegyzés eltávolítva"
 
@@ -1446,11 +1446,11 @@ msgstr "Részletek"
 msgid "Detect Crashes"
 msgstr "Összeomlások észlelése"
 
-#: bottles/frontend/widgets/program.py:378
+#: bottles/frontend/widgets/program.py:377
 msgid "Did the app close unexpectedly?"
 msgstr "Az alkalmazás váratlanul bezárult?"
 
-#: bottles/frontend/views/preferences.py:573
+#: bottles/frontend/views/preferences.py:571
 msgid "Directory"
 msgstr "Címtár"
 
@@ -1503,7 +1503,7 @@ msgstr "Megjelenítőbeállítások frissítve"
 msgid "Display unstable versions of components and installers."
 msgstr "Az összetevők és a telepítők instabil verzióinak megjelenítése."
 
-#: bottles/frontend/widgets/program.py:462
+#: bottles/frontend/widgets/program.py:460
 msgid "Do Not Run"
 msgstr "Ne fuss"
 
@@ -1638,11 +1638,11 @@ msgstr "Élkeresés"
 msgid "Edit"
 msgstr "Szerk"
 
-#: bottles/frontend/views/preferences.py:570
+#: bottles/frontend/views/preferences.py:568
 msgid "Edit Runner"
 msgstr "Edit Futtató"
 
-#: bottles/frontend/views/preferences.py:640 bottles/frontend/views/preferences.py:654
+#: bottles/frontend/views/preferences.py:638 bottles/frontend/views/preferences.py:652
 msgid "Edit Runner Registration"
 msgstr "Futtató szerkesztése Regisztráció"
 
@@ -1781,7 +1781,7 @@ msgstr "Kísérleti"
 msgid "Explorer"
 msgstr "Intéző"
 
-#: bottles/frontend/views/bottle_details.py:743
+#: bottles/frontend/views/bottle_details.py:742
 msgid "Export"
 msgstr "Exportálás"
 
@@ -1894,7 +1894,7 @@ msgid "File Extensions"
 msgstr "Fájlkiterjesztések"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:800
+#: bottles/frontend/widgets/program.py:801
 msgid "File associations updated for \"{0}\""
 msgstr "A \"{0}\" fájltársítások frissítve"
 
@@ -1934,7 +1934,7 @@ msgstr "Repülésvezérlők (HIDRAW)"
 msgid "Flow Scale"
 msgstr "Áramlási skála"
 
-#: bottles/frontend/utils/flatpak.py:67
+#: bottles/frontend/utils/flatpak.py:66
 msgid "Folder Access Required"
 msgstr "Mappa hozzáférés szükséges"
 
@@ -1954,7 +1954,7 @@ msgstr "Minden folyamat erőltetett megszakítása"
 msgid "Force Stop all Processes (Native method)"
 msgstr "Minden folyamat kényszerített leállítása (natív módszer)"
 
-#: bottles/frontend/views/bottle_details.py:957
+#: bottles/frontend/views/bottle_details.py:946
 msgid "Force _Stop"
 msgstr "Erőltetett _megszakítás"
 
@@ -2030,7 +2030,7 @@ msgstr "Gamescope"
 msgid "Gamescope Settings"
 msgstr "Gamescope beállítások"
 
-#: bottles/frontend/utils/common.py:40 bottles/frontend/views/preferences.py:763
+#: bottles/frontend/utils/common.py:40 bottles/frontend/views/preferences.py:761
 msgid "Gaming"
 msgstr "Játék"
 
@@ -2058,7 +2058,7 @@ msgstr "Vissza"
 msgid "Got It"
 msgstr "Értem"
 
-#: bottles/frontend/views/preferences.py:597
+#: bottles/frontend/views/preferences.py:595
 msgid "Grant Bottles direct access to the runner directory, then select it again."
 msgstr "Közvetlen hozzáférést biztosít a Bottles számára a futókönyvtárhoz, majd válassza ki újra."
 
@@ -2103,7 +2103,7 @@ msgid "High Dynamic Range"
 msgstr "Nagy dinamikatartomány"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:266
+#: bottles/frontend/windows/playtimegraph.py:264
 msgid "Hourly Average: {}"
 msgstr "Óránkénti átlag: {}"
 
@@ -2622,7 +2622,7 @@ msgstr "Minimális operációs rendszer verzió"
 msgid "Miscellaneous"
 msgstr "Vegyes"
 
-#: bottles/frontend/views/bottle_details.py:876
+#: bottles/frontend/views/bottle_details.py:868
 msgid "Missing Runner"
 msgstr "Hiányzó futtató"
 
@@ -2631,7 +2631,7 @@ msgid "Monitor Performance"
 msgstr "Teljesítmény monitorozása"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:277
+#: bottles/frontend/windows/playtimegraph.py:275
 msgid "Monthly Average: {}"
 msgstr "Havi átlag: {}"
 
@@ -2656,7 +2656,7 @@ msgid "Move to Top"
 msgstr "Ugrás a tetejére"
 
 #, python-brace-format
-#: bottles/frontend/utils/sandbox_guard.py:64
+#: bottles/frontend/utils/sandbox_guard.py:63
 msgid "Moving “{0}” into a temporary folder inside the container so the dedicated sandbox can reach it. Files stored next to it are not included, so the program may not work fully."
 msgstr "A „{0}” áthelyezése egy ideiglenes mappába a Wine-környezet belsejében, hogy a dedikált homokozó elérhesse. A mellette tárolt fájlok nem tartoznak bele, így előfordulhat, hogy a program nem működik teljesen."
 
@@ -2680,7 +2680,7 @@ msgstr "NTSync"
 msgid "NVAPI"
 msgstr "NVAPI"
 
-#: bottles/frontend/ui/details-preferences.blp:7 bottles/frontend/ui/dialog-duplicate.blp:40 bottles/frontend/ui/dialog-registry-rules.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:45 bottles/frontend/views/preferences.py:572
+#: bottles/frontend/ui/details-preferences.blp:7 bottles/frontend/ui/dialog-duplicate.blp:40 bottles/frontend/ui/dialog-registry-rules.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:45 bottles/frontend/views/preferences.py:570
 msgid "Name"
 msgstr "Név"
 
@@ -2700,7 +2700,7 @@ msgstr "Natív majd beépített"
 msgid "Needs Administrator"
 msgstr "Rendszergazda szükséges"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:318 bottles/frontend/utils/playtime.py:491 bottles/frontend/windows/playtimegraph.py:375 bottles/frontend/windows/playtimegraph.py:370
+#: bottles/frontend/ui/dialog-playtime-graph.blp:318 bottles/frontend/utils/playtime.py:491 bottles/frontend/windows/playtimegraph.py:373 bottles/frontend/windows/playtimegraph.py:368
 msgid "Never"
 msgstr "Soha"
 
@@ -2765,7 +2765,7 @@ msgstr "Nincs DLL kiválasztva"
 msgid "No DXVK version available."
 msgstr "Nem érhető el DXVK verzió."
 
-#: bottles/frontend/windows/playtimegraph.py:451
+#: bottles/frontend/windows/playtimegraph.py:449
 msgid "No Data"
 msgstr "Nincs adat"
 
@@ -2813,7 +2813,7 @@ msgstr "A közösségi intelligencia nem egyezik"
 msgid "No description provided"
 msgstr "Nincs leírás"
 
-#: bottles/frontend/windows/envvars.py:209
+#: bottles/frontend/windows/envvars.py:181
 msgid "No environment variables defined"
 msgstr "Nincsenek meghatározott környezeti változók"
 
@@ -2841,11 +2841,11 @@ msgstr "Nincs útvonal megadva"
 msgid "No rules yet"
 msgstr "Még nincsenek szabályok"
 
-#: bottles/frontend/views/preferences.py:710
+#: bottles/frontend/views/preferences.py:708
 msgid "No templates cached yet."
 msgstr "Még nincsenek gyorsítótárazott sablonok."
 
-#: bottles/frontend/ui/dialog-env-vars.blp:60 bottles/frontend/windows/envvars.py:263
+#: bottles/frontend/ui/dialog-env-vars.blp:60 bottles/frontend/windows/envvars.py:235
 msgid "No variables selected"
 msgstr "Nincsenek kiválasztva változók"
 
@@ -2853,7 +2853,7 @@ msgstr "Nincsenek kiválasztva változók"
 msgid "Norwegian"
 msgstr "norvég"
 
-#: bottles/frontend/widgets/program.py:390
+#: bottles/frontend/widgets/program.py:389
 msgid "Not Now"
 msgstr "Most nem"
 
@@ -2886,7 +2886,7 @@ msgstr "Értesítések"
 msgid "OBS Game Capture"
 msgstr "OBS játékrögzítés"
 
-#: bottles/frontend/views/bottle_versioning.py:278 bottles/frontend/windows/playtimegraph.py:204
+#: bottles/frontend/views/bottle_versioning.py:277 bottles/frontend/windows/playtimegraph.py:202
 msgid "OK"
 msgstr "Rendben"
 
@@ -2922,7 +2922,7 @@ msgstr "Csak az alább felsorolt változókat örökli"
 msgid "Open Backup Folder"
 msgstr "Nyissa meg a biztonsági mentési mappát"
 
-#: bottles/frontend/utils/flatpak.py:101
+#: bottles/frontend/utils/flatpak.py:100
 msgid "Open Documentation"
 msgstr ""
 
@@ -3086,7 +3086,7 @@ msgstr "Futtatás utáni szkript"
 msgid "Post-run Script Arguments"
 msgstr "Futtatás utáni szkript argumentumok"
 
-#: bottles/frontend/widgets/program.py:456
+#: bottles/frontend/widgets/program.py:454
 msgid "Potential threat detected"
 msgstr "Lehetséges fenyegetés észlelve"
 
@@ -3262,7 +3262,7 @@ msgstr "Kilépés"
 msgid "Quit and reopen Bottles to apply changes."
 msgstr "Lépjen ki, majd nyissa meg újra a Bottles alkalmazást a módosítások alkalmazásához."
 
-#: bottles/frontend/views/preferences.py:457
+#: bottles/frontend/views/preferences.py:455
 msgid "Quit and reopen Bottles to apply the language."
 msgstr "Lépjen ki, majd nyissa meg újra a Bottles alkalmazást a nyelv alkalmazásához."
 
@@ -3302,7 +3302,7 @@ msgstr "Lejátszási statisztikák rögzítése a Bottles-ről indított program
 msgid "Refresh"
 msgstr "Frissítés"
 
-#: bottles/frontend/ui/preferences.blp:293 bottles/frontend/views/preferences.py:570
+#: bottles/frontend/ui/preferences.blp:293 bottles/frontend/views/preferences.py:568
 msgid "Register Runner"
 msgstr "Futtató regisztrálása"
 
@@ -3358,7 +3358,7 @@ msgstr ""
 msgid "Reinstall"
 msgstr "Újratelepítés"
 
-#: bottles/frontend/views/preferences.py:361
+#: bottles/frontend/views/preferences.py:359
 msgid "Relaunch Bottles?"
 msgstr "Bottles újraindítása?"
 
@@ -3370,7 +3370,7 @@ msgstr "Kiadásra jelölt"
 msgid "Remove"
 msgstr "Eltávolítás"
 
-#: bottles/frontend/widgets/program.py:709
+#: bottles/frontend/widgets/program.py:707
 msgid "Remove Desktop Entry"
 msgstr ""
 
@@ -3386,7 +3386,7 @@ msgstr ""
 msgid "Remove every cached prefix template. Bottles will rebuild them when a new container is created, which may take longer."
 msgstr ""
 
-#: bottles/frontend/ui/library-entry.blp:121 bottles/frontend/widgets/program.py:896
+#: bottles/frontend/ui/library-entry.blp:121 bottles/frontend/widgets/program.py:897
 msgid "Remove from Library"
 msgstr "Eltávolítás a könyvtárból"
 
@@ -3394,19 +3394,19 @@ msgstr "Eltávolítás a könyvtárból"
 msgid "Remove from List"
 msgstr "Eltávolítás a listáról"
 
-#: bottles/frontend/views/preferences.py:644
+#: bottles/frontend/views/preferences.py:642
 msgid "Remove from list (keep files)"
 msgstr ""
 
-#: bottles/frontend/views/bottle_details.py:854
+#: bottles/frontend/views/bottle_details.py:850
 msgid "Remove this container from your list, or permanently delete its directory and all files."
 msgstr ""
 
-#: bottles/frontend/views/preferences.py:800
+#: bottles/frontend/views/preferences.py:798
 msgid "Removing all prefix templates will slow down the next container creation while Bottles rebuilds them."
 msgstr ""
 
-#: bottles/frontend/views/preferences.py:778
+#: bottles/frontend/views/preferences.py:776
 msgid "Removing every cache will make Bottles re-download resources and rebuild templates, which can take longer."
 msgstr ""
 
@@ -3459,7 +3459,7 @@ msgstr "Igényli a Steam Windows verziójának palackba való telepítését."
 msgid "Requires Ubisoft Connect installed in the container."
 msgstr "Igényli a Ubisoft Connect palackba való telepítését."
 
-#: bottles/frontend/ui/dialog-program-backups.blp:82 bottles/frontend/windows/playtimegraph.py:140
+#: bottles/frontend/ui/dialog-program-backups.blp:82 bottles/frontend/windows/playtimegraph.py:139
 msgid "Reset"
 msgstr "Reset"
 
@@ -3467,7 +3467,7 @@ msgstr "Reset"
 msgid "Reset Usage Time Statistics"
 msgstr "Használati idő statisztikák visszaállítása"
 
-#: bottles/frontend/windows/playtimegraph.py:133
+#: bottles/frontend/windows/playtimegraph.py:132
 msgid "Reset Usage Time Statistics?"
 msgstr "Használati idő statisztikák visszaállítása?"
 
@@ -3512,7 +3512,7 @@ msgstr "Állapot visszaállítása {}…"
 msgid "Restoring state..."
 msgstr "Állapot visszaállítása..."
 
-#: bottles/frontend/widgets/state.py:122
+#: bottles/frontend/widgets/state.py:120
 msgid "Restoring this state will overwrite the current configuration and cannot be undone."
 msgstr "Ennek az állapotnak a visszaállítása felülírja az aktuális konfigurációt, és nem vonható vissza."
 
@@ -3541,11 +3541,11 @@ msgstr "A szabály részletei"
 msgid "Rule name"
 msgstr "Szabály neve"
 
-#: bottles/frontend/ui/dialog-run-args.blp:33 bottles/frontend/utils/sandbox_guard.py:172 bottles/frontend/views/bottle_details.py:669 bottles/frontend/views/list.py:151
+#: bottles/frontend/ui/dialog-run-args.blp:33 bottles/frontend/utils/sandbox_guard.py:170 bottles/frontend/views/bottle_details.py:669 bottles/frontend/views/list.py:151
 msgid "Run"
 msgstr "Futtatás"
 
-#: bottles/frontend/widgets/program.py:463
+#: bottles/frontend/widgets/program.py:461
 msgid "Run Anyway"
 msgstr "Fuss"
 
@@ -3590,11 +3590,11 @@ msgstr "Futtassa egyszer"
 msgid "Run setup and programs in a restricted environment"
 msgstr "Telepítés és programok futtatása korlátozott környezetben"
 
-#: bottles/frontend/utils/flatpak.py:76
+#: bottles/frontend/utils/flatpak.py:75
 msgid "Run this command on the host:"
 msgstr "Futtassa ezt a parancsot a gazdagépen:"
 
-#: bottles/frontend/utils/sandbox_guard.py:157
+#: bottles/frontend/utils/sandbox_guard.py:155
 msgid "Run without the dedicated sandbox"
 msgstr "Futtasson dedikált homokozó nélkül"
 
@@ -3621,7 +3621,7 @@ msgstr "{0} fut..."
 msgid "Running {0}…"
 msgstr "{0} futtatása…"
 
-#: bottles/frontend/utils/sandbox_guard.py:158
+#: bottles/frontend/utils/sandbox_guard.py:156
 msgid "Runs with the same access as Bottles, without the extra isolation."
 msgstr "Ugyanazzal a hozzáféréssel fut, mint a Bottles, extra leválasztás nélkül."
 
@@ -3653,7 +3653,7 @@ msgstr "Az SMAA küszöbérték meghatározza az élérzékelés érzékenység�
 msgid "Sandbox Settings"
 msgstr "Homokozó beállítások"
 
-#: bottles/frontend/ui/dialog-display.blp:32 bottles/frontend/ui/dialog-gamescope.blp:31 bottles/frontend/ui/dialog-launch-options.blp:33 bottles/frontend/ui/dialog-lsfg-vk.blp:32 bottles/frontend/ui/dialog-mangohud.blp:32 bottles/frontend/ui/dialog-rename.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:34 bottles/frontend/ui/dialog-vmtouch.blp:31 bottles/frontend/views/preferences.py:581
+#: bottles/frontend/ui/dialog-display.blp:32 bottles/frontend/ui/dialog-gamescope.blp:31 bottles/frontend/ui/dialog-launch-options.blp:33 bottles/frontend/ui/dialog-lsfg-vk.blp:32 bottles/frontend/ui/dialog-mangohud.blp:32 bottles/frontend/ui/dialog-rename.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:34 bottles/frontend/ui/dialog-vmtouch.blp:31 bottles/frontend/views/preferences.py:579
 msgid "Save"
 msgstr "Mentés"
 
@@ -3677,7 +3677,7 @@ msgstr "Fájlok keresése fenyegetésekért"
 msgid "Scan executables for malware patterns before running them."
 msgstr "Vizsgálja meg a végrehajtható fájlokat rosszindulatú programokra, mielőtt futtatná őket."
 
-#: bottles/frontend/widgets/program.py:391
+#: bottles/frontend/widgets/program.py:390
 msgid "Scan with Eagle"
 msgstr "Szkennelés a Eagle segítségével"
 
@@ -3749,7 +3749,7 @@ msgstr "Lemez útvonalának kiválasztása"
 msgid "Select Executable"
 msgstr "Végrehajtható fájl kiválasztása"
 
-#: bottles/frontend/views/bottle_details.py:718
+#: bottles/frontend/views/bottle_details.py:717
 msgid "Select Executable for Eagle Analysis"
 msgstr "Válassza a Végrehajtható lehetőséget a Eagle elemzéshez"
 
@@ -3781,7 +3781,7 @@ msgstr "Indítás előtti parancsfájl kiválasztása"
 msgid "Select Resource File"
 msgstr "Erőforrásfájl kiválasztása"
 
-#: bottles/frontend/views/preferences.py:575 bottles/frontend/views/preferences.py:602
+#: bottles/frontend/views/preferences.py:573 bottles/frontend/views/preferences.py:600
 msgid "Select Runner Directory"
 msgstr "Válassza a Futtató címtárat"
 
@@ -3825,11 +3825,11 @@ msgstr "Válasszon ki egy üres könyvtárat"
 msgid "Select files and folders within the container, not the container itself."
 msgstr "A palackban lévő fájlokat és mappákat válassza ki, ne magát a Wine-környezetet."
 
-#: bottles/frontend/views/bottle_details.py:745
+#: bottles/frontend/views/bottle_details.py:744
 msgid "Select the location where to save the backup archive"
 msgstr "Válassza ki a biztonsági mentés archívumának helyét"
 
-#: bottles/frontend/views/bottle_details.py:741
+#: bottles/frontend/views/bottle_details.py:740
 msgid "Select the location where to save the backup config"
 msgstr "Válassza ki a konfiguráció biztonsági mentésének helyét"
 
@@ -4019,7 +4019,7 @@ msgstr "szlovák"
 msgid "Slovenian"
 msgstr "szlovén"
 
-#: bottles/frontend/views/bottle_versioning.py:275
+#: bottles/frontend/views/bottle_versioning.py:274
 msgid "Snapshot Failed"
 msgstr "A pillanatfelvétel nem sikerült"
 
@@ -4039,7 +4039,7 @@ msgstr "Pillanatképek"
 msgid "Social and DRM"
 msgstr "Közösségi és DRM"
 
-#: bottles/frontend/views/preferences.py:764
+#: bottles/frontend/views/preferences.py:762
 msgid "Software"
 msgstr "Szoftver"
 
@@ -4051,7 +4051,7 @@ msgstr "Egyes megjelenítési beállításokat nem sikerült frissíteni."
 msgid "Some registered containers are unavailable:"
 msgstr "Néhány regisztrált Wine-környezet nem elérhető:"
 
-#: bottles/frontend/windows/playtimegraph.py:197
+#: bottles/frontend/windows/playtimegraph.py:196
 msgid "Something went wrong while resetting the statistics."
 msgstr "Hiba történt a statisztika visszaállítása közben."
 
@@ -4161,7 +4161,7 @@ msgid "Stop program"
 msgstr "Program leállítása"
 
 #, python-brace-format
-#: bottles/frontend/widgets/library.py:291 bottles/frontend/widgets/program.py:488
+#: bottles/frontend/widgets/library.py:291 bottles/frontend/widgets/program.py:486
 msgid "Stopping \"{0}\"…"
 msgstr "\"{0}\" megszakítása…"
 
@@ -4233,7 +4233,7 @@ msgstr "Rendszer interakció"
 msgid "System Runners"
 msgstr "Rendszerfutók"
 
-#: bottles/frontend/views/preferences.py:663
+#: bottles/frontend/views/preferences.py:661
 msgid "System Wine is unavailable"
 msgstr "A Wine rendszer nem érhető el"
 
@@ -4265,7 +4265,7 @@ msgstr "Ideiglenes fájlok"
 msgid "Template found, applying…"
 msgstr "Sablon megtalálva, alkalmazás…"
 
-#: bottles/frontend/views/preferences.py:712
+#: bottles/frontend/views/preferences.py:710
 msgid "Templates are created after you make the first container for each environment."
 msgstr "A sablonok minden környezethez az első Wine-környezet elkészítése után jönnek létre."
 
@@ -4295,19 +4295,19 @@ msgstr "A borítókép nem nyitható meg."
 msgid "The cover image could not be saved."
 msgstr "A borítóképet nem sikerült elmenteni."
 
-#: bottles/frontend/widgets/program.py:774
+#: bottles/frontend/widgets/program.py:775
 msgid "The desktop portal and the manual fallback both failed. Check that your desktop entry folders are writable and try again."
 msgstr "Az asztali portál és a manuális tartalék is meghiúsult. Ellenőrizze, hogy az asztali bejegyzés mappái írhatók-e, és próbálja újra."
 
-#: bottles/frontend/widgets/program.py:768
+#: bottles/frontend/widgets/program.py:769
 msgid "The desktop portal and the manual fallback both failed. Close Bottles, run the command below, reopen Bottles and try again."
 msgstr "Az asztali portál és a manuális tartalék is meghiúsult. Zárja be a Bottles-et, futtassa az alábbi parancsot, nyissa meg újra a Bottles-et, és próbálja újra."
 
-#: bottles/frontend/widgets/program.py:760
+#: bottles/frontend/widgets/program.py:761
 msgid "The desktop portal was unavailable, so Bottles used its manual fallback. If the entry does not appear, check the permissions of your desktop entry folders and try again."
 msgstr "Az asztali portál nem volt elérhető, ezért a Bottles a manuális tartalékát használta. Ha a bejegyzés nem jelenik meg, ellenőrizze az asztali bejegyzés mappáinak engedélyeit, és próbálkozzon újra."
 
-#: bottles/frontend/widgets/program.py:754
+#: bottles/frontend/widgets/program.py:755
 msgid "The desktop portal was unavailable, so Bottles used its manual fallback. If the entry does not appear, close Bottles, run the command below, reopen Bottles and try again."
 msgstr "Az asztali portál nem volt elérhető, ezért a Bottles a manuális tartalékát használta. Ha a bejegyzés nem jelenik meg, zárja be a Bottles fájlt, futtassa az alábbi parancsot, nyissa meg újra a Bottles fájlt, és próbálja újra."
 
@@ -4319,7 +4319,7 @@ msgstr "A telepítés nem sikerült. Ennek oka lehet a tároló hibája, befejez
 msgid "The new container versioning system has landed."
 msgstr "Megérkezett az új Wine-környezet-verziókezelő rendszer."
 
-#: bottles/frontend/views/preferences.py:811
+#: bottles/frontend/views/preferences.py:809
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "A környezet következő palackjának létrehozása tovább tart, mert a Bottles-nek újra kell építenie a sablont."
 
@@ -4344,7 +4344,7 @@ msgstr "A programfájl nem található. Ellenőrizze az útvonalat és az esetle
 msgid "The repository is unreachable or no installer is compatible with this container."
 msgstr "A tároló nem elérhető vagy a telepítő nem kompatibilis a palackkal."
 
-#: bottles/frontend/views/bottle_details.py:877
+#: bottles/frontend/views/bottle_details.py:869
 msgid "The runner requested by this container is missing. Restore it using your package manager, add its local directory in Preferences, or explicitly choose another runner for this container."
 msgstr "Hiányzik a Wine-környezet által kért futó. Állítsa vissza a csomagkezelővel, adja hozzá a helyi könyvtárát a Beállításokhoz, vagy válasszon kifejezetten egy másik futót ehhez a palackhoz."
 
@@ -4394,11 +4394,11 @@ msgstr "Ezek a beállítások felülbírálják az alapértelmezett beállítás
 msgid "Third-Party Libraries and Special Thanks"
 msgstr "Külső programkönyvtárak és külön köszönet"
 
-#: bottles/frontend/windows/playtimegraph.py:251
+#: bottles/frontend/windows/playtimegraph.py:249
 msgid "This Week"
 msgstr "Ezen a héten"
 
-#: bottles/frontend/windows/playtimegraph.py:275
+#: bottles/frontend/windows/playtimegraph.py:273
 msgid "This Year"
 msgstr "Idén"
 
@@ -4406,7 +4406,7 @@ msgstr "Idén"
 msgid "This application may work poorly. The installer was configured to provide the best possible experience, but expect glitches, instability and lack of working features."
 msgstr "Ez az alkalmazás rosszul működhet. A telepítő úgy lett beállítva, hogy a lehető legjobb élményt nyújtsa, de számítson hibákra, instabilitásra és a működő funkciók hiányára."
 
-#: bottles/frontend/views/bottle_details.py:954
+#: bottles/frontend/views/bottle_details.py:943
 msgid "This can cause data loss, corruption, and programs to malfunction."
 msgstr "Ez adatvesztést, adatsérülést és hibásan működő programokat eredményezhet."
 
@@ -4454,7 +4454,7 @@ msgstr "Ez a név nem elérhető, kérjük, próbáljon másikat."
 msgid "This override is already managed by Bottles."
 msgstr "Ezt a felülbírálást már a Bottles kezeli."
 
-#: bottles/frontend/utils/sandbox_guard.py:144
+#: bottles/frontend/utils/sandbox_guard.py:143
 msgid "This program"
 msgstr "Ez a program"
 
@@ -4511,7 +4511,7 @@ msgid "This version of Bottles does not seem to provide all the necessary core d
 msgstr "Úgy tűnik, hogy a Bottles ezen verziója nem biztosítja az összes szükséges alapvető függőséget. Kérjük, lépjen kapcsolatba a csomag karbantartójával, vagy használjon hivatalos verziót."
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:134
+#: bottles/frontend/windows/playtimegraph.py:133
 msgid "This will permanently delete all usage time data for \"{}\". This action cannot be undone."
 msgstr "Ez véglegesen törli a \"{}\" összes használati időadatát. Ez a művelet nem vonható vissza."
 
@@ -4531,7 +4531,7 @@ msgstr "Időbélyeg"
 msgid "To add it, please run:"
 msgstr "A hozzáadáshoz futtassa a következőt:"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:106 bottles/frontend/utils/playtime.py:498 bottles/frontend/windows/playtimegraph.py:265
+#: bottles/frontend/ui/dialog-playtime-graph.blp:106 bottles/frontend/utils/playtime.py:498 bottles/frontend/windows/playtimegraph.py:263
 msgid "Today"
 msgstr "Ma"
 
@@ -4596,7 +4596,7 @@ msgstr "Triggerek: {}"
 msgid "Troubleshooting"
 msgstr "Hibakeresés"
 
-#: bottles/frontend/widgets/program.py:468
+#: bottles/frontend/widgets/program.py:466
 msgid "Trust this file and do not warn again"
 msgstr "Bízzon ebben a fájlban, és ne figyelmeztetjen többet"
 
@@ -4629,7 +4629,7 @@ msgid "Unable to Create Container"
 msgstr "Nem sikerült a Wine-környezetet létrehozni"
 
 #, python-brace-format
-#: bottles/frontend/views/preferences.py:652
+#: bottles/frontend/views/preferences.py:650
 msgid "Unavailable: {0}"
 msgstr "Nem elérhető: {0}"
 
@@ -4645,7 +4645,7 @@ msgstr "Eltávolítás"
 msgid "Uninstaller"
 msgstr "Eltávolító"
 
-#: bottles/backend/managers/dependency.py:320 bottles/frontend/ui/installer-entry.blp:42 bottles/frontend/views/preferences.py:772
+#: bottles/backend/managers/dependency.py:320 bottles/frontend/ui/installer-entry.blp:42 bottles/frontend/views/preferences.py:770
 msgid "Unknown"
 msgstr "Ismeretlen"
 
@@ -4766,11 +4766,11 @@ msgid "Usage Time Tracking"
 msgstr "Használati idő követése"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:190
+#: bottles/frontend/windows/playtimegraph.py:189
 msgid "Usage time statistics cannot be reset while \"{}\" is running. Close the program and try again."
 msgstr "A használati idő statisztikája nem állítható vissza, amíg a „{}” fut. Zárja be a programot, és próbálja újra."
 
-#: bottles/frontend/windows/playtimegraph.py:195
+#: bottles/frontend/windows/playtimegraph.py:194
 msgid "Usage time tracking is disabled."
 msgstr "A használati idő követése le van tiltva."
 
@@ -4862,7 +4862,7 @@ msgstr "Találtunk egy vagy több hasonló (vagy megegyező) jelentést. Kérjü
 msgid "Week"
 msgstr "hét"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:142 bottles/frontend/windows/playtimegraph.py:251
+#: bottles/frontend/ui/dialog-playtime-graph.blp:142 bottles/frontend/windows/playtimegraph.py:249
 msgid "Weekly"
 msgstr "Hetente"
 
@@ -4972,7 +4972,7 @@ msgstr "Rendszerleíró kulcsok írása…"
 msgid "Year"
 msgstr "Év"
 
-#: bottles/frontend/windows/playtimegraph.py:275
+#: bottles/frontend/windows/playtimegraph.py:273
 msgid "Yearly"
 msgstr "Évente"
 
@@ -5028,7 +5028,7 @@ msgstr "[Shutdown] tisztítás megkezdése."
 msgid "_Application"
 msgstr "_Alkalmazás"
 
-#: bottles/frontend/ui/bulk-update-dialog.blp:22 bottles/frontend/ui/dialog-crash-report.blp:19 bottles/frontend/ui/dialog-display.blp:25 bottles/frontend/ui/dialog-duplicate.blp:20 bottles/frontend/ui/dialog-file-associations.blp:17 bottles/frontend/ui/dialog-gamescope.blp:24 bottles/frontend/ui/dialog-launch-options.blp:17 bottles/frontend/ui/dialog-lsfg-vk.blp:25 bottles/frontend/ui/dialog-mangohud.blp:25 bottles/frontend/ui/dialog-program-backups.blp:16 bottles/frontend/ui/dialog-upgrade-versioning.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:27 bottles/frontend/ui/dialog-vmtouch.blp:24 bottles/frontend/ui/dialog-winebridge-update.blp:19 bottles/frontend/ui/new-bottle-dialog.blp:23 bottles/frontend/views/bottle_details.py:858 bottles/frontend/views/bottle_details.py:956 bottles/frontend/views/preferences.py:366 bottles/frontend/views/preferences.py:828 bottles/frontend/widgets/state.py:126
+#: bottles/frontend/ui/bulk-update-dialog.blp:22 bottles/frontend/ui/dialog-crash-report.blp:19 bottles/frontend/ui/dialog-display.blp:25 bottles/frontend/ui/dialog-duplicate.blp:20 bottles/frontend/ui/dialog-file-associations.blp:17 bottles/frontend/ui/dialog-gamescope.blp:24 bottles/frontend/ui/dialog-launch-options.blp:17 bottles/frontend/ui/dialog-lsfg-vk.blp:25 bottles/frontend/ui/dialog-mangohud.blp:25 bottles/frontend/ui/dialog-program-backups.blp:16 bottles/frontend/ui/dialog-upgrade-versioning.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:27 bottles/frontend/ui/dialog-vmtouch.blp:24 bottles/frontend/ui/dialog-winebridge-update.blp:19 bottles/frontend/ui/new-bottle-dialog.blp:23 bottles/frontend/views/bottle_details.py:854 bottles/frontend/views/bottle_details.py:945 bottles/frontend/views/preferences.py:364 bottles/frontend/views/preferences.py:825 bottles/frontend/widgets/state.py:124
 msgid "_Cancel"
 msgstr "_Mégse"
 
@@ -5036,11 +5036,11 @@ msgstr "_Mégse"
 msgid "_Cancel Creation"
 msgstr "_Létrehozás megszakítása"
 
-#: bottles/frontend/ui/dialog-dependency-install.blp:80 bottles/frontend/ui/dialog-winebridge-update.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:276 bottles/frontend/widgets/program.py:744
+#: bottles/frontend/ui/dialog-dependency-install.blp:80 bottles/frontend/ui/dialog-winebridge-update.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:276 bottles/frontend/widgets/program.py:745
 msgid "_Close"
 msgstr "_Bezárás"
 
-#: bottles/frontend/ui/preferences.blp:379 bottles/frontend/ui/preferences.blp:412 bottles/frontend/views/preferences.py:829 bottles/frontend/views/preferences.py:735
+#: bottles/frontend/ui/preferences.blp:379 bottles/frontend/ui/preferences.blp:412 bottles/frontend/views/preferences.py:826 bottles/frontend/views/preferences.py:733
 msgid "_Delete"
 msgstr "_Törlés"
 
@@ -5048,15 +5048,15 @@ msgstr "_Törlés"
 msgid "_Delete All"
 msgstr "_Összes törlése"
 
-#: bottles/frontend/views/bottle_details.py:860
+#: bottles/frontend/views/bottle_details.py:856
 msgid "_Delete Files"
 msgstr "_Fájlok törlése"
 
-#: bottles/frontend/views/new_bottle_dialog.py:447
+#: bottles/frontend/views/new_bottle_dialog.py:445
 msgid "_Delete and Cancel"
 msgstr "_Törlés és Mégse"
 
-#: bottles/frontend/utils/flatpak.py:112 bottles/frontend/views/bottle_details.py:881 bottles/frontend/views/bottle_details.py:690
+#: bottles/frontend/utils/flatpak.py:111 bottles/frontend/views/bottle_details.py:873 bottles/frontend/views/bottle_details.py:689
 msgid "_Dismiss"
 msgstr "_Elutasítás"
 
@@ -5064,19 +5064,19 @@ msgstr "_Elutasítás"
 msgid "_Gaming"
 msgstr "_Játékok"
 
-#: bottles/frontend/views/new_bottle_dialog.py:446
+#: bottles/frontend/views/new_bottle_dialog.py:444
 msgid "_Keep Waiting"
 msgstr "_Várjon tovább"
 
-#: bottles/frontend/views/preferences.py:367
+#: bottles/frontend/views/preferences.py:365
 msgid "_Relaunch"
 msgstr "Új_raindítás"
 
-#: bottles/frontend/views/bottle_details.py:859
+#: bottles/frontend/views/bottle_details.py:855
 msgid "_Remove from List"
 msgstr "_Eltávolítás a listából"
 
-#: bottles/frontend/widgets/state.py:127
+#: bottles/frontend/widgets/state.py:125
 msgid "_Restore"
 msgstr "_Visszaállítás"
 
@@ -5299,12 +5299,12 @@ msgid "{} saved"
 msgstr "{} mentve"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:221
+#: bottles/frontend/windows/playtimegraph.py:219
 msgid "{} – {}"
 msgstr "{} – {}"
 
 #, python-brace-format
-#: bottles/frontend/utils/sandbox_guard.py:149
+#: bottles/frontend/utils/sandbox_guard.py:147
 msgid "“{0}” is stored outside the container, where the dedicated sandbox can't reach it. Choose how to launch it this time:"
 msgstr "A „{0}” a palackon kívül van tárolva, ahol a dedikált homokozó nem érheti el. Válassza ki, hogyan indítsa el ezúttal:"
 

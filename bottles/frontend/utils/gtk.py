@@ -19,7 +19,7 @@ from functools import wraps
 from inspect import signature
 from typing import Optional
 
-from gi.repository import Gdk, GLib, GObject, Gtk
+from gi.repository import Gdk, GLib, GObject, Gtk, Pango
 
 from bottles.frontend.utils.sh import ShUtils
 
@@ -77,17 +77,51 @@ class FontScaleManager:
 
 class GtkUtils:
     @staticmethod
-    def create_full_width_string_list_factory() -> Gtk.SignalListItemFactory:
+    def create_version_list_factory(row) -> Gtk.SignalListItemFactory:
+        """Keep version names readable without losing the selected-item marker."""
         factory = Gtk.SignalListItemFactory()
+        owner = row.weak_ref()
 
         def setup(_factory, list_item):
-            list_item.set_child(Gtk.Label(xalign=0))
+            box = Gtk.Box(spacing=6)
+            label = Gtk.Label(
+                xalign=0, wrap=True, wrap_mode=Pango.WrapMode.WORD_CHAR,
+                max_width_chars=48, width_chars=1,
+            )
+            label.set_hexpand(True)
+            box.append(label)
+            box.append(Gtk.Image(
+                icon_name="object-select-symbolic",
+                accessible_role=Gtk.AccessibleRole.PRESENTATION,
+            ))
+            list_item.set_child(box)
+
+        def update_selection(combo, _pspec, list_item):
+            icon = list_item.get_child().get_last_child()
+            icon.set_opacity(
+                1.0 if combo.get_selected_item() == list_item.get_item() else 0.0
+            )
 
         def bind(_factory, list_item):
-            list_item.get_child().set_label(list_item.get_item().get_string())
+            combo = owner()
+            label = list_item.get_child().get_first_child()
+            text = list_item.get_item().get_string()
+            label.set_label(text)
+            label.set_tooltip_text(text)
+            update_selection(combo, None, list_item)
+            list_item._selection_handler = combo.connect(
+                "notify::selected-item", update_selection, list_item
+            )
+
+        def unbind(_factory, list_item):
+            combo = owner()
+            if combo is not None:
+                combo.disconnect(list_item._selection_handler)
+            del list_item._selection_handler
 
         factory.connect("setup", setup)
         factory.connect("bind", bind)
+        factory.connect("unbind", unbind)
         return factory
 
     @staticmethod

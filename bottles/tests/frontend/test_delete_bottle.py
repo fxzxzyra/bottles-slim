@@ -1,114 +1,75 @@
-# ruff: noqa: E402
-
 from types import SimpleNamespace
 
 import pytest
-
+from gi.repository import Adw
 
 from bottles.backend.models.config import BottleConfig
 from bottles.frontend.views import bottle_details
 from bottles.frontend.views.bottle_details import BottleView
 
 
-class FakeDialog:
-    def __init__(self, events):
-        self.events = events
-        self.response = None
-
-    def add_response(self, *_args):
-        pass
-
-    def set_response_appearance(self, *_args):
-        pass
-
-    def connect(self, _signal, callback):
-        self.response = callback
-
-    def present(self):
-        pass
-
-    def destroy(self):
-        self.events.append("destroy")
-
-
 @pytest.fixture
-def harness(monkeypatch):
+def harness(monkeypatch, iterate_until):
     events = []
     callbacks = []
-    dialog = FakeDialog(events)
-
-    monkeypatch.setattr(
-        bottle_details,
-        "Adw",
-        SimpleNamespace(
-            MessageDialog=SimpleNamespace(new=lambda *_args: dialog),
-            ResponseAppearance=SimpleNamespace(DESTRUCTIVE=object()),
-        ),
+    window = Adw.Window()
+    window.page_list = SimpleNamespace(
+        disable_bottle=lambda _config: events.append("navigate"),
+        update_bottles_list=lambda: events.append("refresh"),
     )
-    def run_async(*_args, **kwargs):
-        events.append("delete")
+
+    def run_async(operation, **kwargs):
+        events.append("delete" if operation is view.manager.delete_bottle else "forget")
         callbacks.append(kwargs["callback"])
 
     monkeypatch.setattr(bottle_details, "RunAsync", run_async)
-    monkeypatch.setattr(
-        bottle_details.GLib,
-        "idle_add",
-        lambda callback, *_args: events.append("idle") or callback(),
-    )
-
     view = SimpleNamespace(
-        config=BottleConfig(Name="Bottle"),
-        manager=SimpleNamespace(delete_bottle=lambda **_kwargs: None, forget_bottle=lambda **_kwargs: None),
-        window=SimpleNamespace(
-            page_list=SimpleNamespace(
-                disable_bottle=lambda _config: events.append("navigate"),
-                update_bottles_list=lambda: events.append("refresh"),
-            )
+        config=BottleConfig(Name="Container"),
+        manager=SimpleNamespace(
+            delete_bottle=lambda **_kwargs: None,
+            forget_bottle=lambda **_kwargs: None,
         ),
+        window=window,
     )
-    return view, dialog, events, callbacks
+    window.present()
+    iterate_until(window.get_mapped)
+    try:
+        yield view, events, callbacks
+    finally:
+        window.destroy()
 
 
-def test_delete_closes_the_dialog_before_leaving_the_page(harness):
-    view, dialog, events, _callbacks = harness
-
+def test_delete_closes_confirmation_and_schedules_deletion(harness, respond_to_alert, iterate_until):
+    view, events, callbacks = harness
     BottleView._BottleView__confirm_delete(view, None)
-    dialog.response(dialog, "ok")
+    respond_to_alert(view.window, "ok")
+    iterate_until(lambda: "navigate" in events)
+    assert view.window.get_visible_dialog() is None
+    assert events == ["delete", "navigate"]
+    assert len(callbacks) == 1
 
-    assert events[0] == "destroy"
-    assert events.index("destroy") < events.index("navigate")
-    assert "delete" in events
 
-
-def test_cancelling_delete_only_closes_the_dialog(harness):
-    view, dialog, events, callbacks = harness
-
+def test_cancelling_delete_preserves_the_container(harness, respond_to_alert):
+    view, events, callbacks = harness
     BottleView._BottleView__confirm_delete(view, None)
-    dialog.response(dialog, "cancel")
-
-    assert events == ["destroy"]
+    respond_to_alert(view.window, "cancel")
+    assert events == []
     assert callbacks == []
 
 
-def test_delete_refreshes_list_from_async_callback(harness):
-    view, dialog, events, callbacks = harness
-
+def test_delete_refreshes_list_from_async_callback(harness, respond_to_alert, iterate_until):
+    view, events, callbacks = harness
     BottleView._BottleView__confirm_delete(view, None)
-    dialog.response(dialog, "ok")
+    respond_to_alert(view.window, "ok")
+    iterate_until(lambda: bool(callbacks))
     assert "refresh" not in events
-
     callbacks[0](True, None)
-
     assert events[-1] == "refresh"
 
 
-def test_forget_uses_the_registration_operation(harness, monkeypatch):
-    view, dialog, events, callbacks = harness
-    calls = []
-    view.manager.forget_bottle = lambda **kw: calls.append("forget")
-    def run(operation, **kwargs):
-        operation(config=kwargs["config"])
-    monkeypatch.setattr(bottle_details, "RunAsync", run)
+def test_forget_uses_registration_operation_without_deleting_files(harness, respond_to_alert, iterate_until):
+    view, events, callbacks = harness
     BottleView._BottleView__confirm_delete(view, None)
-    dialog.response(dialog, "forget")
-    assert calls == ["forget"]
+    respond_to_alert(view.window, "forget")
+    iterate_until(lambda: bool(callbacks))
+    assert events == ["forget", "navigate"]

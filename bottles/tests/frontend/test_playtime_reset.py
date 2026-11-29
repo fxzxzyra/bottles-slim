@@ -43,7 +43,7 @@ def test_reset_invalidates_the_shared_program_cache(tmp_path):
         tracker.shutdown()
 
 
-def test_reset_dialog_cancel_preserves_stats_and_confirm_clears_them(tmp_path):
+def test_reset_dialog_cancel_preserves_stats_and_confirm_clears_them(tmp_path, respond_to_alert):
     tracker = ProcessSessionTracker(db_path=str(tmp_path / "playtime.sqlite"))
     Adw.init()
     window = Gtk.Window()
@@ -63,16 +63,15 @@ def test_reset_dialog_cancel_preserves_stats_and_confirm_clears_them(tmp_path):
         window.manager = manager
         parent = SimpleNamespace(window=window, manager=manager, update_playtime=Mock())
         dialog = PlaytimeGraphDialog(parent, "Game", program_id, "test")
+        dialog.present()
 
         dialog.btn_reset.emit("clicked")
-        confirmation = next(w for w in Gtk.Window.get_toplevels() if isinstance(w, Adw.MessageDialog))
-        confirmation.response("cancel")
+        respond_to_alert(dialog, "cancel")
         assert tracker.get_totals("test", program_id) is not None
         parent.update_playtime.assert_not_called()
 
         dialog.btn_reset.emit("clicked")
-        confirmation = next(w for w in Gtk.Window.get_toplevels() if isinstance(w, Adw.MessageDialog))
-        confirmation.response("reset")
+        respond_to_alert(dialog, "reset")
         assert tracker.get_totals("test", program_id) is None
         parent.update_playtime.assert_called_once()
     finally:

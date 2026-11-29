@@ -1,4 +1,4 @@
-/* Fix and improvements for Adwaita theme (plus custom widgets) */
+/* Application-specific widgets; standard controls use Adwaita styling. */
 
 .custom_warning {
   background-color: alpha(@warning_bg_color, .15);
@@ -10,21 +10,6 @@
 
 .current-state {
   background-color: alpha(@accent_bg_color, .12);
-}
-
-.description {
-  opacity: 0.6;
-}
-
-/* extra buttons styles */
-.btn_undecorated {
-  border: 0;
-  background: none;
-  box-shadow: none;
-}
-
-.btn_small {
-  padding: 0 15px;
 }
 
 /* tags */
@@ -50,42 +35,6 @@
   background-color: @view_bg_color;
   color: @view_fg_color;
   border: 1px solid alpha(currentColor, .15);
-}
-
-.borderless,
-.borderless button.combo,
-.borderless button {
-  border: 0;
-  background-color: transparent;
-  background-image: none;
-  border-radius: 0;
-  box-shadow: none;
-}
-
-.plain button.combo,
-.plain-label {
-  opacity: .8;
-}
-
-.no-padding {
-  margin: 0;
-  padding: 0;
-}
-
-.heading_1 {
-  font-family: "Cantarell", sans-serif;
-  font-size: 21px;
-  font-weight: bold;
-}
-
-entry.heading_1 {
-  margin: 0 0 0 -8px;
-}
-
-/* This will be removed when all themes will fix .suggested-action with .circular:
-   https://gitlab.gnome.org/GNOME/gtk/-/commit/83eeeb6a19b3b7671a82605bc99cd85974d5c78e */
-.circular-button {
-  border-radius: 20px;
 }
 
 /* Grades */
@@ -114,41 +63,13 @@ entry.heading_1 {
 }
 
 /* Library */
-.library-entry {
-  border: 1px solid alpha(currentColor, .07);
-  border-radius: 12px;
-  background-color: alpha(currentColor, .04);
-  box-shadow: none;
-}
-
-.library-entry:hover,
-.library-entry:focus-within {
-  border-color: alpha(@accent_color, .8);
-  box-shadow: none;
-}
-
 .library-entry-launch {
   border-radius: 12px;
-  background: transparent;
-  box-shadow: none;
   padding: 0;
-}
-
-.library-entry-launch:hover,
-.library-entry-launch:active,
-.library-entry-launch:focus,
-.library-entry-launch:focus-visible {
-  background: transparent;
-  box-shadow: none;
-  outline: none;
 }
 
 .library-entry-details {
   border-top: 1px solid alpha(currentColor, .07);
-}
-
-.library-content-btn {
-  color: #ffffff;
 }
 
 /* programs bottom bar */

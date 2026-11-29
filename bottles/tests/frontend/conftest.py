@@ -70,3 +70,32 @@ def widget_texts():
         return result
 
     return collect
+
+
+@pytest.fixture
+def respond_to_alert(iterate_until):
+    from gi.repository import Gtk
+
+    def descendants(widget):
+        child = widget.get_first_child()
+        while child is not None:
+            yield child
+            yield from descendants(child)
+            child = child.get_next_sibling()
+
+    def respond(window, response):
+        dialog = window.get_visible_dialog()
+        assert isinstance(dialog, Adw.AlertDialog)
+        iterate_until(dialog.get_mapped)
+        button = next(
+            child for child in descendants(dialog)
+            if isinstance(child, Gtk.Button)
+            and child.get_label() == dialog.get_response_label(response)
+        )
+        responses = []
+        dialog.connect("response", lambda _dialog, value: responses.append(value))
+        button.emit("clicked")
+        iterate_until(lambda: responses == [response] and window.get_visible_dialog() is not dialog)
+        return dialog
+
+    return respond

@@ -175,9 +175,9 @@ class PreferencesView(Adw.PreferencesPage):
         )
         self.queue = details.queue
         self.details = details
-        self.combo_runner.set_list_factory(
-            GtkUtils.create_full_width_string_list_factory()
-        )
+        for name in ("runner", "d7vk", "dxvk", "vkd3d", "nvapi", "latencyflex"):
+            row = getattr(self, f"combo_{name}")
+            row.set_list_factory(GtkUtils.create_version_list_factory(row))
 
         steam_runtimes = RuntimeManager.get_runtimes("steam")
         self.row_steam_runtime.set_visible(True)

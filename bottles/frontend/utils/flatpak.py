@@ -62,10 +62,9 @@ def _copy_command(parent, command: str) -> None:
 
 
 def show_external_folder_access_dialog(parent, path: str) -> None:
-    dialog = Adw.MessageDialog.new(
-        parent,
-        _("Folder Access Required"),
-        _(
+    dialog = Adw.AlertDialog(
+        heading=_("Folder Access Required"),
+        body=_(
             "Bottles needs direct Flatpak access to this folder for reliable container storage. Grant access, restart Bottles, then select the folder again."
         ),
     )
@@ -111,7 +110,7 @@ def show_external_folder_access_dialog(parent, path: str) -> None:
     dialog.set_extra_child(box)
     dialog.add_response("dismiss", _("_Dismiss"))
     dialog.set_close_response("dismiss")
-    dialog.present()
+    dialog.present(parent)
 
 
 def resolve_bottles_directory(parent, path: str) -> Optional[str]:

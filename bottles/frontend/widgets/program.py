@@ -373,10 +373,9 @@ class ProgramEntry(Adw.ActionRow):
         )
 
     def __offer_eagle_scan(self, path):
-        dialog = Adw.MessageDialog.new(
-            self.window,
-            _("Did the app close unexpectedly?"),
-            _(
+        dialog = Adw.AlertDialog(
+            heading=_("Did the app close unexpectedly?"),
+            body=_(
                 '"{0}" closed right after starting. Scan it with Eagle to check '
                 "for missing dependencies, packers or known threats?"
             ).format(self.program["name"]),
@@ -397,7 +396,7 @@ class ProgramEntry(Adw.ActionRow):
                 self.view_bottle.analyze_with_eagle(path)
 
         dialog.connect("response", on_response)
-        dialog.present()
+        dialog.present(self.window)
 
     @staticmethod
     def __file_sha256(path):
@@ -451,10 +450,9 @@ class ProgramEntry(Adw.ActionRow):
         self.__reset_buttons()
         names = ", ".join(dict.fromkeys(f["name"] for f in findings))
 
-        dialog = Adw.MessageDialog.new(
-            self.window,
-            _("Potential threat detected"),
-            _(
+        dialog = Adw.AlertDialog(
+            heading=_("Potential threat detected"),
+            body=_(
                 '"{0}" matches patterns associated with malware ({1}). Bottles '
                 "strongly advises against running it."
             ).format(self.program["name"], names),
@@ -481,7 +479,7 @@ class ProgramEntry(Adw.ActionRow):
             self.__launch_program(with_terminal)
 
         dialog.connect("response", on_response)
-        dialog.present()
+        dialog.present(self.window)
 
 
     def stop_process(self, widget):
@@ -715,7 +713,10 @@ class ProgramEntry(Adw.ActionRow):
             result, os.environ.get("FLATPAK_ID")
         )
 
-        dialog = Adw.MessageDialog.new(self.window, title, description)
+        dialog = Adw.AlertDialog(
+            heading=title,
+            body=description,
+        )
         if command:
             command_box = Gtk.Box(spacing=6)
             command_box.set_margin_top(6)
@@ -742,7 +743,7 @@ class ProgramEntry(Adw.ActionRow):
             dialog.set_extra_child(command_box)
 
         dialog.add_response("close", _("_Close"))
-        dialog.present()
+        dialog.present(self.window)
 
     @staticmethod
     def __desktop_entry_fallback_content(

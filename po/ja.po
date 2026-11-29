@@ -20,17 +20,17 @@ msgid "\"{0}\" added"
 msgstr "\"{0}\" を追加しました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:904
+#: bottles/frontend/widgets/program.py:905
 msgid "\"{0}\" added to your Steam library"
 msgstr "\"{0}\" を Steam ライブラリに追加しました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:836
+#: bottles/frontend/widgets/program.py:837
 msgid "\"{0}\" added to your library"
 msgstr "\"{0}\" をライブラリに追加しました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:379
+#: bottles/frontend/widgets/program.py:378
 msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for missing dependencies, packers or known threats?"
 msgstr "「{0}」は起動直後に終了しました。 Eagle でスキャンして、不足している依存関係、パッカー、または既知の脅威を確認しますか?"
 
@@ -40,7 +40,7 @@ msgid "\"{0}\" failed to install"
 msgstr "\"{0}\" のインストールに失敗しました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:524
+#: bottles/frontend/widgets/program.py:522
 msgid "\"{0}\" hidden"
 msgstr "\"{0}\" を非表示にしました"
 
@@ -50,12 +50,12 @@ msgid "\"{0}\" installed"
 msgstr "\"{0}\" をインストールしました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:457
+#: bottles/frontend/widgets/program.py:455
 msgid "\"{0}\" matches patterns associated with malware ({1}). Bottles strongly advises against running it."
 msgstr "「{0}」は、マルウェア ({1}) に関連付けられたパターンと一致します。 Bottles は、実行しないことを強くお勧めします。"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:559
+#: bottles/frontend/widgets/program.py:557
 msgid "\"{0}\" removed"
 msgstr "\"{0}\" を削除しました"
 
@@ -65,17 +65,17 @@ msgid "\"{0}\" removed from the library."
 msgstr "「{0}」がライブラリから削除されました。"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:886
+#: bottles/frontend/widgets/program.py:887
 msgid "\"{0}\" removed from your library"
 msgstr "「{0}」がライブラリから削除されました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:594
+#: bottles/frontend/widgets/program.py:592
 msgid "\"{0}\" renamed to \"{1}\""
 msgstr "\"{0}\" を \"{1}\" に名前変更しました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:526
+#: bottles/frontend/widgets/program.py:524
 msgid "\"{0}\" showed"
 msgstr "\"{0}\" を表示しました"
 
@@ -95,7 +95,7 @@ msgid "%s Available"
 msgstr "%s 使用可能"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:747
+#: bottles/frontend/views/preferences.py:745
 msgid "%s template"
 msgstr "%s テンプレート"
 
@@ -111,7 +111,7 @@ msgstr "0%"
 msgid "00:00"
 msgstr "00:00"
 
-#: bottles/frontend/windows/playtimegraph.py:373 bottles/frontend/windows/playtimegraph.py:368
+#: bottles/frontend/windows/playtimegraph.py:371 bottles/frontend/windows/playtimegraph.py:366
 msgid "0h 0m"
 msgstr "0時0分"
 
@@ -119,7 +119,7 @@ msgstr "0時0分"
 msgid "64-bit is recommended for most users"
 msgstr "ほとんどのユーザーには 64 ビットが推奨されます"
 
-#: bottles/frontend/windows/playtimegraph.py:451
+#: bottles/frontend/windows/playtimegraph.py:449
 msgid "<1m"
 msgstr "<1m"
 
@@ -177,7 +177,7 @@ msgstr "{0} に対してアクティブ"
 msgid "Add"
 msgstr "追加"
 
-#: bottles/frontend/ui/program-entry.blp:57 bottles/frontend/widgets/program.py:709
+#: bottles/frontend/ui/program-entry.blp:57 bottles/frontend/widgets/program.py:707
 msgid "Add Desktop Entry"
 msgstr "デスクトップエントリを追加"
 
@@ -206,7 +206,7 @@ msgstr "プログラムの追加と起動"
 msgid "Add launch argument {argument} (community evidence x{evidence})"
 msgstr "起動引数 {argument} を追加 (コミュニティ証拠 x{evidence})"
 
-#: bottles/frontend/ui/program-entry.blp:53 bottles/frontend/widgets/program.py:896
+#: bottles/frontend/ui/program-entry.blp:53 bottles/frontend/widgets/program.py:897
 msgid "Add to Library"
 msgstr "ライブラリに追加"
 
@@ -266,7 +266,7 @@ msgstr "すべてのメッセージ"
 msgid "All prefix templates"
 msgstr "すべてのプレフィックス テンプレート"
 
-#: bottles/frontend/windows/envvars.py:268
+#: bottles/frontend/windows/envvars.py:240
 msgid "All system environment variables will be inherited"
 msgstr "すべてのシステム環境変数が継承されます"
 
@@ -274,7 +274,7 @@ msgstr "すべてのシステム環境変数が継承されます"
 msgid "All triggers"
 msgstr "すべてのトリガー"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155 bottles/frontend/windows/generic.py:24
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
 msgid "An error has occurred."
 msgstr "エラーが発生しました。"
 
@@ -287,7 +287,7 @@ msgstr "スナップショットの作成中にエラーが発生しました: {
 msgid "An installation error occurred. Restart Bottles to read the Crash Report or run it via terminal to read the output."
 msgstr "インストールエラーが発生しました。Bottles を再起動してクラッシュレポートを読み取るか、ターミナルから実行して出力を読み取ります。"
 
-#: bottles/frontend/views/bottle_details.py:721
+#: bottles/frontend/views/bottle_details.py:720
 msgid "Analyse"
 msgstr "分析する"
 
@@ -369,16 +369,16 @@ msgstr "環境を適用しています: {0}…"
 msgid "Architecture"
 msgstr "アーキテクチャ"
 
-#: bottles/frontend/views/bottle_details.py:953
+#: bottles/frontend/views/bottle_details.py:942
 msgid "Are you sure you want to force stop all processes?"
 msgstr "すべてのプロセスを強制終了してもよろしいですか?"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:853
+#: bottles/frontend/views/bottle_details.py:849
 msgid "Are you sure you want to permanently delete \"{}\"?"
 msgstr "\"{}\" を完全に削除してもよろしいですか?"
 
-#: bottles/frontend/widgets/state.py:121
+#: bottles/frontend/widgets/state.py:119
 msgid "Are you sure you want to restore this state?"
 msgstr "この状態を復元してもよろしいですか?"
 
@@ -420,7 +420,7 @@ msgstr "平均: 0 時間 0 分"
 msgid "Backing up {0}"
 msgstr "{0} をバックアップしています"
 
-#: bottles/frontend/views/bottle_details.py:747
+#: bottles/frontend/views/bottle_details.py:746
 msgid "Backup"
 msgstr "バックアップ"
 
@@ -429,17 +429,17 @@ msgid "Backup Folder"
 msgstr "バックアップフォルダー"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:753
+#: bottles/frontend/views/bottle_details.py:752
 msgid "Backup cancelled for \"{0}\""
 msgstr "「{0}」のバックアップがキャンセルされました"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:758
+#: bottles/frontend/views/bottle_details.py:757
 msgid "Backup created for \"{0}\""
 msgstr "\"{0}\" のバックアップを作成しました"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:762
+#: bottles/frontend/views/bottle_details.py:761
 msgid "Backup failed for \"{0}\""
 msgstr "\"{0}\" のバックアップに失敗しました"
 
@@ -460,7 +460,7 @@ msgstr "バックアップ"
 msgid "Backups to Keep"
 msgstr "保存すべきバックアップ"
 
-#: bottles/frontend/views/bottle_details.py:685
+#: bottles/frontend/views/bottle_details.py:684
 msgid "Be Aware of Sandbox"
 msgstr "サンドボックスについての注意"
 
@@ -498,7 +498,7 @@ msgstr "前回、Bottles はクラッシュしました。開発者がこの不�
 msgid "Bottles has a whole new Versioning System that is not backwards compatible.\n\nTo continue using versioning we need to re-initialize the container repository. This will not delete data from your container but will delete all existing snapshots and create a new one.\n\nIf you need to go back to a previous snapshot before continuing, close this window and restore the snapshot, then reopen the container to show this window again.\n\nThe old system will be discontinued in one of the next releases."
 msgstr "Bottles には、下位互換性のないまったく新しいバージョン管理システムがあります。\n\nバージョニングを引き続き使用するには、Wine 実行環境 リポジトリを再初期化する必要があります。これによりWine 実行環境からデータは削除されませんが、既存のスナップショットがすべて削除され、新しいスナップショットが作成されます。\n\n続行する前に前のスナップショットに戻る必要がある場合は、このウィンドウを閉じてスナップショットを復元し、Wine 実行環境を再度開いてこのウィンドウを再度表示します。\n\n古いシステムは次のリリースで廃止される予定です。"
 
-#: bottles/frontend/views/bottle_details.py:686
+#: bottles/frontend/views/bottle_details.py:685
 msgid "Bottles is running in a sandbox, a restricted permission environment needed to keep you safe. If the program won't run, consider moving inside the container (3 dots icon on the top), then launch from there."
 msgstr "Bottles はサンドボックス内 (ユーザーを安全にするために権限が制限された環境) で実行しています。プログラムを実行できない場合、プログラムをWine 実行環境内に移動して (上部の3点アイコン)、そこから起動してみてください。"
 
@@ -510,11 +510,11 @@ msgstr "Bottles はオフラインモードで実行中です。DLL は利用で
 msgid "Bottles is running in offline mode, so dependencies are not available."
 msgstr "Bottles はオフラインモードで実行中です。依存関係は利用できません。"
 
-#: bottles/frontend/utils/flatpak.py:68
+#: bottles/frontend/utils/flatpak.py:67
 msgid "Bottles needs direct Flatpak access to this folder for reliable container storage. Grant access, restart Bottles, then select the folder again."
 msgstr "Bottles は、Wine 実行環境を確実に保管するために、このフォルダーに Flatpak から直接アクセスする必要があります。アクセスを許可し、Bottles を再起動して、フォルダーを再度選択します。"
 
-#: bottles/frontend/views/preferences.py:362
+#: bottles/frontend/views/preferences.py:360
 msgid "Bottles needs to be relaunched to use the updated repositories.\n\nBe sure to close every program launched from Bottles before relaunching Bottles, as not doing so can cause data loss, corruption and programs to malfunction."
 msgstr "更新されたリポジトリを使用するには、Bottles を再起動する必要があります。\n\nBottles を再起動する前に、Bottles から起動したすべてのプログラムを必ず閉じてください。そうしないと、データの損失、破損、プログラムの誤動作が発生する可能性があります。"
 
@@ -595,12 +595,12 @@ msgid "Cache work directory"
 msgstr "キャッシュ作業ディレクトリ"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:759
+#: bottles/frontend/views/preferences.py:757
 msgid "Cached prefix for the %s environment"
 msgstr "%s 環境のキャッシュされたプレフィックス"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:754
+#: bottles/frontend/views/preferences.py:752
 msgid "Cached prefix for the %s environment, created on %s"
 msgstr "%s で作成された、%s 環境のキャッシュされたプレフィックス"
 
@@ -616,15 +616,15 @@ msgstr "計算中..."
 msgid "Calculating…"
 msgstr "計算中…"
 
-#: bottles/frontend/utils/sandbox_guard.py:148
+#: bottles/frontend/utils/sandbox_guard.py:146
 msgid "Can't reach this program in the sandbox"
 msgstr "サンドボックス内のこのプログラムにアクセスできません"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:75 bottles/frontend/utils/sandbox_guard.py:171 bottles/frontend/views/preferences.py:580 bottles/frontend/windows/playtimegraph.py:139
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: bottles/frontend/views/new_bottle_dialog.py:441
+#: bottles/frontend/views/new_bottle_dialog.py:439
 msgid "Cancel Container Creation?"
 msgstr ""
 
@@ -636,11 +636,11 @@ msgstr ""
 msgid "Cancellation requested. Stopping after the current step…"
 msgstr ""
 
-#: bottles/frontend/views/new_bottle_dialog.py:473
+#: bottles/frontend/views/new_bottle_dialog.py:471
 msgid "Cancellation requested. Waiting for current step to finish before cleaning up…"
 msgstr ""
 
-#: bottles/frontend/views/new_bottle_dialog.py:442
+#: bottles/frontend/views/new_bottle_dialog.py:440
 msgid "Cancelling now will stop the setup once the current step finishes and remove any files created so far."
 msgstr ""
 
@@ -648,7 +648,7 @@ msgstr ""
 msgid "Cancelling..."
 msgstr ""
 
-#: bottles/frontend/views/new_bottle_dialog.py:462 bottles/frontend/views/new_bottle_dialog.py:465 bottles/frontend/widgets/component.py:279 bottles/frontend/windows/winebridgeupdate.py:102
+#: bottles/frontend/views/new_bottle_dialog.py:460 bottles/frontend/views/new_bottle_dialog.py:463 bottles/frontend/widgets/component.py:279 bottles/frontend/windows/winebridgeupdate.py:102
 msgid "Cancelling…"
 msgstr ""
 
@@ -813,7 +813,7 @@ msgstr "DLL パスをクリアします"
 msgid "Clear Selection"
 msgstr "選択をクリア"
 
-#: bottles/frontend/views/preferences.py:789
+#: bottles/frontend/views/preferences.py:787
 msgid "Clearing the temp cache removes downloaded archives and extracted files, so future installs may take longer."
 msgstr "一時キャッシュをクリアすると、ダウンロードされたアーカイブと抽出されたファイルが削除されるため、今後のインストールにはさらに時間がかかる可能性があります。"
 
@@ -1010,15 +1010,15 @@ msgstr "システムのどの変数がこのWine 実行環境内のプログラ�
 msgid "Copied to clipboard"
 msgstr "クリップボードにコピーされました"
 
-#: bottles/frontend/utils/sandbox_guard.py:163
+#: bottles/frontend/utils/sandbox_guard.py:161
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "ファイルをWine 実行環境内の一時フォルダーにコピーします。隣に保存されているファイルは含まれないため、完全に動作しない可能性があります。"
 
-#: bottles/frontend/utils/flatpak.py:92 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:730
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "コピーコマンド"
 
-#: bottles/frontend/utils/sandbox_guard.py:162
+#: bottles/frontend/utils/sandbox_guard.py:160
 msgid "Copy into the container and keep the sandbox"
 msgstr "Wine 実行環境にコピーしてサンドボックスを保持します"
 
@@ -1026,7 +1026,7 @@ msgstr "Wine 実行環境にコピーしてサンドボックスを保持しま�
 msgid "Copy only the selected save data instead of creating a snapshot of the whole container."
 msgstr "Wine 実行環境全体のスナップショットを作成するのではなく、選択した保存データのみをコピーします。"
 
-#: bottles/frontend/windows/generic.py:90 bottles/frontend/windows/generic.py:135 bottles/frontend/windows/generic.py:180
+#: bottles/frontend/windows/generic.py:72 bottles/frontend/windows/generic.py:117 bottles/frontend/windows/generic.py:162
 msgid "Copy to clipboard"
 msgstr "クリップボードにコピー"
 
@@ -1034,7 +1034,7 @@ msgstr "クリップボードにコピー"
 msgid "Copying files…"
 msgstr "ファイルをコピーしています…"
 
-#: bottles/frontend/utils/sandbox_guard.py:63
+#: bottles/frontend/utils/sandbox_guard.py:62
 msgid "Copying into the container"
 msgstr "Wine 実行環境にコピーしています"
 
@@ -1043,12 +1043,12 @@ msgstr "Wine 実行環境にコピーしています"
 msgid "Copyright © 2017 {developer_name}"
 msgstr "著作権 © 2017 {developer_name}"
 
-#: bottles/frontend/windows/playtimegraph.py:201
+#: bottles/frontend/windows/playtimegraph.py:199
 msgid "Could Not Reset Usage Time Statistics"
 msgstr "使用時間統計をリセットできませんでした"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:572
+#: bottles/frontend/widgets/program.py:570
 msgid "Could not access the desktop entry for \"{0}\""
 msgstr "「{0}」のデスクトップ エントリにアクセスできませんでした"
 
@@ -1060,12 +1060,12 @@ msgstr "このファイルを分析できませんでした。"
 msgid "Could not change the synchronization mode."
 msgstr "同期モードを変更できませんでした。"
 
-#: bottles/frontend/utils/sandbox_guard.py:116
+#: bottles/frontend/utils/sandbox_guard.py:115
 msgid "Could not copy the file into the container."
 msgstr "ファイルをWine 実行環境にコピーできませんでした。"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:643
+#: bottles/frontend/widgets/program.py:641
 msgid "Could not create a Desktop Entry for \"{0}\""
 msgstr "「{0}」のデスクトップ エントリを作成できませんでした"
 
@@ -1082,12 +1082,12 @@ msgstr "インストーラーをロードできませんでした。もう一度
 msgid "Could not read the DPI scaling mode."
 msgstr "DPI スケーリング モードを読み取れませんでした。"
 
-#: bottles/frontend/views/bottle_details.py:837
+#: bottles/frontend/views/bottle_details.py:834
 msgid "Could not remove the container."
 msgstr "Wine 実行環境を取り外すことができませんでした。"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:547 bottles/frontend/widgets/program.py:676
+#: bottles/frontend/widgets/program.py:545 bottles/frontend/widgets/program.py:674
 msgid "Could not remove the desktop entry for \"{0}\""
 msgstr "「{0}」のデスクトップ エントリを削除できませんでした"
 
@@ -1105,12 +1105,12 @@ msgid "Could not update Wine HIDRAW preferences"
 msgstr "Wine HIDRAW 設定を更新できませんでした"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:807
+#: bottles/frontend/widgets/program.py:808
 msgid "Could not update file associations for \"{0}\""
 msgstr "「{0}」のファイルの関連付けを更新できませんでした"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:610
+#: bottles/frontend/widgets/program.py:608
 msgid "Could not update the desktop entry for \"{0}\""
 msgstr "「{0}」のデスクトップ エントリを更新できませんでした"
 
@@ -1264,12 +1264,12 @@ msgstr "DXVK"
 msgid "DXVK NVAPI"
 msgstr "DXVK NVAPI"
 
-#: bottles/frontend/windows/playtimegraph.py:265
+#: bottles/frontend/windows/playtimegraph.py:263
 msgid "Daily"
 msgstr "毎日"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:253
+#: bottles/frontend/windows/playtimegraph.py:251
 msgid "Daily Average: {}"
 msgstr "日次平均: {}"
 
@@ -1349,20 +1349,20 @@ msgstr "ブランチの削除"
 msgid "Delete Container…"
 msgstr "Wine 実行環境を削除…"
 
-#: bottles/frontend/views/preferences.py:777
+#: bottles/frontend/views/preferences.py:775
 msgid "Delete all caches?"
 msgstr "すべてのキャッシュを削除しますか?"
 
-#: bottles/frontend/views/preferences.py:799
+#: bottles/frontend/views/preferences.py:797
 msgid "Delete all prefix templates?"
 msgstr "すべてのプレフィックス テンプレートを削除しますか?"
 
-#: bottles/frontend/views/preferences.py:788
+#: bottles/frontend/views/preferences.py:786
 msgid "Delete temp cache?"
 msgstr "一時キャッシュを削除しますか?"
 
 #, python-format
-#: bottles/frontend/views/preferences.py:810
+#: bottles/frontend/views/preferences.py:808
 msgid "Delete the %s template?"
 msgstr "%s テンプレートを削除しますか?"
 
@@ -1415,21 +1415,21 @@ msgstr "依存関係の名前"
 msgid "Description"
 msgstr "説明"
 
-#: bottles/frontend/widgets/program.py:766
+#: bottles/frontend/widgets/program.py:767
 msgid "Desktop Entry Could Not Be Created"
 msgstr "デスクトップエントリを作成できませんでした"
 
-#: bottles/frontend/widgets/program.py:752
+#: bottles/frontend/widgets/program.py:753
 msgid "Desktop Entry Created Manually"
 msgstr "デスクトップ エントリが手動で作成されました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:650
+#: bottles/frontend/widgets/program.py:648
 msgid "Desktop Entry created for \"{0}\""
 msgstr "\"{0}\" のデスクトップエントリを作成しました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:684
+#: bottles/frontend/widgets/program.py:682
 msgid "Desktop Entry removed for \"{0}\""
 msgstr "「{0}」のデスクトップ エントリが削除されました"
 
@@ -1445,11 +1445,11 @@ msgstr "詳細"
 msgid "Detect Crashes"
 msgstr "クラッシュの検出"
 
-#: bottles/frontend/widgets/program.py:378
+#: bottles/frontend/widgets/program.py:377
 msgid "Did the app close unexpectedly?"
 msgstr "アプリが予期せず終了しましたか?"
 
-#: bottles/frontend/views/preferences.py:573
+#: bottles/frontend/views/preferences.py:571
 msgid "Directory"
 msgstr "ディレクトリ"
 
@@ -1502,7 +1502,7 @@ msgstr "ディスプレイ設定を更新しました"
 msgid "Display unstable versions of components and installers."
 msgstr "コンポーネントとインストーラーの不安定なバージョンを表示します。"
 
-#: bottles/frontend/widgets/program.py:462
+#: bottles/frontend/widgets/program.py:460
 msgid "Do Not Run"
 msgstr "実行しないでください"
 
@@ -1637,11 +1637,11 @@ msgstr "エッジ検出"
 msgid "Edit"
 msgstr "編集"
 
-#: bottles/frontend/views/preferences.py:570
+#: bottles/frontend/views/preferences.py:568
 msgid "Edit Runner"
 msgstr "ランナーを編集"
 
-#: bottles/frontend/views/preferences.py:640 bottles/frontend/views/preferences.py:654
+#: bottles/frontend/views/preferences.py:638 bottles/frontend/views/preferences.py:652
 msgid "Edit Runner Registration"
 msgstr "ランナーの登録情報を編集"
 
@@ -1780,7 +1780,7 @@ msgstr "実験的な機能"
 msgid "Explorer"
 msgstr "エクスプローラー"
 
-#: bottles/frontend/views/bottle_details.py:743
+#: bottles/frontend/views/bottle_details.py:742
 msgid "Export"
 msgstr "エクスポート"
 
@@ -1893,7 +1893,7 @@ msgid "File Extensions"
 msgstr "ファイル拡張子"
 
 #, python-brace-format
-#: bottles/frontend/widgets/program.py:800
+#: bottles/frontend/widgets/program.py:801
 msgid "File associations updated for \"{0}\""
 msgstr "「{0}」のファイルの関連付けが更新されました"
 
@@ -1933,7 +1933,7 @@ msgstr "フライト コントローラー (HIDRAW)"
 msgid "Flow Scale"
 msgstr "フロースケール"
 
-#: bottles/frontend/utils/flatpak.py:67
+#: bottles/frontend/utils/flatpak.py:66
 msgid "Folder Access Required"
 msgstr "フォルダーへのアクセスが必要です"
 
@@ -1953,7 +1953,7 @@ msgstr "すべてのプロセスを強制終了"
 msgid "Force Stop all Processes (Native method)"
 msgstr "すべてのプロセスを強制停止します (ネイティブ方式)"
 
-#: bottles/frontend/views/bottle_details.py:957
+#: bottles/frontend/views/bottle_details.py:946
 msgid "Force _Stop"
 msgstr "強制終了(_S)"
 
@@ -2029,7 +2029,7 @@ msgstr "Gamescope"
 msgid "Gamescope Settings"
 msgstr "Gamescope の設定"
 
-#: bottles/frontend/utils/common.py:40 bottles/frontend/views/preferences.py:763
+#: bottles/frontend/utils/common.py:40 bottles/frontend/views/preferences.py:761
 msgid "Gaming"
 msgstr "ゲーム"
 
@@ -2057,7 +2057,7 @@ msgstr "戻る"
 msgid "Got It"
 msgstr "分かりました"
 
-#: bottles/frontend/views/preferences.py:597
+#: bottles/frontend/views/preferences.py:595
 msgid "Grant Bottles direct access to the runner directory, then select it again."
 msgstr "Bottles にランナー ディレクトリへの直接アクセスを許可し、再度選択します。"
 
@@ -2102,7 +2102,7 @@ msgid "High Dynamic Range"
 msgstr "ハイダイナミックレンジ"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:266
+#: bottles/frontend/windows/playtimegraph.py:264
 msgid "Hourly Average: {}"
 msgstr "時間平均: {}"
 
@@ -2621,7 +2621,7 @@ msgstr "OS の最小バージョン"
 msgid "Miscellaneous"
 msgstr "その他"
 
-#: bottles/frontend/views/bottle_details.py:876
+#: bottles/frontend/views/bottle_details.py:868
 msgid "Missing Runner"
 msgstr "不足しているランナー"
 
@@ -2630,7 +2630,7 @@ msgid "Monitor Performance"
 msgstr "パフォーマンスを監視"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:277
+#: bottles/frontend/windows/playtimegraph.py:275
 msgid "Monthly Average: {}"
 msgstr "月平均: {}"
 
@@ -2655,7 +2655,7 @@ msgid "Move to Top"
 msgstr "トップへ移動"
 
 #, python-brace-format
-#: bottles/frontend/utils/sandbox_guard.py:64
+#: bottles/frontend/utils/sandbox_guard.py:63
 msgid "Moving “{0}” into a temporary folder inside the container so the dedicated sandbox can reach it. Files stored next to it are not included, so the program may not work fully."
 msgstr "専用サンドボックスがアクセスできるように、「{0}」をWine 実行環境内の一時フォルダーに移動します。隣に保存されているファイルは含まれないため、プログラムが完全に動作しない可能性があります。"
 
@@ -2679,7 +2679,7 @@ msgstr "NTSync"
 msgid "NVAPI"
 msgstr "NVAPI"
 
-#: bottles/frontend/ui/details-preferences.blp:7 bottles/frontend/ui/dialog-duplicate.blp:40 bottles/frontend/ui/dialog-registry-rules.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:45 bottles/frontend/views/preferences.py:572
+#: bottles/frontend/ui/details-preferences.blp:7 bottles/frontend/ui/dialog-duplicate.blp:40 bottles/frontend/ui/dialog-registry-rules.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:45 bottles/frontend/views/preferences.py:570
 msgid "Name"
 msgstr "名前"
 
@@ -2699,7 +2699,7 @@ msgstr "ネイティブが利用できなければ組み込みを使う"
 msgid "Needs Administrator"
 msgstr "管理者が必要です"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:318 bottles/frontend/utils/playtime.py:491 bottles/frontend/windows/playtimegraph.py:375 bottles/frontend/windows/playtimegraph.py:370
+#: bottles/frontend/ui/dialog-playtime-graph.blp:318 bottles/frontend/utils/playtime.py:491 bottles/frontend/windows/playtimegraph.py:373 bottles/frontend/windows/playtimegraph.py:368
 msgid "Never"
 msgstr "決してしない"
 
@@ -2764,7 +2764,7 @@ msgstr "DLL が選択されていません"
 msgid "No DXVK version available."
 msgstr "使用可能な DXVK バージョンはありません。"
 
-#: bottles/frontend/windows/playtimegraph.py:451
+#: bottles/frontend/windows/playtimegraph.py:449
 msgid "No Data"
 msgstr "データがありません"
 
@@ -2812,7 +2812,7 @@ msgstr "コミュニティ インテリジェンスに一致するものがあ�
 msgid "No description provided"
 msgstr "説明がありません"
 
-#: bottles/frontend/windows/envvars.py:209
+#: bottles/frontend/windows/envvars.py:181
 msgid "No environment variables defined"
 msgstr "環境変数が定義されていません"
 
@@ -2840,11 +2840,11 @@ msgstr "パスが設定されていません"
 msgid "No rules yet"
 msgstr "まだルールがありません"
 
-#: bottles/frontend/views/preferences.py:710
+#: bottles/frontend/views/preferences.py:708
 msgid "No templates cached yet."
 msgstr "テンプレートがまだキャッシュされていません。"
 
-#: bottles/frontend/ui/dialog-env-vars.blp:60 bottles/frontend/windows/envvars.py:263
+#: bottles/frontend/ui/dialog-env-vars.blp:60 bottles/frontend/windows/envvars.py:235
 msgid "No variables selected"
 msgstr "変数が選択されていません"
 
@@ -2852,7 +2852,7 @@ msgstr "変数が選択されていません"
 msgid "Norwegian"
 msgstr "ノルウェー語"
 
-#: bottles/frontend/widgets/program.py:390
+#: bottles/frontend/widgets/program.py:389
 msgid "Not Now"
 msgstr "今ではありません"
 
@@ -2885,7 +2885,7 @@ msgstr "通知"
 msgid "OBS Game Capture"
 msgstr "OBS ゲームキャプチャ"
 
-#: bottles/frontend/views/bottle_versioning.py:278 bottles/frontend/windows/playtimegraph.py:204
+#: bottles/frontend/views/bottle_versioning.py:277 bottles/frontend/windows/playtimegraph.py:202
 msgid "OK"
 msgstr "OK"
 
@@ -2921,7 +2921,7 @@ msgstr "以下にリストされている変数のみを継承します"
 msgid "Open Backup Folder"
 msgstr "バックアップ フォルダーを開く"
 
-#: bottles/frontend/utils/flatpak.py:101
+#: bottles/frontend/utils/flatpak.py:100
 msgid "Open Documentation"
 msgstr "オープンドキュメント"
 
@@ -3085,7 +3085,7 @@ msgstr "起動後スクリプト"
 msgid "Post-run Script Arguments"
 msgstr "実行後のスクリプト引数"
 
-#: bottles/frontend/widgets/program.py:456
+#: bottles/frontend/widgets/program.py:454
 msgid "Potential threat detected"
 msgstr "潜在的な脅威が検出されました"
 
@@ -3261,7 +3261,7 @@ msgstr "終了"
 msgid "Quit and reopen Bottles to apply changes."
 msgstr "Bottles を終了して再度開き、変更を適用します。"
 
-#: bottles/frontend/views/preferences.py:457
+#: bottles/frontend/views/preferences.py:455
 msgid "Quit and reopen Bottles to apply the language."
 msgstr "言語を適用するには、Bottles を終了して再度開きます。"
 
@@ -3301,7 +3301,7 @@ msgstr "Bottles から起動されたプログラムの再生時間統計を記�
 msgid "Refresh"
 msgstr "更新"
 
-#: bottles/frontend/ui/preferences.blp:293 bottles/frontend/views/preferences.py:570
+#: bottles/frontend/ui/preferences.blp:293 bottles/frontend/views/preferences.py:568
 msgid "Register Runner"
 msgstr "ランナーを登録"
 
@@ -3357,7 +3357,7 @@ msgstr "レジストリ ルールはローカルに保存され、オンデマ�
 msgid "Reinstall"
 msgstr "再インストール"
 
-#: bottles/frontend/views/preferences.py:361
+#: bottles/frontend/views/preferences.py:359
 msgid "Relaunch Bottles?"
 msgstr "Bottles を再起動しますか？"
 
@@ -3369,7 +3369,7 @@ msgstr "リリース候補版"
 msgid "Remove"
 msgstr "削除"
 
-#: bottles/frontend/widgets/program.py:709
+#: bottles/frontend/widgets/program.py:707
 msgid "Remove Desktop Entry"
 msgstr "デスクトップ エントリの削除"
 
@@ -3385,7 +3385,7 @@ msgstr "キャッシュされたダウンロードとテンプレートをすべ
 msgid "Remove every cached prefix template. Bottles will rebuild them when a new container is created, which may take longer."
 msgstr "キャッシュされたすべてのプレフィックス テンプレートを削除します。 Bottles は新しいWine 実行環境の作成時にそれらを再構築しますが、これにはさらに時間がかかる場合があります。"
 
-#: bottles/frontend/ui/library-entry.blp:121 bottles/frontend/widgets/program.py:896
+#: bottles/frontend/ui/library-entry.blp:121 bottles/frontend/widgets/program.py:897
 msgid "Remove from Library"
 msgstr "ライブラリから削除"
 
@@ -3393,19 +3393,19 @@ msgstr "ライブラリから削除"
 msgid "Remove from List"
 msgstr "一覧から削除"
 
-#: bottles/frontend/views/preferences.py:644
+#: bottles/frontend/views/preferences.py:642
 msgid "Remove from list (keep files)"
 msgstr "リストから削除 (ファイルを保持)"
 
-#: bottles/frontend/views/bottle_details.py:854
+#: bottles/frontend/views/bottle_details.py:850
 msgid "Remove this container from your list, or permanently delete its directory and all files."
 msgstr "このWine 実行環境をリストから削除するか、そのディレクトリとすべてのファイルを完全に削除してください。"
 
-#: bottles/frontend/views/preferences.py:800
+#: bottles/frontend/views/preferences.py:798
 msgid "Removing all prefix templates will slow down the next container creation while Bottles rebuilds them."
 msgstr "すべてのプレフィックス テンプレートを削除すると、Bottles がWine 実行環境を再構築する間、次のWine 実行環境の作成が遅くなります。"
 
-#: bottles/frontend/views/preferences.py:778
+#: bottles/frontend/views/preferences.py:776
 msgid "Removing every cache will make Bottles re-download resources and rebuild templates, which can take longer."
 msgstr "すべてのキャッシュを削除すると、Bottles がリソースを再ダウンロードし、テンプレートを再構築するため、時間がかかる可能性があります。"
 
@@ -3458,7 +3458,7 @@ msgstr "Wine 実行環境に Windows 用 Steam のインストールが必要で
 msgid "Requires Ubisoft Connect installed in the container."
 msgstr "Wine 実行環境に Ubisoft Connect のインストールが必要です。"
 
-#: bottles/frontend/ui/dialog-program-backups.blp:82 bottles/frontend/windows/playtimegraph.py:140
+#: bottles/frontend/ui/dialog-program-backups.blp:82 bottles/frontend/windows/playtimegraph.py:139
 msgid "Reset"
 msgstr "リセット"
 
@@ -3466,7 +3466,7 @@ msgstr "リセット"
 msgid "Reset Usage Time Statistics"
 msgstr "使用時間統計のリセット"
 
-#: bottles/frontend/windows/playtimegraph.py:133
+#: bottles/frontend/windows/playtimegraph.py:132
 msgid "Reset Usage Time Statistics?"
 msgstr "使用時間統計をリセットしますか?"
 
@@ -3511,7 +3511,7 @@ msgstr "状態 {} に復元しています…"
 msgid "Restoring state..."
 msgstr "状態を復元中..."
 
-#: bottles/frontend/widgets/state.py:122
+#: bottles/frontend/widgets/state.py:120
 msgid "Restoring this state will overwrite the current configuration and cannot be undone."
 msgstr "この状態を復元すると現在の構成が上書きされ、元に戻すことはできません。"
 
@@ -3540,11 +3540,11 @@ msgstr "ルールの詳細"
 msgid "Rule name"
 msgstr "ルール名"
 
-#: bottles/frontend/ui/dialog-run-args.blp:33 bottles/frontend/utils/sandbox_guard.py:172 bottles/frontend/views/bottle_details.py:669 bottles/frontend/views/list.py:151
+#: bottles/frontend/ui/dialog-run-args.blp:33 bottles/frontend/utils/sandbox_guard.py:170 bottles/frontend/views/bottle_details.py:669 bottles/frontend/views/list.py:151
 msgid "Run"
 msgstr "実行"
 
-#: bottles/frontend/widgets/program.py:463
+#: bottles/frontend/widgets/program.py:461
 msgid "Run Anyway"
 msgstr "とにかく実行する"
 
@@ -3589,11 +3589,11 @@ msgstr "1 回実行"
 msgid "Run setup and programs in a restricted environment"
 msgstr "制限された環境でセットアップとプログラムを実行する"
 
-#: bottles/frontend/utils/flatpak.py:76
+#: bottles/frontend/utils/flatpak.py:75
 msgid "Run this command on the host:"
 msgstr "ホスト上で次のコマンドを実行します。"
 
-#: bottles/frontend/utils/sandbox_guard.py:157
+#: bottles/frontend/utils/sandbox_guard.py:155
 msgid "Run without the dedicated sandbox"
 msgstr "専用サンドボックスなしで実行する"
 
@@ -3620,7 +3620,7 @@ msgstr "{0} を実行中..."
 msgid "Running {0}…"
 msgstr "{0} を実行中…"
 
-#: bottles/frontend/utils/sandbox_guard.py:158
+#: bottles/frontend/utils/sandbox_guard.py:156
 msgid "Runs with the same access as Bottles, without the extra isolation."
 msgstr "追加の分離なしで、Bottles と同じアクセスで実行します。"
 
@@ -3652,7 +3652,7 @@ msgstr "SMAA しきい値は、エッジ検出の感度を指定します。値�
 msgid "Sandbox Settings"
 msgstr "サンドボックスの設定"
 
-#: bottles/frontend/ui/dialog-display.blp:32 bottles/frontend/ui/dialog-gamescope.blp:31 bottles/frontend/ui/dialog-launch-options.blp:33 bottles/frontend/ui/dialog-lsfg-vk.blp:32 bottles/frontend/ui/dialog-mangohud.blp:32 bottles/frontend/ui/dialog-rename.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:34 bottles/frontend/ui/dialog-vmtouch.blp:31 bottles/frontend/views/preferences.py:581
+#: bottles/frontend/ui/dialog-display.blp:32 bottles/frontend/ui/dialog-gamescope.blp:31 bottles/frontend/ui/dialog-launch-options.blp:33 bottles/frontend/ui/dialog-lsfg-vk.blp:32 bottles/frontend/ui/dialog-mangohud.blp:32 bottles/frontend/ui/dialog-rename.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:34 bottles/frontend/ui/dialog-vmtouch.blp:31 bottles/frontend/views/preferences.py:579
 msgid "Save"
 msgstr "保存"
 
@@ -3676,7 +3676,7 @@ msgstr "ファイルをスキャンして脅威を検出する"
 msgid "Scan executables for malware patterns before running them."
 msgstr "実行可能ファイルを実行する前に、マルウェア パターンをスキャンします。"
 
-#: bottles/frontend/widgets/program.py:391
+#: bottles/frontend/widgets/program.py:390
 msgid "Scan with Eagle"
 msgstr "Eagle でスキャン"
 
@@ -3748,7 +3748,7 @@ msgstr "ドライブのパスを選択"
 msgid "Select Executable"
 msgstr "実行可能ファイルを選択"
 
-#: bottles/frontend/views/bottle_details.py:718
+#: bottles/frontend/views/bottle_details.py:717
 msgid "Select Executable for Eagle Analysis"
 msgstr "Eagle 分析用の実行可能ファイルの選択"
 
@@ -3780,7 +3780,7 @@ msgstr "起動前のスクリプトを選択"
 msgid "Select Resource File"
 msgstr "リソースファイルを選択"
 
-#: bottles/frontend/views/preferences.py:575 bottles/frontend/views/preferences.py:602
+#: bottles/frontend/views/preferences.py:573 bottles/frontend/views/preferences.py:600
 msgid "Select Runner Directory"
 msgstr "ランナーのディレクトリを選択"
 
@@ -3824,11 +3824,11 @@ msgstr "空のディレクトリを選択してください"
 msgid "Select files and folders within the container, not the container itself."
 msgstr "Wine 実行環境自体ではなく、Wine 実行環境内のファイルとフォルダーを選択してください。"
 
-#: bottles/frontend/views/bottle_details.py:745
+#: bottles/frontend/views/bottle_details.py:744
 msgid "Select the location where to save the backup archive"
 msgstr "バックアップアーカイブの保存先を選択してください"
 
-#: bottles/frontend/views/bottle_details.py:741
+#: bottles/frontend/views/bottle_details.py:740
 msgid "Select the location where to save the backup config"
 msgstr "バックアップ設定の保存先を選択してください"
 
@@ -4018,7 +4018,7 @@ msgstr "スロバキア語"
 msgid "Slovenian"
 msgstr "スロベニア語"
 
-#: bottles/frontend/views/bottle_versioning.py:275
+#: bottles/frontend/views/bottle_versioning.py:274
 msgid "Snapshot Failed"
 msgstr "スナップショットが失敗しました"
 
@@ -4038,7 +4038,7 @@ msgstr "スナップショット"
 msgid "Social and DRM"
 msgstr "ソーシャルと DRM"
 
-#: bottles/frontend/views/preferences.py:764
+#: bottles/frontend/views/preferences.py:762
 msgid "Software"
 msgstr "ソフトウェア"
 
@@ -4050,7 +4050,7 @@ msgstr "一部の表示設定を更新できませんでした。"
 msgid "Some registered containers are unavailable:"
 msgstr "一部の登録済みWine 実行環境は利用できません:"
 
-#: bottles/frontend/windows/playtimegraph.py:197
+#: bottles/frontend/windows/playtimegraph.py:196
 msgid "Something went wrong while resetting the statistics."
 msgstr "統計のリセット中に問題が発生しました。"
 
@@ -4160,7 +4160,7 @@ msgid "Stop program"
 msgstr "プログラムを停止します"
 
 #, python-brace-format
-#: bottles/frontend/widgets/library.py:291 bottles/frontend/widgets/program.py:488
+#: bottles/frontend/widgets/library.py:291 bottles/frontend/widgets/program.py:486
 msgid "Stopping \"{0}\"…"
 msgstr "\"{0}\" を停止しています…"
 
@@ -4233,7 +4233,7 @@ msgstr "システム相互作用"
 msgid "System Runners"
 msgstr "システム ランナー"
 
-#: bottles/frontend/views/preferences.py:663
+#: bottles/frontend/views/preferences.py:661
 msgid "System Wine is unavailable"
 msgstr "システム Wine が使用できません"
 
@@ -4265,7 +4265,7 @@ msgstr "一時ファイル"
 msgid "Template found, applying…"
 msgstr "見つかったテンプレートを適用しています…"
 
-#: bottles/frontend/views/preferences.py:712
+#: bottles/frontend/views/preferences.py:710
 msgid "Templates are created after you make the first container for each environment."
 msgstr "テンプレートは、各環境の最初のWine 実行環境を作成した後に作成されます。"
 
@@ -4295,19 +4295,19 @@ msgstr "カバー画像を開けませんでした。"
 msgid "The cover image could not be saved."
 msgstr "カバー画像を保存できませんでした。"
 
-#: bottles/frontend/widgets/program.py:774
+#: bottles/frontend/widgets/program.py:775
 msgid "The desktop portal and the manual fallback both failed. Check that your desktop entry folders are writable and try again."
 msgstr "デスクトップ ポータルと手動フォールバックの両方が失敗しました。デスクトップエントリフォルダが書き込み可能であることを確認して、もう一度試してください。"
 
-#: bottles/frontend/widgets/program.py:768
+#: bottles/frontend/widgets/program.py:769
 msgid "The desktop portal and the manual fallback both failed. Close Bottles, run the command below, reopen Bottles and try again."
 msgstr "デスクトップ ポータルと手動フォールバックの両方が失敗しました。 Bottles を閉じ、以下のコマンドを実行し、Bottles を再度開いて再試行します。"
 
-#: bottles/frontend/widgets/program.py:760
+#: bottles/frontend/widgets/program.py:761
 msgid "The desktop portal was unavailable, so Bottles used its manual fallback. If the entry does not appear, check the permissions of your desktop entry folders and try again."
 msgstr "デスクトップ ポータルが利用できないため、Bottles は手動フォールバックを使用しました。エントリが表示されない場合は、デスクトップ エントリ フォルダのアクセス許可を確認して、再試行してください。"
 
-#: bottles/frontend/widgets/program.py:754
+#: bottles/frontend/widgets/program.py:755
 msgid "The desktop portal was unavailable, so Bottles used its manual fallback. If the entry does not appear, close Bottles, run the command below, reopen Bottles and try again."
 msgstr "デスクトップ ポータルが利用できないため、Bottles は手動フォールバックを使用しました。エントリが表示されない場合は、Bottles を閉じ、以下のコマンドを実行し、Bottles を再度開いて再試行してください。"
 
@@ -4319,7 +4319,7 @@ msgstr "インストールに失敗しました。これは、リポジトリエ
 msgid "The new container versioning system has landed."
 msgstr "新しいWine 実行環境用バージョン管理システムが利用可能になりました。"
 
-#: bottles/frontend/views/preferences.py:811
+#: bottles/frontend/views/preferences.py:809
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "Bottles がテンプレートを再構築する必要があるため、この環境の次のWine 実行環境の作成には時間がかかります。"
 
@@ -4344,7 +4344,7 @@ msgstr "プログラム ファイルが見つかりませんでした。その�
 msgid "The repository is unreachable or no installer is compatible with this container."
 msgstr "リポジトリに到達できないか、このWine 実行環境と互換性のあるインストーラーがありません。"
 
-#: bottles/frontend/views/bottle_details.py:877
+#: bottles/frontend/views/bottle_details.py:869
 msgid "The runner requested by this container is missing. Restore it using your package manager, add its local directory in Preferences, or explicitly choose another runner for this container."
 msgstr "このWine 実行環境で要求されたランナーが見つかりません。パッケージ マネージャーを使用して復元するか、環境設定でローカル ディレクトリを追加するか、このWine 実行環境の別のランナーを明示的に選択します。"
 
@@ -4394,11 +4394,11 @@ msgstr "これらの設定は、この実行可能ファイルのデフォルト
 msgid "Third-Party Libraries and Special Thanks"
 msgstr "サードパーティーのライブラリと Special Thanks"
 
-#: bottles/frontend/windows/playtimegraph.py:251
+#: bottles/frontend/windows/playtimegraph.py:249
 msgid "This Week"
 msgstr "今週"
 
-#: bottles/frontend/windows/playtimegraph.py:275
+#: bottles/frontend/windows/playtimegraph.py:273
 msgid "This Year"
 msgstr "今年"
 
@@ -4406,7 +4406,7 @@ msgstr "今年"
 msgid "This application may work poorly. The installer was configured to provide the best possible experience, but expect glitches, instability and lack of working features."
 msgstr "このアプリケーションは正常に動作しない可能性があります。インストーラーは可能な限り最高のエクスペリエンスを提供するように構成されていますが、不具合、不安定性、動作する機能の欠如が予想されます。"
 
-#: bottles/frontend/views/bottle_details.py:954
+#: bottles/frontend/views/bottle_details.py:943
 msgid "This can cause data loss, corruption, and programs to malfunction."
 msgstr "データの消滅、破壊、プログラムの異常動作の原因となる可能性があります。"
 
@@ -4454,7 +4454,7 @@ msgstr "この名前は利用できません、ほかの名前をお試しくだ
 msgid "This override is already managed by Bottles."
 msgstr "このオーバーライドはすでに Bottles によって管理されています。"
 
-#: bottles/frontend/utils/sandbox_guard.py:144
+#: bottles/frontend/utils/sandbox_guard.py:143
 msgid "This program"
 msgstr "このプログラム"
 
@@ -4511,7 +4511,7 @@ msgid "This version of Bottles does not seem to provide all the necessary core d
 msgstr "このバージョンの Bottles には必須の依存関係が不足しているようです。パッケージの管理者に不具合を報告するか、公式のバージョンを使用してください。"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:134
+#: bottles/frontend/windows/playtimegraph.py:133
 msgid "This will permanently delete all usage time data for \"{}\". This action cannot be undone."
 msgstr "これにより、「{}」のすべての使用時間データが完全に削除されます。この操作は元に戻すことができません。"
 
@@ -4531,7 +4531,7 @@ msgstr "タイムスタンプ"
 msgid "To add it, please run:"
 msgstr "追加するには、次を実行してください。"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:106 bottles/frontend/utils/playtime.py:498 bottles/frontend/windows/playtimegraph.py:265
+#: bottles/frontend/ui/dialog-playtime-graph.blp:106 bottles/frontend/utils/playtime.py:498 bottles/frontend/windows/playtimegraph.py:263
 msgid "Today"
 msgstr "今日"
 
@@ -4596,7 +4596,7 @@ msgstr "トリガー: {}"
 msgid "Troubleshooting"
 msgstr "トラブルシューティング"
 
-#: bottles/frontend/widgets/program.py:468
+#: bottles/frontend/widgets/program.py:466
 msgid "Trust this file and do not warn again"
 msgstr "このファイルを信頼し、再度警告しません"
 
@@ -4629,7 +4629,7 @@ msgid "Unable to Create Container"
 msgstr "Wine 実行環境を作成できませんでした"
 
 #, python-brace-format
-#: bottles/frontend/views/preferences.py:652
+#: bottles/frontend/views/preferences.py:650
 msgid "Unavailable: {0}"
 msgstr "使用不可: {0}"
 
@@ -4645,7 +4645,7 @@ msgstr "アンインストール"
 msgid "Uninstaller"
 msgstr "アンインストーラー"
 
-#: bottles/backend/managers/dependency.py:320 bottles/frontend/ui/installer-entry.blp:42 bottles/frontend/views/preferences.py:772
+#: bottles/backend/managers/dependency.py:320 bottles/frontend/ui/installer-entry.blp:42 bottles/frontend/views/preferences.py:770
 msgid "Unknown"
 msgstr "不明"
 
@@ -4765,11 +4765,11 @@ msgid "Usage Time Tracking"
 msgstr "使用時間の記録"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:190
+#: bottles/frontend/windows/playtimegraph.py:189
 msgid "Usage time statistics cannot be reset while \"{}\" is running. Close the program and try again."
 msgstr "「{}」の実行中は使用時間統計をリセットできません。プログラムを閉じて、もう一度試してください。"
 
-#: bottles/frontend/windows/playtimegraph.py:195
+#: bottles/frontend/windows/playtimegraph.py:194
 msgid "Usage time tracking is disabled."
 msgstr "使用時間追跡が無効になっています。"
 
@@ -4861,7 +4861,7 @@ msgstr "類似する (または同一の) 不具合報告が、一つまたは�
 msgid "Week"
 msgstr "週"
 
-#: bottles/frontend/ui/dialog-playtime-graph.blp:142 bottles/frontend/windows/playtimegraph.py:251
+#: bottles/frontend/ui/dialog-playtime-graph.blp:142 bottles/frontend/windows/playtimegraph.py:249
 msgid "Weekly"
 msgstr "毎週"
 
@@ -4971,7 +4971,7 @@ msgstr "Writing registry keys…"
 msgid "Year"
 msgstr "年"
 
-#: bottles/frontend/windows/playtimegraph.py:275
+#: bottles/frontend/windows/playtimegraph.py:273
 msgid "Yearly"
 msgstr "毎年"
 
@@ -5027,7 +5027,7 @@ msgstr "[Shutdown] cleanup starting."
 msgid "_Application"
 msgstr "アプリケーション(_A)"
 
-#: bottles/frontend/ui/bulk-update-dialog.blp:22 bottles/frontend/ui/dialog-crash-report.blp:19 bottles/frontend/ui/dialog-display.blp:25 bottles/frontend/ui/dialog-duplicate.blp:20 bottles/frontend/ui/dialog-file-associations.blp:17 bottles/frontend/ui/dialog-gamescope.blp:24 bottles/frontend/ui/dialog-launch-options.blp:17 bottles/frontend/ui/dialog-lsfg-vk.blp:25 bottles/frontend/ui/dialog-mangohud.blp:25 bottles/frontend/ui/dialog-program-backups.blp:16 bottles/frontend/ui/dialog-upgrade-versioning.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:27 bottles/frontend/ui/dialog-vmtouch.blp:24 bottles/frontend/ui/dialog-winebridge-update.blp:19 bottles/frontend/ui/new-bottle-dialog.blp:23 bottles/frontend/views/bottle_details.py:858 bottles/frontend/views/bottle_details.py:956 bottles/frontend/views/preferences.py:366 bottles/frontend/views/preferences.py:828 bottles/frontend/widgets/state.py:126
+#: bottles/frontend/ui/bulk-update-dialog.blp:22 bottles/frontend/ui/dialog-crash-report.blp:19 bottles/frontend/ui/dialog-display.blp:25 bottles/frontend/ui/dialog-duplicate.blp:20 bottles/frontend/ui/dialog-file-associations.blp:17 bottles/frontend/ui/dialog-gamescope.blp:24 bottles/frontend/ui/dialog-launch-options.blp:17 bottles/frontend/ui/dialog-lsfg-vk.blp:25 bottles/frontend/ui/dialog-mangohud.blp:25 bottles/frontend/ui/dialog-program-backups.blp:16 bottles/frontend/ui/dialog-upgrade-versioning.blp:21 bottles/frontend/ui/dialog-vkbasalt.blp:27 bottles/frontend/ui/dialog-vmtouch.blp:24 bottles/frontend/ui/dialog-winebridge-update.blp:19 bottles/frontend/ui/new-bottle-dialog.blp:23 bottles/frontend/views/bottle_details.py:854 bottles/frontend/views/bottle_details.py:945 bottles/frontend/views/preferences.py:364 bottles/frontend/views/preferences.py:825 bottles/frontend/widgets/state.py:124
 msgid "_Cancel"
 msgstr "キャンセル(_C)"
 
@@ -5035,11 +5035,11 @@ msgstr "キャンセル(_C)"
 msgid "_Cancel Creation"
 msgstr "_Cancel Creation"
 
-#: bottles/frontend/ui/dialog-dependency-install.blp:80 bottles/frontend/ui/dialog-winebridge-update.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:276 bottles/frontend/widgets/program.py:744
+#: bottles/frontend/ui/dialog-dependency-install.blp:80 bottles/frontend/ui/dialog-winebridge-update.blp:25 bottles/frontend/ui/new-bottle-dialog.blp:276 bottles/frontend/widgets/program.py:745
 msgid "_Close"
 msgstr "閉じる(_C)"
 
-#: bottles/frontend/ui/preferences.blp:379 bottles/frontend/ui/preferences.blp:412 bottles/frontend/views/preferences.py:829 bottles/frontend/views/preferences.py:735
+#: bottles/frontend/ui/preferences.blp:379 bottles/frontend/ui/preferences.blp:412 bottles/frontend/views/preferences.py:826 bottles/frontend/views/preferences.py:733
 msgid "_Delete"
 msgstr "削除(_D)"
 
@@ -5047,15 +5047,15 @@ msgstr "削除(_D)"
 msgid "_Delete All"
 msgstr "_すべて削除"
 
-#: bottles/frontend/views/bottle_details.py:860
+#: bottles/frontend/views/bottle_details.py:856
 msgid "_Delete Files"
 msgstr "_Delete Files"
 
-#: bottles/frontend/views/new_bottle_dialog.py:447
+#: bottles/frontend/views/new_bottle_dialog.py:445
 msgid "_Delete and Cancel"
 msgstr "_Delete and Cancel"
 
-#: bottles/frontend/utils/flatpak.py:112 bottles/frontend/views/bottle_details.py:881 bottles/frontend/views/bottle_details.py:690
+#: bottles/frontend/utils/flatpak.py:111 bottles/frontend/views/bottle_details.py:873 bottles/frontend/views/bottle_details.py:689
 msgid "_Dismiss"
 msgstr "閉じる(_D)"
 
@@ -5063,19 +5063,19 @@ msgstr "閉じる(_D)"
 msgid "_Gaming"
 msgstr "ゲーミング(_G)"
 
-#: bottles/frontend/views/new_bottle_dialog.py:446
+#: bottles/frontend/views/new_bottle_dialog.py:444
 msgid "_Keep Waiting"
 msgstr "_Keep Waiting"
 
-#: bottles/frontend/views/preferences.py:367
+#: bottles/frontend/views/preferences.py:365
 msgid "_Relaunch"
 msgstr "再起動(_R)"
 
-#: bottles/frontend/views/bottle_details.py:859
+#: bottles/frontend/views/bottle_details.py:855
 msgid "_Remove from List"
 msgstr "_Remove from List"
 
-#: bottles/frontend/widgets/state.py:127
+#: bottles/frontend/widgets/state.py:125
 msgid "_Restore"
 msgstr "_復元"
 
@@ -5295,12 +5295,12 @@ msgid "{} saved"
 msgstr "{} が保存されました"
 
 #, python-brace-format
-#: bottles/frontend/windows/playtimegraph.py:221
+#: bottles/frontend/windows/playtimegraph.py:219
 msgid "{} – {}"
 msgstr "{} – {}"
 
 #, python-brace-format
-#: bottles/frontend/utils/sandbox_guard.py:149
+#: bottles/frontend/utils/sandbox_guard.py:147
 msgid "“{0}” is stored outside the container, where the dedicated sandbox can't reach it. Choose how to launch it this time:"
 msgstr "“{0}” is stored outside the Wine 実行環境, where the dedicated sandbox can't reach it.今回は起動方法を選択します。"
 

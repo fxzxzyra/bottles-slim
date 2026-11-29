@@ -20,31 +20,6 @@ from gettext import gettext as _
 from gi.repository import Adw, Gdk, Gtk, GtkSource
 
 
-class MessageDialog(Gtk.MessageDialog):
-    def __init__(self, window, message=_("An error has occurred."), log=False):
-        Gtk.MessageDialog.__init__(
-            self,
-            destroy_with_parent=True,
-            message_type=Gtk.MessageType.WARNING,
-            buttons=Gtk.ButtonsType.OK_CANCEL,
-            text=message,
-        )
-        self.set_transient_for(window)
-        self.set_modal(True)
-
-        if log:
-            # display log as output if defined
-            message_scroll = Gtk.ScrolledWindow()
-            message_scroll.set_hexpand(True)
-            message_scroll.set_vexpand(True)
-
-            message_view = Gtk.TextView()
-            message_view.get_buffer().set_text(log)
-            message_scroll.append(message_view)
-
-            self.message_area.append(message_scroll)
-
-
 class SourceDialog(Adw.Window):
     def __init__(self, parent, title, message, buttons=None, lang="yaml", **kwargs):
         super().__init__(**kwargs)
@@ -62,7 +37,7 @@ class SourceDialog(Adw.Window):
         self.__build_ui()
 
     def __build_ui(self):
-        headerbar = Gtk.HeaderBar()
+        headerbar = Adw.HeaderBar()
         btn_copy = Gtk.Button.new_from_icon_name("edit-copy-symbolic")
         box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
         scrolled = Gtk.ScrolledWindow(vexpand=True, hexpand=True)
@@ -71,9 +46,16 @@ class SourceDialog(Adw.Window):
         source_buffer = GtkSource.Buffer(
             highlight_syntax=True,
             highlight_matching_brackets=True,
-            style_scheme=style_scheme_manager.get_scheme("oblivion"),
             language=lang_manager.get_language(self.lang),
         )
+        style_manager = Adw.StyleManager.get_default()
+
+        def update_scheme(buffer, _pspec):
+            scheme = "Adwaita-dark" if style_manager.get_dark() else "Adwaita"
+            buffer.set_style_scheme(style_scheme_manager.get_scheme(scheme))
+
+        update_scheme(source_buffer, None)
+        style_manager.connect_object("notify::dark", update_scheme, source_buffer)
         source_view = GtkSource.View(
             buffer=source_buffer,
             show_line_numbers=True,

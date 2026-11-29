@@ -680,16 +680,15 @@ class BottleView(Adw.Bin):
 
         if Xdp.Portal.running_under_sandbox():
             if self.window.settings.get_boolean("show-sandbox-warning"):
-                dialog = Adw.MessageDialog.new(
-                    self.window,
-                    _("Be Aware of Sandbox"),
-                    _(
+                dialog = Adw.AlertDialog(
+                    heading=_("Be Aware of Sandbox"),
+                    body=_(
                         "Bottles is running in a sandbox, a restricted permission environment needed to keep you safe. If the program won't run, consider moving inside the container (3 dots icon on the top), then launch from there."
                     ),
                 )
                 dialog.add_response("dismiss", _("_Dismiss"))
                 dialog.connect("response", lambda *args: show_chooser())
-                dialog.present()
+                dialog.present(self.window)
             else:
                 show_chooser()
         else:
@@ -825,8 +824,6 @@ class BottleView(Adw.Bin):
         """
 
         def handle_response(_widget, response_id):
-            _widget.destroy()
-
             if response_id not in ("ok", "forget"):
                 return
 
@@ -848,10 +845,9 @@ class BottleView(Adw.Bin):
 
             GLib.idle_add(_delete_bottle)
 
-        dialog = Adw.MessageDialog.new(
-            self.window,
-            _('Are you sure you want to permanently delete "{}"?').format(self.config.Name),
-            _(
+        dialog = Adw.AlertDialog(
+            heading=_('Are you sure you want to permanently delete "{}"?').format(self.config.Name),
+            body=_(
                 "Remove this container from your list, or permanently delete its directory and all files."
             ),
         )
@@ -860,7 +856,7 @@ class BottleView(Adw.Bin):
         dialog.add_response("ok", _("_Delete Files"))
         dialog.set_response_appearance("ok", Adw.ResponseAppearance.DESTRUCTIVE)
         dialog.connect("response", handle_response)
-        dialog.present()
+        dialog.present(self.window)
 
     def __alert_missing_runner(self):
         """
@@ -868,19 +864,14 @@ class BottleView(Adw.Bin):
         specified in the bottle configuration is missing.
         """
 
-        def handle_response(_widget, response_id):
-            _widget.destroy()
-
-        dialog = Adw.MessageDialog.new(
-            self.window,
-            _("Missing Runner"),
-            _(
+        dialog = Adw.AlertDialog(
+            heading=_("Missing Runner"),
+            body=_(
                 "The runner requested by this container is missing. Restore it using your package manager, add its local directory in Preferences, or explicitly choose another runner for this container."
             ),
         )
         dialog.add_response("ok", _("_Dismiss"))
-        dialog.connect("response", handle_response)
-        dialog.present()
+        dialog.present(self.window)
 
     def __update_by_env(self):
         widgets = [self.row_uninstaller, self.row_regedit]
@@ -942,22 +933,20 @@ class BottleView(Adw.Bin):
                 RunAsync(wineboot.send_status, callback=reset, status=status)
             else:
                 reset()
-            _widget.destroy()
 
         wineboot = WineBoot(self.config)
         widget.set_sensitive(False)
 
         if status in [-2, 0]:
-            dialog = Adw.MessageDialog.new(
-                self.window,
-                _("Are you sure you want to force stop all processes?"),
-                _("This can cause data loss, corruption, and programs to malfunction."),
+            dialog = Adw.AlertDialog(
+                heading=_("Are you sure you want to force stop all processes?"),
+                body=_("This can cause data loss, corruption, and programs to malfunction."),
             )
             dialog.add_response("cancel", _("_Cancel"))
             dialog.add_response("ok", _("Force _Stop"))
             dialog.set_response_appearance("ok", Adw.ResponseAppearance.DESTRUCTIVE)
             dialog.connect("response", handle_response)
-            dialog.present()
+            dialog.present(self.window)
         elif status in (1, 2):
             graceful_status = {1: 11, 2: 12}[status]
             RunAsync(wineboot.send_status, callback=reset, status=graceful_status)

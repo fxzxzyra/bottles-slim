@@ -15,17 +15,13 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 
-import re
 from gettext import gettext as _
 
 from gi.repository import Adw, Gtk
 
-from bottles.backend.logger import Logger
 from bottles.backend.models.samples import Samples
 from bottles.frontend.utils.gtk import GtkUtils
 from bottles.frontend.utils.sh import ShUtils
-
-logging = Logger()
 
 
 @Gtk.Template(resource_path="/com/usebottles/bottles/env-var-entry.ui")
@@ -44,6 +40,7 @@ class EnvironmentVariableEntryRow(Adw.EntryRow):
         self.manager = parent.window.manager
         self.config = parent.config
         self.env = env
+        self.set_title(self.env[0])
         self.set_text("=".join(self.env))
 
         # connect signals
@@ -51,31 +48,7 @@ class EnvironmentVariableEntryRow(Adw.EntryRow):
         self.connect("apply", self.__save)
         self.btn_remove.connect("clicked", self.__remove)
 
-        self.__customize_layout()
-
-    def __customize_layout(self):
-        """
-        Align text input field vertically. Hide unused labels and make layout
-        changes as needed to display the text correctly. We manually traverse
-        AdwEntryRow's widget tree to make these changes because it does not
-        offer options for these customizations on its public API
-        """
-        try:
-            widget = (
-                self.get_child().get_first_child().get_next_sibling().get_first_child()
-            )
-            while isinstance(widget, Gtk.Label):
-                widget.set_visible(False)
-                widget = widget.get_next_sibling()
-
-            if isinstance(widget, Gtk.Text):
-                widget.set_valign(Gtk.Align.CENTER)
-            else:
-                raise RuntimeError("Could not find widget Gtk.Text")
-        except Exception as e:
-            logging.error(
-                f"{type(e)}: {e}\nEnvironmentVariableEntryRow could not find text widget. Did AdwEntryRow change it's widget tree?"
-            )
+        self.__validate()
 
     def __save(self, *_args):
         """
@@ -96,6 +69,7 @@ class EnvironmentVariableEntryRow(Adw.EntryRow):
             self.__remove_config()
 
         self.env = (new_name, new_value)
+        self.set_title(new_name)
 
     def __remove(self, *_args):
         """
@@ -119,9 +93,6 @@ class EnvironmentVariableEntryRow(Adw.EntryRow):
         self.__valid_name = GtkUtils.validate_entry(
             self, lambda var_name: not var_name == "WINEDLLOVERRIDES"
         )
-
-        if not self.__valid_name:
-            self.add_css_class("error")
 
 
 @Gtk.Template(resource_path="/com/usebottles/bottles/inherited-env-entry.ui")
@@ -175,6 +146,7 @@ class EnvironmentVariablesDialog(Adw.Dialog):
         self.entry_new_inherited.connect("changed", self.__validate_inherited)
         self.entry_new_inherited.connect("apply", self.__save_inherited_var)
 
+        self.__validate()
         self.__valid_inherited_name = False
         self.__update_inherited_state()
 
@@ -196,7 +168,7 @@ class EnvironmentVariablesDialog(Adw.Dialog):
             scope="Environment_Variables",
         )
         _entry = EnvironmentVariableEntryRow(parent=self, env=(new_name, new_value))
-        self.group_vars.set_description()
+        self.group_vars.set_description("")
         self.group_vars.add(_entry)
         self.entry_new_var.set_text("")
 

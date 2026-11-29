@@ -85,7 +85,7 @@ class BottlesNewBottleDialog(Adw.Dialog):
     def __init__(self, window, **kwargs: Any) -> None:
         super().__init__(**kwargs)
         self.combo_runner.set_list_factory(
-            GtkUtils.create_full_width_string_list_factory()
+            GtkUtils.create_version_list_factory(self.combo_runner)
         )
         # common variables and references
         self.window = window
@@ -431,15 +431,13 @@ class BottlesNewBottleDialog(Adw.Dialog):
         if self._cancel_requested:
             return
 
-        def handle_response(dialog: Adw.MessageDialog, response: str) -> None:
+        def handle_response(dialog: Adw.AlertDialog, response: str) -> None:
             if response == "confirm":
                 self.__cancel_creation()
-            dialog.destroy()
 
-        dialog = Adw.MessageDialog.new(
-            self.window,
-            _("Cancel Container Creation?"),
-            _(
+        dialog = Adw.AlertDialog(
+            heading=_("Cancel Container Creation?"),
+            body=_(
                 "Cancelling now will stop the setup once the current step finishes and remove any files created so far."
             ),
         )
@@ -450,7 +448,7 @@ class BottlesNewBottleDialog(Adw.Dialog):
         dialog.set_default_response("keep")
         dialog.set_close_response("keep")
         dialog.connect("response", handle_response)
-        dialog.present()
+        dialog.present(self.window)
 
     def __cancel_creation(self) -> None:
         if self._cancel_requested:
