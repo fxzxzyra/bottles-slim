@@ -4,6 +4,7 @@ buildsystem: simple
 cleanup:
 - /bin
 - /lib/python*/site-packages/*/include
+- /lib/python*/site-packages/*/tests
 build-commands:
 - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
   --prefix=${FLATPAK_DEST} --no-build-isolation PyYAML pycurl chardet requests
