@@ -508,3 +508,54 @@ def test_feature_dialog_uses_native_presentation_signature(monkeypatch, tmp_path
             else:
                 dialog.close()
         parent.destroy()
+
+
+@pytest.mark.parametrize("connected", [False, True])
+def test_runner_switch_finishes_without_reentering_runtime_toggle(monkeypatch, connected):
+    from gi.repository import Adw, Gtk
+
+    from bottles.backend.models.result import Result
+    from bottles.frontend.views import bottle_preferences as module
+
+    view = _component_view()
+    view.config.Runner = "system:test"
+    view.config.Parameters.use_steam_runtime = True
+    view._runner_ids = [view.config.Runner]
+    view.combo_runner.set_model(Gtk.StringList.new(["Test Wine"]))
+    view.combo_runner.set_selected(0)
+    view.queue = Mock()
+    view.details = Mock()
+    view.spinner_runner = Adw.Spinner()
+    view.switch_steam_runtime = Gtk.Switch()
+    toggled = Mock(return_value=False)
+    view._steam_runtime_handler = (
+        view.switch_steam_runtime.connect("state-set", toggled) if connected else None
+    )
+    view._PreferencesView__set_steam_runtime_switch = (
+        module.PreferencesView._PreferencesView__set_steam_runtime_switch.__get__(view)
+    )
+    view._PreferencesView__update_esync_warning = Mock()
+    jobs = []
+    monkeypatch.setattr(module, "RunAsync", lambda *args, **kwargs: jobs.append(kwargs))
+
+    module.PreferencesView._PreferencesView__set_runner(view)
+
+    assert not view.combo_runner.get_sensitive()
+    assert view.spinner_runner.get_visible()
+    view.queue.end_task.assert_not_called()
+    jobs[0]["callback"](Result(True, data={"config": view.config}))
+    from gi.repository import GLib
+    context = GLib.MainContext.default()
+    while context.pending():
+        context.iteration(False)
+
+    assert view.switch_steam_runtime.get_active()
+    toggled.assert_not_called()
+    assert not view.spinner_runner.get_visible()
+    for name in ("runner", "d7vk", "dxvk", "vkd3d", "nvapi", "latencyflex"):
+        assert getattr(view, f"combo_{name}").get_sensitive()
+    assert len(jobs) == 1
+    view.queue.end_task.assert_called_once()
+    if connected:
+        view.switch_steam_runtime.set_active(False)
+        toggled.assert_called_once()

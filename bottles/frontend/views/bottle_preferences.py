@@ -15,7 +15,6 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 
-import contextlib
 import os
 import shlex
 from gettext import gettext as _
@@ -182,8 +181,9 @@ class PreferencesView(Adw.PreferencesPage):
         steam_runtimes = RuntimeManager.get_runtimes("steam")
         self.row_steam_runtime.set_visible(True)
         self.switch_steam_runtime.set_sensitive(bool(steam_runtimes))
+        self._steam_runtime_handler = None
         if steam_runtimes:
-            self.switch_steam_runtime.connect(
+            self._steam_runtime_handler = self.switch_steam_runtime.connect(
                 "state-set", self.__toggle_feature_cb, "use_steam_runtime"
             )
         else:
@@ -592,8 +592,6 @@ class PreferencesView(Adw.PreferencesPage):
         self.switch_gamescope.handler_block_by_func(self.__toggle_gamescope)
         self.switch_sandbox.handler_block_by_func(self.__toggle_feature_cb)
         self.switch_discrete.handler_block_by_func(self.__toggle_feature_cb)
-        with contextlib.suppress(TypeError):
-            self.switch_steam_runtime.handler_block_by_func(self.__toggle_feature_cb)
         self.combo_runner.handler_block_by_func(self.__set_runner)
         self.combo_d7vk.handler_block_by_func(self.__set_d7vk)
         self.combo_dxvk.handler_block_by_func(self.__set_dxvk)
@@ -621,7 +619,7 @@ class PreferencesView(Adw.PreferencesPage):
         self.switch_gamemode.set_active(parameters.gamemode)
         self.switch_gamescope.set_active(parameters.gamescope)
         self.switch_sandbox.set_active(parameters.sandbox)
-        self.switch_steam_runtime.set_active(parameters.use_steam_runtime)
+        self.__set_steam_runtime_switch(parameters.use_steam_runtime)
         self.switch_vmtouch.set_active(parameters.vmtouch)
         self.spin_frame_rate_limit.set_value(parameters.frame_rate_limit)
 
@@ -697,8 +695,6 @@ class PreferencesView(Adw.PreferencesPage):
         self.switch_gamescope.handler_unblock_by_func(self.__toggle_gamescope)
         self.switch_sandbox.handler_unblock_by_func(self.__toggle_feature_cb)
         self.switch_discrete.handler_unblock_by_func(self.__toggle_feature_cb)
-        with contextlib.suppress(TypeError):
-            self.switch_steam_runtime.handler_unblock_by_func(self.__toggle_feature_cb)
         self.combo_runner.handler_unblock_by_func(self.__set_runner)
         self.combo_d7vk.handler_unblock_by_func(self.__set_d7vk)
         self.combo_dxvk.handler_unblock_by_func(self.__set_dxvk)
@@ -850,6 +846,17 @@ class PreferencesView(Adw.PreferencesPage):
         for name in ("runner", "d7vk", "dxvk", "vkd3d", "nvapi", "latencyflex"):
             getattr(self, f"combo_{name}").set_sensitive(not busy)
 
+    def __set_steam_runtime_switch(self, active):
+        handler = self._steam_runtime_handler
+        if handler is None:
+            self.switch_steam_runtime.set_active(active)
+            return
+        self.switch_steam_runtime.handler_block(handler)
+        try:
+            self.switch_steam_runtime.set_active(active)
+        finally:
+            self.switch_steam_runtime.handler_unblock(handler)
+
     def __set_runner(self, *_args):
         """Set the runner to use for the bottle"""
 
@@ -870,14 +877,9 @@ class PreferencesView(Adw.PreferencesPage):
                 if "config" in result.data:
                     self.config = result.data["config"]
                 self.__update_esync_warning(self.config.Parameters.sync)
-                if self.config.Parameters.use_steam_runtime:
-                    self.switch_steam_runtime.handler_block_by_func(
-                        self.__toggle_feature_cb
-                    )
-                    self.switch_steam_runtime.set_active(True)
-                    self.switch_steam_runtime.handler_unblock_by_func(
-                        self.__toggle_feature_cb
-                    )
+                self.__set_steam_runtime_switch(
+                    self.config.Parameters.use_steam_runtime
+                )
 
             if error or not isinstance(result, Result) or not result.ok:
                 self.combo_runner.handler_block_by_func(self.__set_runner)
