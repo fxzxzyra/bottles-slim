@@ -650,16 +650,12 @@ class Manager(metaclass=Singleton):
         if dependency in config.Installed_Dependencies:
             config.Installed_Dependencies.remove(dependency)
 
-        self.update_config(
+        config.Uninstallers.pop(dependency, None)
+        result = self.update_config(
             config, key="Installed_Dependencies", value=config.Installed_Dependencies
         )
-        self.update_config(
-            config,
-            key=dependency,
-            value=None,
-            scope="Uninstallers",
-            remove=True,
-        )
+        if not result.ok:
+            return result
         return Result(status=True, data={"removed": True})
 
     def check_runners(self) -> bool:

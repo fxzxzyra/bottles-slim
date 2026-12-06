@@ -200,3 +200,20 @@ def test_dependency_completion_refreshes_prerequisites(success, switch_bottle):
         assert len(refreshed) == 1
         assert not refreshed[0].btn_install.get_visible()
         assert refreshed[0].btn_reinstall.get_visible()
+
+
+@pytest.mark.parametrize("recorded", [False, True])
+def test_catalog_uninstaller_restores_dependency_remove_action(recorded):
+    config = BottleConfig(
+        Installed_Dependencies=["runtime"],
+        Uninstallers={"runtime": "NO_UNINSTALLER"} if recorded else {},
+    )
+    entry = DependencyEntry(
+        window=_make_window(online=True, cache_calls=[]),
+        config=config,
+        dependency=("runtime", {**MANIFEST, "Uninstaller": "Runtime"}),
+    )
+
+    assert entry.btn_remove.get_visible()
+    assert entry.btn_reinstall.get_visible()
+    assert not entry.btn_install.get_visible()

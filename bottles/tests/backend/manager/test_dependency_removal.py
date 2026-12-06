@@ -64,6 +64,7 @@ def test_dependency_with_uninstaller_is_removed(monkeypatch):
     def update_config(config, key, value, scope="", remove=False):
         if scope and remove:
             del config[scope][key]
+        return Result(True)
 
     monkeypatch.setattr(
         Uninstaller,
@@ -117,6 +118,7 @@ def test_dependency_removal_keeps_state_until_all_uninstallers_finish(monkeypatc
     def update_config(config, key, value, scope="", remove=False):
         if scope and remove:
             del config[scope][key]
+        return Result(True)
     manager = SimpleNamespace(update_config=update_config)
 
     result = Manager.remove_dependency(manager, config, ("runtime", {}))
@@ -128,12 +130,14 @@ def test_dependency_removal_keeps_state_until_all_uninstallers_finish(monkeypatc
 
 
 @pytest.mark.parametrize("registered", [False, True])
-def test_dependency_removal_uses_catalog_uninstaller_for_older_install(monkeypatch, registered):
+@pytest.mark.parametrize("recorded", [False, True])
+def test_dependency_removal_uses_catalog_when_record_is_missing(monkeypatch, tmp_path, registered, recorded):
     name = "Microsoft .NET Framework 4.8.1"
     config = BottleConfig(
         Name="Bottle",
         Installed_Dependencies=["dotnet481"],
-        Uninstallers={"dotnet481": "NO_UNINSTALLER"},
+        Path=str(tmp_path),
+        Uninstallers={"dotnet481": "NO_UNINSTALLER"} if recorded else {},
     )
     removed = []
     listing = f"{{sdk}}|||{name} SDK\n"
@@ -145,10 +149,39 @@ def test_dependency_removal_uses_catalog_uninstaller_for_older_install(monkeypat
         "from_uuid",
         lambda _self, uuid: removed.append(uuid) or Result(True),
     )
-    manager = SimpleNamespace(update_config=lambda *_args, **_kwargs: None)
+    manager = SimpleNamespace()
+    manager.update_config = Manager.update_config.__get__(manager)
 
     result = Manager.remove_dependency(manager, config, ("dotnet481", {"Uninstaller": name}))
 
     assert result.ok is registered
     assert removed == (["{dotnet}"] if registered else [])
     assert config.Installed_Dependencies == ([] if registered else ["dotnet481"])
+
+    if registered:
+        saved = BottleConfig.load(str(tmp_path / "bottle.yml"))
+        assert saved.ok
+        assert saved.data.Installed_Dependencies == []
+        assert saved.data.Uninstallers == {}
+    else:
+        assert not (tmp_path / "bottle.yml").exists()
+
+
+def test_dependency_removal_reports_configuration_write_failure(monkeypatch, tmp_path):
+    from unittest.mock import Mock
+
+    config = BottleConfig(
+        Path=str(tmp_path), Installed_Dependencies=["runtime"],
+        Uninstallers={"runtime": ["Runtime", "Runtime Client"]},
+    )
+    monkeypatch.setattr(Uninstaller, "from_name", lambda *_args: Result(True))
+    save = Mock(return_value=Result(False, message="Disk full"))
+    monkeypatch.setattr(BottleConfig, "dump", save)
+    manager = SimpleNamespace()
+    manager.update_config = Manager.update_config.__get__(manager)
+
+    result = Manager.remove_dependency(manager, config, ("runtime", {}))
+
+    assert not result.ok
+    assert result.message == "Disk full"
+    save.assert_called_once()
