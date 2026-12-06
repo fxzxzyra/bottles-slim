@@ -81,6 +81,17 @@
     <display_length compare="ge">768</display_length>
   </requires>
   <releases>
+    <release version="67.11" date="2026-12-07">
+      <description translate="no">
+        <p>Downstream release tracking upstream 67.11 with the reviewed feature set.</p>
+        <ul>
+          <li>Add controller compatibility settings and NTsync availability warnings</li>
+          <li>Fix runner switching without Steam Runtime and respect explicit language overrides</li>
+          <li>Recover dependency uninstallers from catalog metadata and report configuration write failures</li>
+          <li>Refresh component, installer and dependency catalogs</li>
+        </ul>
+      </description>
+    </release>
     <release version="67.7" date="2026-11-19">
       <description translate="no">
         <p>Downstream release tracking upstream 67.7 with the reviewed 65.4 feature baseline.</p>
