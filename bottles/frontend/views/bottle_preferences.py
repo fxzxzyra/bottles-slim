@@ -38,7 +38,7 @@ from bottles.backend.models.enum import Arch
 from bottles.backend.models.result import Result
 from bottles.backend.runner import Runner
 from bottles.backend.utils.display import DisplayUtils
-from bottles.backend.utils.generic import is_esync_missing
+from bottles.backend.utils.generic import is_esync_missing, is_ntsync_available
 from bottles.backend.utils.runners import RunnerRegistry
 from bottles.backend.utils.gpu import GPUUtils, GPUVendors
 from bottles.backend.utils.manager import ManagerUtils
@@ -101,6 +101,8 @@ class PreferencesView(Adw.PreferencesPage):
     row_cwd = Gtk.Template.Child()
     label_cwd = Gtk.Template.Child()
     row_env_variables = Gtk.Template.Child()
+    row_controller_compatibility = Gtk.Template.Child()
+    spinner_controller = Gtk.Template.Child()
     row_overrides = Gtk.Template.Child()
     row_drives = Gtk.Template.Child()
     row_sandbox = Gtk.Template.Child()
@@ -286,6 +288,9 @@ class PreferencesView(Adw.PreferencesPage):
             )
 
         # region signals
+        self.row_controller_compatibility.connect(
+            "activated", self.__show_controller_compatibility
+        )
         self.row_manage_display.connect("activated", self.__show_display_settings)
         self.row_overrides.connect(
             "activated", self.__show_feature_dialog, DLLOverridesDialog
@@ -704,7 +709,7 @@ class PreferencesView(Adw.PreferencesPage):
         self.combo_windows.handler_unblock_by_func(self.__set_windows)
         self.combo_language.handler_unblock_by_func(self.__set_language)
         self.spin_frame_rate_limit.handler_unblock_by_func(self.__set_frame_rate_limit)
-        self.__update_esync_warning(parameters.sync)
+        self.__update_sync_warning(parameters.sync)
 
 
     def __show_display_settings(self, widget):
@@ -725,6 +730,61 @@ class PreferencesView(Adw.PreferencesPage):
             window.present(self.window)
         else:
             window.present()
+
+    def __show_controller_compatibility(self, *_args):
+        config = self.config
+        regkeys = RegKeys(config)
+        self.row_controller_compatibility.set_sensitive(False)
+        self.spinner_controller.set_visible(True)
+
+        def loaded(result, error=False):
+            self.row_controller_compatibility.set_sensitive(True)
+            self.spinner_controller.set_visible(False)
+            if error or not result.ok:
+                self.window.show_toast(_("The controller settings could not be read."))
+            elif self.config is config:
+                self.__controller_compatibility_dialog(regkeys, result.data)
+
+        RunAsync(regkeys.get_xinput_compatibility, callback=loaded)
+
+    def __controller_compatibility_dialog(self, regkeys, enabled):
+        toggle = Gtk.CheckButton(label=_("Prefer XInput Compatibility"), active=enabled)
+        dialog = Adw.AlertDialog(
+            heading=_("Controller Compatibility"),
+            body=_(
+                "Hide raw HID devices to improve XInput compatibility. "
+                "Gyro and touchpad features may be unavailable."
+            ),
+        )
+        dialog.set_extra_child(toggle)
+        dialog.add_response("cancel", _("Cancel"))
+        dialog.add_response("apply", _("Apply"))
+        dialog.set_response_appearance("apply", Adw.ResponseAppearance.SUGGESTED)
+        dialog.set_close_response("cancel")
+
+        def applied(_dialog, response):
+            if response != "apply" or toggle.get_active() == enabled:
+                return
+
+            self.row_controller_compatibility.set_sensitive(False)
+            self.spinner_controller.set_visible(True)
+
+            def complete(result, error=False):
+                self.row_controller_compatibility.set_sensitive(True)
+                self.spinner_controller.set_visible(False)
+                if error or not result.ok:
+                    self.window.show_toast(_("The controller settings could not be saved."))
+                else:
+                    self.window.show_toast(_("Restart the container to apply controller settings."))
+
+            RunAsync(
+                regkeys.set_xinput_compatibility,
+                callback=complete,
+                enabled=toggle.get_active(),
+            )
+
+        dialog.connect("response", applied)
+        dialog.present(self.window)
 
     def __toggle_feature(self, state: bool, key: str) -> None:
         """Toggle a specific feature."""
@@ -797,7 +857,7 @@ class PreferencesView(Adw.PreferencesPage):
                 self.window.show_toast(_("Could not change the synchronization mode."))
             else:
                 self.config = result.data["config"]
-            self.__update_esync_warning(self.config.Parameters.sync)
+            self.__update_sync_warning(self.config.Parameters.sync)
             self.combo_sync.set_sensitive(True)
             self.queue.end_task()
 
@@ -810,7 +870,7 @@ class PreferencesView(Adw.PreferencesPage):
             scope="Parameters",
         )
 
-    def __update_esync_warning(self, sync):
+    def __update_sync_warning(self, sync):
         if not hasattr(self, "_esync_warning"):
             self._esync_warning = self.__add_unavailable_indicator(
                 self.combo_sync, None,
@@ -819,6 +879,26 @@ class PreferencesView(Adw.PreferencesPage):
         info = RunnerRegistry.entries.get(self.config.Runner)
         missing = info is not None and is_esync_missing(shlex.quote(info.wine_for_arch(self.config.Arch)))
         self._esync_warning.set_visible(sync == "esync" and missing)
+
+        message = None
+        if sync == "ntsync" and info is not None:
+            runner = shlex.quote(info.wine_for_arch(self.config.Arch))
+            if not is_ntsync_available(runner):
+                message = (
+                    _("This runner has no NTsync support. Fsync will be used.")
+                    if is_ntsync_available() else
+                    _("NTsync is unavailable on this system. Fsync will be used.")
+                )
+        warning = getattr(self, "_ntsync_warning", None)
+        if message and warning is None:
+            self._ntsync_warning = self.__add_unavailable_indicator(
+                self.combo_sync, None, message
+            )
+        elif warning is not None:
+            if message and warning.get_tooltip_text() != message:
+                warning.set_popover(self.__create_unavailable_popover(None, message))
+                warning.set_tooltip_text(message)
+            warning.set_visible(bool(message))
 
     def __set_frame_rate_limit(self, spin_row, _pspec):
         value = int(spin_row.get_value())
@@ -876,7 +956,7 @@ class PreferencesView(Adw.PreferencesPage):
 
                 if "config" in result.data:
                     self.config = result.data["config"]
-                self.__update_esync_warning(self.config.Parameters.sync)
+                self.__update_sync_warning(self.config.Parameters.sync)
                 self.__set_steam_runtime_switch(
                     self.config.Parameters.use_steam_runtime
                 )

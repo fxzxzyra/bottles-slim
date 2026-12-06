@@ -35,7 +35,7 @@ msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for miss
 msgstr "\"{0}\" प्रारंभ होने के तुरंत बाद बंद हो गया। गुम निर्भरता, पैकर्स या ज्ञात खतरों की जांच के लिए इसे Eagle से स्कैन करें?"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:261
+#: bottles/frontend/widgets/dependency.py:260
 msgid "\"{0}\" failed to install"
 msgstr "“{0}” स्थापित नहीं हो सका"
 
@@ -45,7 +45,7 @@ msgid "\"{0}\" hidden"
 msgstr "\"{0}\" छिपा हुआ"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:241
+#: bottles/frontend/widgets/dependency.py:240
 msgid "\"{0}\" installed"
 msgstr "“{0}” स्थापित हो गया"
 
@@ -80,7 +80,7 @@ msgid "\"{0}\" showed"
 msgstr "\"{0}\" दिखाया गया"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:238
+#: bottles/frontend/widgets/dependency.py:237
 msgid "\"{0}\" uninstalled"
 msgstr "“{0}” हटा दिया गया"
 
@@ -99,7 +99,7 @@ msgstr "%s उपलब्ध"
 msgid "%s template"
 msgstr "%s टेम्पलेट"
 
-#: bottles/frontend/ui/details-preferences.blp:399 bottles/frontend/views/bottle_preferences.py:524 bottles/frontend/views/new_bottle_dialog.py:99
+#: bottles/frontend/ui/details-preferences.blp:413 bottles/frontend/views/bottle_preferences.py:529 bottles/frontend/views/new_bottle_dialog.py:99
 msgid "(Default)"
 msgstr "(डिफ़ॉल्ट)"
 
@@ -274,7 +274,7 @@ msgstr "सभी सिस्टम वातावरण चर विरा�
 msgid "All triggers"
 msgstr "सभी ट्रिगर"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:154
 msgid "An error has occurred."
 msgstr "एक गलती हुई है।"
 
@@ -337,7 +337,7 @@ msgstr "अनुप्रयोग भाषा"
 msgid "Applied {} to this container"
 msgstr "इस Wine परिवेश पर {} लगाया गया"
 
-#: bottles/frontend/ui/registry-rule-entry.blp:25
+#: bottles/frontend/ui/registry-rule-entry.blp:25 bottles/frontend/views/bottle_preferences.py:761
 msgid "Apply"
 msgstr "आवेदन करें"
 
@@ -486,7 +486,7 @@ msgid "Bottles Crash Report"
 msgstr "Bottles शुरु हो गयी!"
 
 # Translators: Bottles is a proper noun referring to the app
-#: bottles/frontend/ui/details-preferences.blp:343
+#: bottles/frontend/ui/details-preferences.blp:357
 msgid "Bottles Runtime"
 msgstr "Bottles की रनटाइम"
 
@@ -625,7 +625,7 @@ msgstr "गणना की जा रही है..."
 msgid "Can't reach this program in the sandbox"
 msgstr "सैंडबॉक्स में इस प्रोग्राम तक नहीं पहुंच सकता"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/bottle_preferences.py:760 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "रद्द करें"
 
@@ -1016,7 +1016,11 @@ msgstr "नियंत्रण पैनल"
 msgid "Control which variables from your system are visible to programs inside this container"
 msgstr "नियंत्रित करें कि आपके सिस्टम से कौन से वेरिएबल इस Wine परिवेश के अंदर प्रोग्राम के लिए दृश्यमान हैं"
 
-#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:458
+#: bottles/frontend/ui/details-preferences.blp:322 bottles/frontend/views/bottle_preferences.py:753
+msgid "Controller Compatibility"
+msgstr "नियंत्रक संगतता"
+
+#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:463
 msgid "Copied to clipboard"
 msgstr "क्लिपबोर्ड पर कॉपी किया गया"
 
@@ -1024,7 +1028,7 @@ msgstr "क्लिपबोर्ड पर कॉपी किया गय�
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "फ़ाइल को Wine परिवेश के अंदर एक अस्थायी फ़ोल्डर में कॉपी करता है। इसके आगे संग्रहीत फ़ाइलें शामिल नहीं हैं, इसलिए यह पूरी तरह से काम नहीं कर सकता है।"
 
-#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:422 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "कमांड कॉपी करें"
 
@@ -1066,7 +1070,7 @@ msgstr "\"{0}\" के लिए डेस्कटॉप प्रविष्�
 msgid "Could not analyse this file."
 msgstr "इस फ़ाइल का विश्लेषण नहीं किया जा सका."
 
-#: bottles/frontend/views/bottle_preferences.py:801
+#: bottles/frontend/views/bottle_preferences.py:857
 msgid "Could not change the synchronization mode."
 msgstr "सिंक्रोनाइज़ेशन मोड नहीं बदला जा सका।"
 
@@ -1106,7 +1110,7 @@ msgstr "\"{0}\" के लिए डेस्कटॉप प्रविष्�
 msgid "Could not save the program: {0}"
 msgstr "प्रोग्राम सहेजा नहीं जा सका: {0}"
 
-#: bottles/frontend/views/bottle_preferences.py:886
+#: bottles/frontend/views/bottle_preferences.py:968
 msgid "Could not switch to the selected runner."
 msgstr "चयनित रनर पर स्विच नहीं किया जा सका।"
 
@@ -1257,7 +1261,7 @@ msgstr "DLL घटक"
 msgid "DLL Override"
 msgstr "DLL ओवरराइड"
 
-#: bottles/frontend/ui/details-preferences.blp:407 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
+#: bottles/frontend/ui/details-preferences.blp:421 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
 msgid "DLL Overrides"
 msgstr "DLL ओवरराइड"
 
@@ -1323,7 +1327,7 @@ msgstr "डिबगर"
 msgid "Declining can cause instability, performance degradation, and incompatibilities with new Bottles releases."
 msgstr "गिरावट से अस्थिरता, प्रदर्शन में गिरावट और नए Bottles रिलीज़ के साथ असंगतताएं हो सकती हैं।"
 
-#: bottles/frontend/ui/details-preferences.blp:323 bottles/frontend/ui/new-bottle-dialog.blp:116
+#: bottles/frontend/ui/details-preferences.blp:337 bottles/frontend/ui/new-bottle-dialog.blp:116
 msgid "Dedicated Sandbox"
 msgstr "समर्पित सैंडबॉक्स"
 
@@ -1470,7 +1474,7 @@ msgid "Directory"
 msgstr "निर्देशिका"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:639
+#: bottles/frontend/views/bottle_preferences.py:642
 msgid "Directory that contains the data of \"{}\"."
 msgstr "निर्देशिका जिसमें \"{}\" का डेटा शामिल है।"
 
@@ -1478,7 +1482,7 @@ msgstr "निर्देशिका जिसमें \"{}\" का डे�
 msgid "Disable the default Z: drive"
 msgstr "डिफ़ॉल्ट Z: ड्राइव को अक्षम करें"
 
-#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:952 bottles/frontend/windows/launchoptions.py:455
+#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:1034 bottles/frontend/windows/launchoptions.py:455
 msgid "Disabled"
 msgstr "अक्षम"
 
@@ -1726,7 +1730,7 @@ msgid "Environment Variable"
 msgstr "पर्यावरण चर"
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:420 bottles/frontend/ui/dialog-env-vars.blp:7
+#: bottles/frontend/ui/details-preferences.blp:434 bottles/frontend/ui/dialog-env-vars.blp:7
 msgid "Environment Variables"
 msgstr "पर्यावरण चर जोड़ें जल्दी"
 
@@ -1884,7 +1888,7 @@ msgid "Failed to sandbox the container user directory."
 msgstr "Wine परिवेश उपयोगकर्ता निर्देशिका को सैंडबॉक्स करने में विफल।"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1005
+#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1087
 msgid "Failed to update {component}"
 msgstr "{component} को अद्यतन करने में विफल"
 
@@ -2121,6 +2125,10 @@ msgstr "छिपे हुए प्रोग्राम छिपाएँ"
 msgid "Hide Program"
 msgstr "प्रोग्राम छिपाएँ"
 
+#: bottles/frontend/views/bottle_preferences.py:754
+msgid "Hide raw HID devices to improve XInput compatibility. Gyro and touchpad features may be unavailable."
+msgstr "XInput अनुकूलता को बेहतर बनाने के लिए कच्चे HID उपकरणों को छिपाएँ। जाइरो और टचपैड सुविधाएँ अनुपलब्ध हो सकती हैं।"
+
 #: bottles/frontend/ui/details-preferences.blp:120
 msgid "High Dynamic Range"
 msgstr "उच्च गतिशील रेंज"
@@ -2238,7 +2246,7 @@ msgstr "हमारे समुदाय द्वारा तैयार �
 msgid "Install this Program"
 msgstr "इस प्रोग्राम को इंस्टॉल करें"
 
-#: bottles/frontend/views/bottle_preferences.py:162
+#: bottles/frontend/views/bottle_preferences.py:163
 msgid "Install vkbasalt-cli to edit vkBasalt settings."
 msgstr "vkBasalt सेटिंग्स को संपादित करने के लिए vkbasalt-cli स्थापित करें।"
 
@@ -2550,7 +2558,7 @@ msgstr "मुख्य मेनू"
 msgid "Manage Branches"
 msgstr "शाखाएं प्रबंधित करें"
 
-#: bottles/frontend/ui/details-preferences.blp:433
+#: bottles/frontend/ui/details-preferences.blp:447
 msgid "Manage Drives"
 msgstr "ड्राइव प्रबंधित करें"
 
@@ -2590,7 +2598,7 @@ msgstr "एलएसएफजी-वीके सेटिंग्स प्र
 msgid "Manage reusable registry tweaks."
 msgstr "पुन: प्रयोज्य रजिस्ट्री बदलाव प्रबंधित करें।"
 
-#: bottles/frontend/ui/details-preferences.blp:327
+#: bottles/frontend/ui/details-preferences.blp:341
 msgid "Manage the Sandbox Permissions"
 msgstr "सैंडबॉक्स अनुमतियाँ प्रबंधित करें"
 
@@ -2603,7 +2611,7 @@ msgid "MangoHud Settings"
 msgstr "MangoHud सेटिंग्स"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:160 bottles/frontend/widgets/installer.py:85
+#: bottles/frontend/widgets/dependency.py:159 bottles/frontend/widgets/installer.py:85
 msgid "Manifest for {0}"
 msgstr "{0} के लिए प्रकट"
 
@@ -2706,6 +2714,10 @@ msgstr ""
 #: bottles/frontend/ui/details-preferences.blp:220
 msgid "NTSync"
 msgstr ""
+
+#: bottles/frontend/views/bottle_preferences.py:890
+msgid "NTsync is unavailable on this system. Fsync will be used."
+msgstr "इस सिस्टम पर NTsync उपलब्ध नहीं है। Fsync का उपयोग किया जाएगा."
 
 #: bottles/backend/managers/manager.py:1930
 msgid "NVAPI"
@@ -2906,7 +2918,7 @@ msgstr "स्नैपशॉट बनाने के लिए पर्य�
 msgid "Not installed"
 msgstr "स्थापित नहीं है"
 
-#: bottles/frontend/ui/details-preferences.blp:446
+#: bottles/frontend/ui/details-preferences.blp:460
 msgid "Notes"
 msgstr "नोट्स"
 
@@ -2934,7 +2946,7 @@ msgstr "ओएसएस"
 msgid "Offer an Eagle analysis when a program closes right after starting."
 msgstr "जब कोई प्रोग्राम शुरू होने के तुरंत बाद बंद हो जाता है तो Eagle विश्लेषण की पेशकश करें।"
 
-#: bottles/frontend/views/bottle_preferences.py:280
+#: bottles/frontend/views/bottle_preferences.py:282
 msgid "Older NVIDIA drivers require HdrWsi and ENABLE_HDR_WSI=1 for HDR."
 msgstr "पुराने NVIDIA ड्राइवरों को HDR के लिए HdrWsi और ENABLE_HDR_WSI=1 की आवश्यकता होती है।"
 
@@ -3140,6 +3152,10 @@ msgstr "प्री-रन स्क्रिप्ट"
 msgid "Pre-run Script Arguments"
 msgstr "स्क्रिप्ट तर्कों को पहले से चलाएँ"
 
+#: bottles/frontend/views/bottle_preferences.py:751
+msgid "Prefer XInput Compatibility"
+msgstr "XInput संगतता को प्राथमिकता दें"
+
 #: bottles/frontend/ui/dialog-sandbox.blp:65
 msgid "Prefer raw HID for the selected devices in Wine. Changes may require restarting the container. In a dedicated Flatpak sandbox, HIDRAW requires access to all host-permitted devices; this selection does not restrict device permissions."
 msgstr "Wine में चयनित डिवाइस के लिए कच्ची HID को प्राथमिकता दें। परिवर्तनों के लिए Wine परिवेश को पुनः प्रारंभ करने की आवश्यकता हो सकती है। एक समर्पित Flatpak सैंडबॉक्स में, HIDRAW को सभी होस्ट-अनुमत उपकरणों तक पहुंच की आवश्यकता होती है; यह चयन डिवाइस अनुमतियों को प्रतिबंधित नहीं करता है."
@@ -3261,11 +3277,11 @@ msgstr "सुरक्षा"
 msgid "ProtonDB community reports: ODbL 1.0, contents DbCL 1.0.\nwinetricks data: LGPL-2.1-or-later."
 msgstr "प्रोटोनडीबी समुदाय रिपोर्ट: ओडीबीएल 1.0, सामग्री डीबीसीएल 1.0।\nवाइनट्रिक्स डेटा: एलजीपीएल-2.1-या-बाद का।"
 
-#: bottles/frontend/ui/details-preferences.blp:365
+#: bottles/frontend/ui/details-preferences.blp:379
 msgid "Provide a bundle of extra libraries for more compatibility with Steam games. Disable it if you run into issues."
 msgstr "Steam गेम्स के साथ अधिक अनुकूलता के लिए अतिरिक्त लाइब्रेरी का एक बंडल प्रदान करें। यदि आपको कोई समस्या आती है तो इसे अक्षम कर दें।"
 
-#: bottles/frontend/ui/details-preferences.blp:344
+#: bottles/frontend/ui/details-preferences.blp:358
 msgid "Provide a bundle of extra libraries for more compatibility. Disable it if you run into issues."
 msgstr "अधिक अनुकूलता के लिए अतिरिक्त पुस्तकालयों का एक बंडल प्रदान करें। यदि आपको कोई समस्या आती है तो इसे अक्षम कर दें।"
 
@@ -3519,13 +3535,17 @@ msgid "Reset to Container's Defaults"
 msgstr "Wine परिवेश"
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:378 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
+#: bottles/frontend/ui/details-preferences.blp:392 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
 msgid "Reset to Default"
 msgstr "Bottles"
 
 #: bottles/frontend/windows/winebridgeupdate.py:64
 msgid "Restart Bottles once internet is available to install it."
 msgstr "इसे स्थापित करने के लिए इंटरनेट उपलब्ध होने पर Bottles को पुनः प्रारंभ करें।"
+
+#: bottles/frontend/views/bottle_preferences.py:778
+msgid "Restart the container to apply controller settings."
+msgstr "नियंत्रक सेटिंग्स लागू करने के लिए कंटेनर को पुनरारंभ करें।"
 
 #: bottles/frontend/ui/importer.blp:49
 msgid "Restore a Container Backup"
@@ -3703,7 +3723,7 @@ msgstr "सैंडबॉक्स सेटिंग्स"
 msgid "Save"
 msgstr "सहेजें"
 
-#: bottles/frontend/ui/details-preferences.blp:450
+#: bottles/frontend/ui/details-preferences.blp:464
 msgid "Save Notes"
 msgstr "नोट्स सहेजें"
 
@@ -3837,7 +3857,7 @@ msgstr "नई bottle"
 msgid "Select Runner Directory"
 msgstr "रनर डायरेक्टरी का चयन करें"
 
-#: bottles/frontend/views/bottle_preferences.py:500 bottles/frontend/windows/launchoptions.py:438
+#: bottles/frontend/views/bottle_preferences.py:505 bottles/frontend/windows/launchoptions.py:438
 msgid "Select Working Directory"
 msgstr "कार्यशील निर्देशिका का चयन करें"
 
@@ -4139,7 +4159,7 @@ msgstr "इंस्टालेशन प्रारंभ करें"
 msgid "Start program"
 msgstr "प्रोग्राम प्रारंभ करें"
 
-#: bottles/frontend/ui/details-preferences.blp:355
+#: bottles/frontend/ui/details-preferences.blp:369
 msgid "Start programs through WineBridge by default for this container."
 msgstr "इस Wine परिवेश के लिए डिफ़ॉल्ट रूप से WineBridge के माध्यम से प्रोग्राम प्रारंभ करें।"
 
@@ -4187,11 +4207,11 @@ msgstr "राज्य {} पहले से ही सक्रिय स्�
 msgid "States list retrieved successfully!"
 msgstr "अवस्थाओं की सूची सफलतापूर्वक प्राप्त हुई!"
 
-#: bottles/frontend/ui/details-preferences.blp:364
+#: bottles/frontend/ui/details-preferences.blp:378
 msgid "Steam Runtime"
 msgstr "Steam रनटाइम"
 
-#: bottles/frontend/views/bottle_preferences.py:191
+#: bottles/frontend/views/bottle_preferences.py:193
 msgid "Steam Runtime was not detected. Install it or grant Bottles access to Steam files, then restart Bottles."
 msgstr "Steam रनटाइम का पता नहीं चला। इसे इंस्टॉल करें या Bottles को Steam फ़ाइलों तक पहुंच प्रदान करें, फिर Bottles को पुनरारंभ करें।"
 
@@ -4349,6 +4369,14 @@ msgstr "Wine परिवेश की नकल नहीं की जा स�
 msgid "The container for \"{0}\" is unavailable."
 msgstr "\"{0}\" की Wine परिवेश उपलब्ध नहीं है।"
 
+#: bottles/frontend/views/bottle_preferences.py:744
+msgid "The controller settings could not be read."
+msgstr "नियंत्रक सेटिंग्स को पढ़ा नहीं जा सका।"
+
+#: bottles/frontend/views/bottle_preferences.py:776
+msgid "The controller settings could not be saved."
+msgstr "नियंत्रक सेटिंग्स सहेजी नहीं जा सकीं।"
+
 #: bottles/frontend/widgets/library.py:229
 msgid "The cover image could not be opened."
 msgstr "कवर छवि खोली नहीं जा सकी."
@@ -4385,7 +4413,7 @@ msgstr "नई Wine परिवेश संस्करण प्रणाल�
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "इस वातावरण के लिए अगली Wine परिवेश बनाने में अधिक समय लगेगा क्योंकि Bottles को टेम्पलेट का पुनर्निर्माण करना होगा।"
 
-#: bottles/frontend/views/bottle_preferences.py:570
+#: bottles/frontend/views/bottle_preferences.py:575
 msgid "The notes could not be saved."
 msgstr "नोट सहेजे नहीं जा सके."
 
@@ -4476,7 +4504,7 @@ msgstr "इससे डेटा हानि, भ्रष्टाचार �
 msgid "This component is not installable offline because its files are not cached."
 msgstr "यह घटक ऑफ़लाइन इंस्टॉल करने योग्य नहीं है क्योंकि इसकी फ़ाइलें कैश्ड नहीं हैं।"
 
-#: bottles/frontend/views/bottle_preferences.py:464
+#: bottles/frontend/views/bottle_preferences.py:469
 msgid "This container name is already in use."
 msgstr "यह Wine परिवेश नाम पहले से ही उपयोग में है।"
 
@@ -4488,12 +4516,12 @@ msgstr "इसमें कुछ समय लग सकता है।"
 msgid "This dependency is not compatible with this container architecture."
 msgstr "यह निर्भरता इस Wine परिवेश आर्किटेक्चर के साथ संगत नहीं है।"
 
-#: bottles/frontend/widgets/dependency.py:125
+#: bottles/frontend/widgets/dependency.py:124
 msgid "This dependency is not installable offline because its files are not cached."
 msgstr "यह निर्भरता ऑफ़लाइन इंस्टॉल करने योग्य नहीं है क्योंकि इसकी फ़ाइलें कैश्ड नहीं हैं।"
 
 #, fuzzy
-#: bottles/frontend/views/bottle_preferences.py:197 bottles/frontend/views/bottle_preferences.py:445 bottles/frontend/views/bottle_preferences.py:393
+#: bottles/frontend/views/bottle_preferences.py:199 bottles/frontend/views/bottle_preferences.py:450 bottles/frontend/views/bottle_preferences.py:398
 msgid "This feature is unavailable on your system."
 msgstr "Gamemode या तो आपके सिस्टम पर उपलब्ध नहीं है या नहीं चल रहा है"
 
@@ -4542,9 +4570,13 @@ msgstr "यह संसाधन अनुपलब्ध है।"
 msgid "This runner cannot create a 32-bit prefix. Select a 64-bit container."
 msgstr "यह रनर 32-बिट उपसर्ग नहीं बना सकता। 64-बिट कंटेनर चुनें."
 
-#: bottles/frontend/views/bottle_preferences.py:821
+#: bottles/frontend/views/bottle_preferences.py:877
 msgid "This runner has no Esync, so it will use its default."
 msgstr "इस रनर में कोई Esync नहीं है, इसलिए यह अपने डिफ़ॉल्ट का उपयोग करेगा।"
+
+#: bottles/frontend/views/bottle_preferences.py:888
+msgid "This runner has no NTsync support. Fsync will be used."
+msgstr "इस रनर के पास कोई NTsync समर्थन नहीं है। Fsync का उपयोग किया जाएगा."
 
 #: bottles/backend/managers/manager.py:705
 msgid "This runner is already provided by the system."
@@ -4591,7 +4623,7 @@ msgstr "दहलीज"
 msgid "Timestamp"
 msgstr "टाइमस्टैम्प"
 
-#: bottles/frontend/views/bottle_preferences.py:400
+#: bottles/frontend/views/bottle_preferences.py:405
 msgid "To add it, please run:"
 msgstr "इसे जोड़ने के लिए, कृपया चलाएँ:"
 
@@ -4843,7 +4875,7 @@ msgstr "\"{}\" चलने पर उपयोग समय के आँकड
 msgid "Usage time tracking is disabled."
 msgstr "उपयोग समय ट्रैकिंग अक्षम है।"
 
-#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:354
+#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:368
 msgid "Use WineBridge"
 msgstr "WineBridge का उपयोग करें"
 
@@ -4855,7 +4887,7 @@ msgstr "64-बिट Vulkan एप्लिकेशन का उपयोग �
 msgid "Use a lighter model with a small quality reduction."
 msgstr "थोड़ी गुणवत्ता में कमी के साथ हल्के मॉडल का उपयोग करें।"
 
-#: bottles/frontend/ui/details-preferences.blp:324
+#: bottles/frontend/ui/details-preferences.blp:338
 msgid "Use a restricted/managed environment for this container."
 msgstr "इस Wine परिवेश के लिए प्रतिबंधित/प्रबंधित वातावरण का उपयोग करें।"
 
@@ -5032,7 +5064,7 @@ msgstr "WineBridge अद्यतन"
 msgid "WineBridge update failed"
 msgstr "WineBridge अद्यतन विफल रहा"
 
-#: bottles/frontend/ui/details-preferences.blp:374 bottles/frontend/ui/dialog-launch-options.blp:143
+#: bottles/frontend/ui/details-preferences.blp:388 bottles/frontend/ui/dialog-launch-options.blp:143
 msgid "Working Directory"
 msgstr "कार्यशील निर्देशिका"
 
@@ -5233,7 +5265,7 @@ msgstr "एलएसएफजी-वीके"
 msgid "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-or-later."
 msgstr "एलएसएफजी-वीके 1.x: एमआईटी।\nएलएसएफजी-वीके 2.x: जीपीएल-3.0-या-बाद का।"
 
-#: bottles/frontend/views/bottle_preferences.py:360
+#: bottles/frontend/views/bottle_preferences.py:365
 msgid "lsfg-vk only supports 64-bit Vulkan applications."
 msgstr "lsfg-vk केवल 64-बिट Vulkan अनुप्रयोगों का समर्थन करता है।"
 
@@ -5360,7 +5392,7 @@ msgid "{reason} (x{evidence})"
 msgstr "{reason} (x{evidence})"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:198
+#: bottles/frontend/views/bottle_preferences.py:200
 msgid "{} To add this feature, please run"
 msgstr "{} इस सुविधा को जोड़ने के लिए, कृपया चलाएँ"
 

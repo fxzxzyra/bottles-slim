@@ -35,7 +35,7 @@ msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for miss
 msgstr "\"{0}\" başladıqdan dərhal sonra bağlandı. Çatışmayan asılılıqları, paketləri və ya məlum təhlükələri yoxlamaq üçün onu Eagle ilə skan edin?"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:261
+#: bottles/frontend/widgets/dependency.py:260
 msgid "\"{0}\" failed to install"
 msgstr "\"{0}\" quraşdırmaq alınmadı"
 
@@ -45,7 +45,7 @@ msgid "\"{0}\" hidden"
 msgstr "\"{0}\" gizlədilib"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:241
+#: bottles/frontend/widgets/dependency.py:240
 msgid "\"{0}\" installed"
 msgstr "\"{0}\" quraşdırılıb"
 
@@ -80,7 +80,7 @@ msgid "\"{0}\" showed"
 msgstr "\"{0}\" göstərdi"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:238
+#: bottles/frontend/widgets/dependency.py:237
 msgid "\"{0}\" uninstalled"
 msgstr "\"{0}\" silindi"
 
@@ -99,7 +99,7 @@ msgstr "%s mövcuddur"
 msgid "%s template"
 msgstr "%s şablonu"
 
-#: bottles/frontend/ui/details-preferences.blp:399 bottles/frontend/views/bottle_preferences.py:524 bottles/frontend/views/new_bottle_dialog.py:99
+#: bottles/frontend/ui/details-preferences.blp:413 bottles/frontend/views/bottle_preferences.py:529 bottles/frontend/views/new_bottle_dialog.py:99
 msgid "(Default)"
 msgstr "(Varsayılan)"
 
@@ -273,7 +273,7 @@ msgstr "Bütün sistem mühiti dəyişənləri miras alınacaq"
 msgid "All triggers"
 msgstr "Bütün tetikleyiciler"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:154
 msgid "An error has occurred."
 msgstr "Xəta baş verdi."
 
@@ -335,7 +335,7 @@ msgstr "Tətbiq dili"
 msgid "Applied {} to this container"
 msgstr "Bu şüşəyə {} tətbiq edildi"
 
-#: bottles/frontend/ui/registry-rule-entry.blp:25
+#: bottles/frontend/ui/registry-rule-entry.blp:25 bottles/frontend/views/bottle_preferences.py:761
 msgid "Apply"
 msgstr "Müraciət edin"
 
@@ -479,7 +479,7 @@ msgstr "Wine mühiti sifarişi"
 msgid "Bottles Crash Report"
 msgstr "Bottles Qəza Hesabatı"
 
-#: bottles/frontend/ui/details-preferences.blp:343
+#: bottles/frontend/ui/details-preferences.blp:357
 msgid "Bottles Runtime"
 msgstr "Bottles İcraçı Mühiti"
 
@@ -617,7 +617,7 @@ msgstr "Hesablanır..."
 msgid "Can't reach this program in the sandbox"
 msgstr "Sandboxda bu proqrama daxil olmaq mümkün deyil"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/bottle_preferences.py:760 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "Ləğv et"
 
@@ -1004,7 +1004,11 @@ msgstr "İdarəetmə Paneli"
 msgid "Control which variables from your system are visible to programs inside this container"
 msgstr "Sisteminizdən hansı dəyişənlərin bu Wine mühiti içərisindəki proqramlara göründüyünə nəzarət edin"
 
-#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:458
+#: bottles/frontend/ui/details-preferences.blp:322 bottles/frontend/views/bottle_preferences.py:753
+msgid "Controller Compatibility"
+msgstr "Nəzarətçi Uyğunluğu"
+
+#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:463
 msgid "Copied to clipboard"
 msgstr "Mübadilə buferinə kopyalandı"
 
@@ -1012,7 +1016,7 @@ msgstr "Mübadilə buferinə kopyalandı"
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "Faylı Wine mühiti içərisindəki müvəqqəti qovluğa kopyalayır. Yanında saxlanılan fayllar daxil deyil, ona görə də tam işləməyə bilər."
 
-#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:422 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "Kopyalama əmri"
 
@@ -1054,7 +1058,7 @@ msgstr "\"{0}\" üçün iş masası girişinə daxil olmaq mümkün olmadı"
 msgid "Could not analyse this file."
 msgstr "Bu faylı təhlil etmək mümkün olmadı."
 
-#: bottles/frontend/views/bottle_preferences.py:801
+#: bottles/frontend/views/bottle_preferences.py:857
 msgid "Could not change the synchronization mode."
 msgstr "Sinxronizasiya rejimini dəyişmək mümkün olmadı."
 
@@ -1094,7 +1098,7 @@ msgstr "\"{0}\" üçün iş masası girişini silmək mümkün olmadı"
 msgid "Could not save the program: {0}"
 msgstr "Proqramı saxlamaq mümkün olmadı: {0}"
 
-#: bottles/frontend/views/bottle_preferences.py:886
+#: bottles/frontend/views/bottle_preferences.py:968
 msgid "Could not switch to the selected runner."
 msgstr "Seçilmiş qaçışçıya keçmək mümkün olmadı."
 
@@ -1242,7 +1246,7 @@ msgstr "DLL Komponentləri"
 msgid "DLL Override"
 msgstr "DLL-in ləğvi"
 
-#: bottles/frontend/ui/details-preferences.blp:407 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
+#: bottles/frontend/ui/details-preferences.blp:421 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
 msgid "DLL Overrides"
 msgstr "DLL Fayllarının Yenidən Təyin Edilməsi"
 
@@ -1307,7 +1311,7 @@ msgstr "Sazlayıcı"
 msgid "Declining can cause instability, performance degradation, and incompatibilities with new Bottles releases."
 msgstr "Azalma qeyri-sabitliyə, performansın azalmasına və yeni Bottles buraxılışları ilə uyğunsuzluqlara səbəb ola bilər."
 
-#: bottles/frontend/ui/details-preferences.blp:323 bottles/frontend/ui/new-bottle-dialog.blp:116
+#: bottles/frontend/ui/details-preferences.blp:337 bottles/frontend/ui/new-bottle-dialog.blp:116
 msgid "Dedicated Sandbox"
 msgstr "Xüsusi Sandbox"
 
@@ -1452,7 +1456,7 @@ msgid "Directory"
 msgstr "Kataloq"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:639
+#: bottles/frontend/views/bottle_preferences.py:642
 msgid "Directory that contains the data of \"{}\"."
 msgstr "\"{}\" məlumatlarını ehtiva edən kataloq."
 
@@ -1460,7 +1464,7 @@ msgstr "\"{}\" məlumatlarını ehtiva edən kataloq."
 msgid "Disable the default Z: drive"
 msgstr "Defolt Z: sürücüsünü söndürün"
 
-#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:952 bottles/frontend/windows/launchoptions.py:455
+#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:1034 bottles/frontend/windows/launchoptions.py:455
 msgid "Disabled"
 msgstr "Deaktivdir"
 
@@ -1704,7 +1708,7 @@ msgstr "Vergüllə ayrılmış fayl uzantılarını daxil edin. Bottles bu proqr
 msgid "Environment Variable"
 msgstr "Ətraf Dəyişən"
 
-#: bottles/frontend/ui/details-preferences.blp:420 bottles/frontend/ui/dialog-env-vars.blp:7
+#: bottles/frontend/ui/details-preferences.blp:434 bottles/frontend/ui/dialog-env-vars.blp:7
 msgid "Environment Variables"
 msgstr "Mühit Dəyişkənləri"
 
@@ -1860,7 +1864,7 @@ msgid "Failed to sandbox the container user directory."
 msgstr "Wine mühiti istifadəçi qovluğunu sandboxa keçirmək alınmadı."
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1005
+#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1087
 msgid "Failed to update {component}"
 msgstr "{component}-i yeniləmək alınmadı"
 
@@ -2096,6 +2100,10 @@ msgstr "Gizli Proqramları Gizlədin"
 msgid "Hide Program"
 msgstr "Proqramı Gizlət"
 
+#: bottles/frontend/views/bottle_preferences.py:754
+msgid "Hide raw HID devices to improve XInput compatibility. Gyro and touchpad features may be unavailable."
+msgstr "XInput uyğunluğunu yaxşılaşdırmaq üçün xam HID cihazlarını gizlədin. Gyro və touchpad funksiyaları əlçatan olmaya bilər."
+
 #: bottles/frontend/ui/details-preferences.blp:120
 msgid "High Dynamic Range"
 msgstr "Yüksək dinamik diapazon"
@@ -2213,7 +2221,7 @@ msgstr "Topluluğumuz tərəfindən seçilmiş proqramları quraşdırın.\n\nBu
 msgid "Install this Program"
 msgstr "Bu Proqramı quraşdırın"
 
-#: bottles/frontend/views/bottle_preferences.py:162
+#: bottles/frontend/views/bottle_preferences.py:163
 msgid "Install vkbasalt-cli to edit vkBasalt settings."
 msgstr "Install vkbasalt-cli to edit vkBasalt settings."
 
@@ -2519,7 +2527,7 @@ msgstr "Əsas Menyu"
 msgid "Manage Branches"
 msgstr "Filialları idarə edin"
 
-#: bottles/frontend/ui/details-preferences.blp:433
+#: bottles/frontend/ui/details-preferences.blp:447
 msgid "Manage Drives"
 msgstr "Diskləri İdarə Et"
 
@@ -2559,7 +2567,7 @@ msgstr "lsfg-vk parametrlərini idarə edin"
 msgid "Manage reusable registry tweaks."
 msgstr "Yenidən istifadə oluna bilən reyestr düzəlişlərini idarə edin."
 
-#: bottles/frontend/ui/details-preferences.blp:327
+#: bottles/frontend/ui/details-preferences.blp:341
 msgid "Manage the Sandbox Permissions"
 msgstr "Sandbox İcazələrini idarə edin"
 
@@ -2572,7 +2580,7 @@ msgid "MangoHud Settings"
 msgstr "MangoHud Parametrləri"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:160 bottles/frontend/widgets/installer.py:85
+#: bottles/frontend/widgets/dependency.py:159 bottles/frontend/widgets/installer.py:85
 msgid "Manifest for {0}"
 msgstr "{0} üçün manifest"
 
@@ -2673,6 +2681,10 @@ msgstr "Yoxdur"
 #: bottles/frontend/ui/details-preferences.blp:220
 msgid "NTSync"
 msgstr "NTSync"
+
+#: bottles/frontend/views/bottle_preferences.py:890
+msgid "NTsync is unavailable on this system. Fsync will be used."
+msgstr "NTsync bu sistemdə mövcud deyil. Fsync istifadə olunacaq."
 
 #: bottles/backend/managers/manager.py:1930
 msgid "NVAPI"
@@ -2868,7 +2880,7 @@ msgstr "Snapshot yaratmaq üçün kifayət qədər disk sahəsi yoxdur! Ən azı
 msgid "Not installed"
 msgstr "Quraşdırılmayıb"
 
-#: bottles/frontend/ui/details-preferences.blp:446
+#: bottles/frontend/ui/details-preferences.blp:460
 msgid "Notes"
 msgstr "Qeydlər"
 
@@ -2896,7 +2908,7 @@ msgstr "OSS"
 msgid "Offer an Eagle analysis when a program closes right after starting."
 msgstr "Proqram başladıqdan dərhal sonra bağlandıqda Eagle analizini təklif edin."
 
-#: bottles/frontend/views/bottle_preferences.py:280
+#: bottles/frontend/views/bottle_preferences.py:282
 msgid "Older NVIDIA drivers require HdrWsi and ENABLE_HDR_WSI=1 for HDR."
 msgstr "Köhnə NVIDIA sürücüləri HDR üçün HdrWsi və ENABLE_HDR_WSI=1 tələb edir."
 
@@ -3100,6 +3112,10 @@ msgstr "Əvvəlcədən işə salınan skript"
 msgid "Pre-run Script Arguments"
 msgstr "Əvvəlcədən işə salınan Skript Arqumentləri"
 
+#: bottles/frontend/views/bottle_preferences.py:751
+msgid "Prefer XInput Compatibility"
+msgstr "XInput Uyğunluğuna üstünlük verin"
+
 #: bottles/frontend/ui/dialog-sandbox.blp:65
 msgid "Prefer raw HID for the selected devices in Wine. Changes may require restarting the container. In a dedicated Flatpak sandbox, HIDRAW requires access to all host-permitted devices; this selection does not restrict device permissions."
 msgstr "Wine-də seçilmiş cihazlar üçün xam HID-ə üstünlük verin. Dəyişikliklər şüşənin yenidən işə salınmasını tələb edə bilər. Xüsusi Flatpak qum qutusunda HIDRAW bütün host tərəfindən icazə verilən cihazlara giriş tələb edir; bu seçim cihaz icazələrini məhdudlaşdırmır."
@@ -3220,11 +3236,11 @@ msgstr "Qoruma"
 msgid "ProtonDB community reports: ODbL 1.0, contents DbCL 1.0.\nwinetricks data: LGPL-2.1-or-later."
 msgstr "ProtonDB icmasının hesabatları: ODbL 1.0, məzmunu DbCL 1.0.\nwinetricks məlumatları: LGPL-2.1 və ya daha sonra."
 
-#: bottles/frontend/ui/details-preferences.blp:365
+#: bottles/frontend/ui/details-preferences.blp:379
 msgid "Provide a bundle of extra libraries for more compatibility with Steam games. Disable it if you run into issues."
 msgstr "Steam oyunları ilə daha çox uyğunluq üçün əlavə kitabxanalar qoşun. Problemlə qarşılaşsanız, onu deaktiv edin."
 
-#: bottles/frontend/ui/details-preferences.blp:344
+#: bottles/frontend/ui/details-preferences.blp:358
 msgid "Provide a bundle of extra libraries for more compatibility. Disable it if you run into issues."
 msgstr "Daha çox uyğunluq üçün əlavə kitabxanalar qoşun. Problemlərlə qarşılaşsanız, onu deaktiv edin."
 
@@ -3473,13 +3489,17 @@ msgstr "İstifadə Vaxtı Statistikası Sıfırlansın?"
 msgid "Reset to Container's Defaults"
 msgstr "Şüşənin Defoltlarına Sıfırlayın"
 
-#: bottles/frontend/ui/details-preferences.blp:378 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
+#: bottles/frontend/ui/details-preferences.blp:392 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
 msgid "Reset to Default"
 msgstr "İlkin Vəziyyətə Sıfırla"
 
 #: bottles/frontend/windows/winebridgeupdate.py:64
 msgid "Restart Bottles once internet is available to install it."
 msgstr "Quraşdırmaq üçün internet mövcud olduqdan sonra Bottles-i yenidən başladın."
+
+#: bottles/frontend/views/bottle_preferences.py:778
+msgid "Restart the container to apply controller settings."
+msgstr "Kontroller parametrlərini tətbiq etmək üçün konteyneri yenidən başladın."
 
 #: bottles/frontend/ui/importer.blp:49
 msgid "Restore a Container Backup"
@@ -3655,7 +3675,7 @@ msgstr "Sandbox Parametrləri"
 msgid "Save"
 msgstr "Saxla"
 
-#: bottles/frontend/ui/details-preferences.blp:450
+#: bottles/frontend/ui/details-preferences.blp:464
 msgid "Save Notes"
 msgstr "Qeydləri Saxlayın"
 
@@ -3783,7 +3803,7 @@ msgstr "Resurs Faylını seçin"
 msgid "Select Runner Directory"
 msgstr "İcraedici kataloqunu seçin"
 
-#: bottles/frontend/views/bottle_preferences.py:500 bottles/frontend/windows/launchoptions.py:438
+#: bottles/frontend/views/bottle_preferences.py:505 bottles/frontend/windows/launchoptions.py:438
 msgid "Select Working Directory"
 msgstr "İş qovluğunu seçin"
 
@@ -4078,7 +4098,7 @@ msgstr "Quraşdırmaya başlayın"
 msgid "Start program"
 msgstr "Proqramı başladın"
 
-#: bottles/frontend/ui/details-preferences.blp:355
+#: bottles/frontend/ui/details-preferences.blp:369
 msgid "Start programs through WineBridge by default for this container."
 msgstr "Bu Wine mühiti üçün standart olaraq WineBridge vasitəsilə proqramları başladın."
 
@@ -4124,11 +4144,11 @@ msgstr "Status {} onsuz da aktiv vəziyyətdədir"
 msgid "States list retrieved successfully!"
 msgstr "Status siyahısı uğurla alındı!"
 
-#: bottles/frontend/ui/details-preferences.blp:364
+#: bottles/frontend/ui/details-preferences.blp:378
 msgid "Steam Runtime"
 msgstr "Steam İcraçı Mühiti"
 
-#: bottles/frontend/views/bottle_preferences.py:191
+#: bottles/frontend/views/bottle_preferences.py:193
 msgid "Steam Runtime was not detected. Install it or grant Bottles access to Steam files, then restart Bottles."
 msgstr "Steam İş vaxtı aşkarlanmadı. Onu quraşdırın və ya Bottles-ə Steam fayllarına giriş icazəsi verin, sonra Bottles-i yenidən başladın."
 
@@ -4284,6 +4304,14 @@ msgstr "Şüşəni təkrarlamaq mümkün deyil."
 msgid "The container for \"{0}\" is unavailable."
 msgstr "\"{0}\" üçün Wine mühiti əlçatan deyil."
 
+#: bottles/frontend/views/bottle_preferences.py:744
+msgid "The controller settings could not be read."
+msgstr "Kontroller parametrlərini oxumaq mümkün olmadı."
+
+#: bottles/frontend/views/bottle_preferences.py:776
+msgid "The controller settings could not be saved."
+msgstr "Kontroller parametrlərini saxlamaq mümkün olmadı."
+
 #: bottles/frontend/widgets/library.py:229
 msgid "The cover image could not be opened."
 msgstr "Qapaq şəklini açmaq mümkün olmadı."
@@ -4320,7 +4348,7 @@ msgstr "Yeni Wine mühiti versiya sistemi işə düşdü."
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "Bu mühit üçün növbəti şüşənin yaradılması daha uzun çəkəcək, çünki Bottles şablonu yenidən qurmalıdır."
 
-#: bottles/frontend/views/bottle_preferences.py:570
+#: bottles/frontend/views/bottle_preferences.py:575
 msgid "The notes could not be saved."
 msgstr "Qeydləri saxlamaq mümkün olmadı."
 
@@ -4411,7 +4439,7 @@ msgstr "Bu, məlumat itkisi, korrupsiya və proqramların nasazlığına səbəb
 msgid "This component is not installable offline because its files are not cached."
 msgstr "Bu komponenti oflayn quraşdırmaq mümkün deyil, çünki onun faylları keşdə saxlanılmayıb."
 
-#: bottles/frontend/views/bottle_preferences.py:464
+#: bottles/frontend/views/bottle_preferences.py:469
 msgid "This container name is already in use."
 msgstr "Bu Wine mühiti adı artıq istifadə olunur."
 
@@ -4423,11 +4451,11 @@ msgstr "Bu bir müddət çəkə bilər."
 msgid "This dependency is not compatible with this container architecture."
 msgstr "Bu asılılıq bu Wine mühiti arxitekturasına uyğun gəlmir."
 
-#: bottles/frontend/widgets/dependency.py:125
+#: bottles/frontend/widgets/dependency.py:124
 msgid "This dependency is not installable offline because its files are not cached."
 msgstr "Bu asılılıq oflayn quraşdırıla bilməz, çünki onun faylları keşlənmir."
 
-#: bottles/frontend/views/bottle_preferences.py:197 bottles/frontend/views/bottle_preferences.py:445 bottles/frontend/views/bottle_preferences.py:393
+#: bottles/frontend/views/bottle_preferences.py:199 bottles/frontend/views/bottle_preferences.py:450 bottles/frontend/views/bottle_preferences.py:398
 msgid "This feature is unavailable on your system."
 msgstr "Bu funksiya sisteminizdə mövcud deyil."
 
@@ -4475,9 +4503,13 @@ msgstr "Bu resurs yoxdur."
 msgid "This runner cannot create a 32-bit prefix. Select a 64-bit container."
 msgstr "Bu İcraedici 32 bitlik prefiks yarada bilməz. 64 bitlik konteyner seçin."
 
-#: bottles/frontend/views/bottle_preferences.py:821
+#: bottles/frontend/views/bottle_preferences.py:877
 msgid "This runner has no Esync, so it will use its default."
 msgstr "Bu İcraedicidə Esync yoxdur, ona görə də defoltdan istifadə edəcək."
+
+#: bottles/frontend/views/bottle_preferences.py:888
+msgid "This runner has no NTsync support. Fsync will be used."
+msgstr "Bu İcraedicinin NTsync dəstəyi yoxdur. Fsync istifadə olunacaq."
 
 #: bottles/backend/managers/manager.py:705
 msgid "This runner is already provided by the system."
@@ -4524,7 +4556,7 @@ msgstr "Həddi"
 msgid "Timestamp"
 msgstr "Vaxt möhürü"
 
-#: bottles/frontend/views/bottle_preferences.py:400
+#: bottles/frontend/views/bottle_preferences.py:405
 msgid "To add it, please run:"
 msgstr "Onu əlavə etmək üçün lütfən çalıştırın:"
 
@@ -4771,7 +4803,7 @@ msgstr "\"{}\" işləyərkən istifadə vaxtı statistikası sıfırlana bilməz
 msgid "Usage time tracking is disabled."
 msgstr "İstifadə vaxtının izlənməsi deaktiv edilib."
 
-#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:354
+#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:368
 msgid "Use WineBridge"
 msgstr "WineBridge istifadə edin"
 
@@ -4783,7 +4815,7 @@ msgstr "64 bitlik Vulkan tətbiqindən istifadə edin. Problemlərlə qarşıla�
 msgid "Use a lighter model with a small quality reduction."
 msgstr "Kiçik keyfiyyət azalması ilə daha yüngül modeldən istifadə edin."
 
-#: bottles/frontend/ui/details-preferences.blp:324
+#: bottles/frontend/ui/details-preferences.blp:338
 msgid "Use a restricted/managed environment for this container."
 msgstr "Bu butulka üçün məhdud/idarədə olan mühitdən istifadə edin."
 
@@ -4951,7 +4983,7 @@ msgstr "WineBridge yeniləməsi"
 msgid "WineBridge update failed"
 msgstr "WineBridge yeniləməsi uğursuz oldu"
 
-#: bottles/frontend/ui/details-preferences.blp:374 bottles/frontend/ui/dialog-launch-options.blp:143
+#: bottles/frontend/ui/details-preferences.blp:388 bottles/frontend/ui/dialog-launch-options.blp:143
 msgid "Working Directory"
 msgstr "İş Qovluğu"
 
@@ -5152,7 +5184,7 @@ msgstr "lsfg-vk"
 msgid "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-or-later."
 msgstr "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0 və ya daha sonra."
 
-#: bottles/frontend/views/bottle_preferences.py:360
+#: bottles/frontend/views/bottle_preferences.py:365
 msgid "lsfg-vk only supports 64-bit Vulkan applications."
 msgstr "lsfg-vk yalnız 64 bitlik Vulkan proqramlarını dəstəkləyir."
 
@@ -5279,7 +5311,7 @@ msgid "{reason} (x{evidence})"
 msgstr "{reason} (x{evidence})"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:198
+#: bottles/frontend/views/bottle_preferences.py:200
 msgid "{} To add this feature, please run"
 msgstr "{} Bu funksiyanı əlavə etmək üçün işə salın"
 

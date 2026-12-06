@@ -35,7 +35,7 @@ msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for miss
 msgstr "「{0}」は起動直後に終了しました。 Eagle でスキャンして、不足している依存関係、パッカー、または既知の脅威を確認しますか?"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:261
+#: bottles/frontend/widgets/dependency.py:260
 msgid "\"{0}\" failed to install"
 msgstr "\"{0}\" のインストールに失敗しました"
 
@@ -45,7 +45,7 @@ msgid "\"{0}\" hidden"
 msgstr "\"{0}\" を非表示にしました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:241
+#: bottles/frontend/widgets/dependency.py:240
 msgid "\"{0}\" installed"
 msgstr "\"{0}\" をインストールしました"
 
@@ -80,7 +80,7 @@ msgid "\"{0}\" showed"
 msgstr "\"{0}\" を表示しました"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:238
+#: bottles/frontend/widgets/dependency.py:237
 msgid "\"{0}\" uninstalled"
 msgstr "\"{0}\" をアンインストールしました"
 
@@ -99,7 +99,7 @@ msgstr "%s 使用可能"
 msgid "%s template"
 msgstr "%s テンプレート"
 
-#: bottles/frontend/ui/details-preferences.blp:399 bottles/frontend/views/bottle_preferences.py:524 bottles/frontend/views/new_bottle_dialog.py:99
+#: bottles/frontend/ui/details-preferences.blp:413 bottles/frontend/views/bottle_preferences.py:529 bottles/frontend/views/new_bottle_dialog.py:99
 msgid "(Default)"
 msgstr "(デフォルト)"
 
@@ -274,7 +274,7 @@ msgstr "すべてのシステム環境変数が継承されます"
 msgid "All triggers"
 msgstr "すべてのトリガー"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:154
 msgid "An error has occurred."
 msgstr "エラーが発生しました。"
 
@@ -336,7 +336,7 @@ msgstr "アプリケーション言語"
 msgid "Applied {} to this container"
 msgstr "{} をこのWine 実行環境に適用しました"
 
-#: bottles/frontend/ui/registry-rule-entry.blp:25
+#: bottles/frontend/ui/registry-rule-entry.blp:25 bottles/frontend/views/bottle_preferences.py:761
 msgid "Apply"
 msgstr "適用する"
 
@@ -482,7 +482,7 @@ msgid "Bottles Crash Report"
 msgstr "Bottles クラッシュレポート"
 
 # Translators: Bottles is a proper noun referring to the app
-#: bottles/frontend/ui/details-preferences.blp:343
+#: bottles/frontend/ui/details-preferences.blp:357
 msgid "Bottles Runtime"
 msgstr "Bottles ランタイム"
 
@@ -620,7 +620,7 @@ msgstr "計算中…"
 msgid "Can't reach this program in the sandbox"
 msgstr "サンドボックス内のこのプログラムにアクセスできません"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/bottle_preferences.py:760 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -1006,7 +1006,11 @@ msgstr "コントロールパネル"
 msgid "Control which variables from your system are visible to programs inside this container"
 msgstr "システムのどの変数がこのWine 実行環境内のプログラムに表示されるかを制御します"
 
-#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:458
+#: bottles/frontend/ui/details-preferences.blp:322 bottles/frontend/views/bottle_preferences.py:753
+msgid "Controller Compatibility"
+msgstr "コントローラーの互換性"
+
+#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:463
 msgid "Copied to clipboard"
 msgstr "クリップボードにコピーされました"
 
@@ -1014,7 +1018,7 @@ msgstr "クリップボードにコピーされました"
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "ファイルをWine 実行環境内の一時フォルダーにコピーします。隣に保存されているファイルは含まれないため、完全に動作しない可能性があります。"
 
-#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:422 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "コピーコマンド"
 
@@ -1056,7 +1060,7 @@ msgstr "「{0}」のデスクトップ エントリにアクセスできませ�
 msgid "Could not analyse this file."
 msgstr "このファイルを分析できませんでした。"
 
-#: bottles/frontend/views/bottle_preferences.py:801
+#: bottles/frontend/views/bottle_preferences.py:857
 msgid "Could not change the synchronization mode."
 msgstr "同期モードを変更できませんでした。"
 
@@ -1096,7 +1100,7 @@ msgstr "「{0}」のデスクトップ エントリを削除できませんで�
 msgid "Could not save the program: {0}"
 msgstr "プログラムを保存できませんでした: {0}"
 
-#: bottles/frontend/views/bottle_preferences.py:886
+#: bottles/frontend/views/bottle_preferences.py:968
 msgid "Could not switch to the selected runner."
 msgstr "選択したランナーに切り替えることができませんでした。"
 
@@ -1244,7 +1248,7 @@ msgstr "DLL コンポーネント"
 msgid "DLL Override"
 msgstr "DLL オーバーライド"
 
-#: bottles/frontend/ui/details-preferences.blp:407 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
+#: bottles/frontend/ui/details-preferences.blp:421 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
 msgid "DLL Overrides"
 msgstr "DLL のオーバーライド"
 
@@ -1309,7 +1313,7 @@ msgstr "デバッガ"
 msgid "Declining can cause instability, performance degradation, and incompatibilities with new Bottles releases."
 msgstr "低下すると、不安定性、パフォーマンスの低下、および新しい Bottles リリースとの非互換性が発生する可能性があります。"
 
-#: bottles/frontend/ui/details-preferences.blp:323 bottles/frontend/ui/new-bottle-dialog.blp:116
+#: bottles/frontend/ui/details-preferences.blp:337 bottles/frontend/ui/new-bottle-dialog.blp:116
 msgid "Dedicated Sandbox"
 msgstr "専用のサンドボックス"
 
@@ -1454,7 +1458,7 @@ msgid "Directory"
 msgstr "ディレクトリ"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:639
+#: bottles/frontend/views/bottle_preferences.py:642
 msgid "Directory that contains the data of \"{}\"."
 msgstr "\"{}\" のデータを含むディレクトリ。"
 
@@ -1462,7 +1466,7 @@ msgstr "\"{}\" のデータを含むディレクトリ。"
 msgid "Disable the default Z: drive"
 msgstr "デフォルトの Z: ドライブを無効にします"
 
-#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:952 bottles/frontend/windows/launchoptions.py:455
+#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:1034 bottles/frontend/windows/launchoptions.py:455
 msgid "Disabled"
 msgstr "無効"
 
@@ -1706,7 +1710,7 @@ msgstr "ファイル拡張子をカンマで区切って入力します。 Bottl
 msgid "Environment Variable"
 msgstr "環境変数"
 
-#: bottles/frontend/ui/details-preferences.blp:420 bottles/frontend/ui/dialog-env-vars.blp:7
+#: bottles/frontend/ui/details-preferences.blp:434 bottles/frontend/ui/dialog-env-vars.blp:7
 msgid "Environment Variables"
 msgstr "環境変数"
 
@@ -1862,7 +1866,7 @@ msgid "Failed to sandbox the container user directory."
 msgstr "Wine 実行環境 ユーザー ディレクトリのサンドボックス化に失敗しました。"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1005
+#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1087
 msgid "Failed to update {component}"
 msgstr "{component} の更新に失敗しました"
 
@@ -2097,6 +2101,10 @@ msgstr "非表示のプログラムを表示しない"
 msgid "Hide Program"
 msgstr "プログラムを非表示"
 
+#: bottles/frontend/views/bottle_preferences.py:754
+msgid "Hide raw HID devices to improve XInput compatibility. Gyro and touchpad features may be unavailable."
+msgstr "XInput の互換性を向上させるために、生の HID デバイスを非表示にします。ジャイロ機能とタッチパッド機能が利用できない場合があります。"
+
 #: bottles/frontend/ui/details-preferences.blp:120
 msgid "High Dynamic Range"
 msgstr "ハイダイナミックレンジ"
@@ -2214,7 +2222,7 @@ msgstr "コミュニティーによってキュレーションされたプログ
 msgid "Install this Program"
 msgstr "このプログラムをインストール"
 
-#: bottles/frontend/views/bottle_preferences.py:162
+#: bottles/frontend/views/bottle_preferences.py:163
 msgid "Install vkbasalt-cli to edit vkBasalt settings."
 msgstr "vkBasalt 設定を編集するには、vkbasalt-cli をインストールします。"
 
@@ -2520,7 +2528,7 @@ msgstr "メインメニュー"
 msgid "Manage Branches"
 msgstr "ブランチの管理"
 
-#: bottles/frontend/ui/details-preferences.blp:433
+#: bottles/frontend/ui/details-preferences.blp:447
 msgid "Manage Drives"
 msgstr "ドライブを管理"
 
@@ -2560,7 +2568,7 @@ msgstr "lsfg-vk 設定の管理"
 msgid "Manage reusable registry tweaks."
 msgstr "再利用可能なレジストリの調整を管理します。"
 
-#: bottles/frontend/ui/details-preferences.blp:327
+#: bottles/frontend/ui/details-preferences.blp:341
 msgid "Manage the Sandbox Permissions"
 msgstr "サンドボックスのパーミッションを管理"
 
@@ -2573,7 +2581,7 @@ msgid "MangoHud Settings"
 msgstr "MangoHudの設定"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:160 bottles/frontend/widgets/installer.py:85
+#: bottles/frontend/widgets/dependency.py:159 bottles/frontend/widgets/installer.py:85
 msgid "Manifest for {0}"
 msgstr "{0} のマニフェスト"
 
@@ -2674,6 +2682,10 @@ msgstr "なし"
 #: bottles/frontend/ui/details-preferences.blp:220
 msgid "NTSync"
 msgstr "NTSync"
+
+#: bottles/frontend/views/bottle_preferences.py:890
+msgid "NTsync is unavailable on this system. Fsync will be used."
+msgstr "このシステムでは NTsync を使用できません。 Fsync が使用されます。"
 
 #: bottles/backend/managers/manager.py:1930
 msgid "NVAPI"
@@ -2869,7 +2881,7 @@ msgstr "スナップショットを作成するのに十分なディスク容量
 msgid "Not installed"
 msgstr "インストールされていません"
 
-#: bottles/frontend/ui/details-preferences.blp:446
+#: bottles/frontend/ui/details-preferences.blp:460
 msgid "Notes"
 msgstr "注意事項"
 
@@ -2897,7 +2909,7 @@ msgstr "OSS"
 msgid "Offer an Eagle analysis when a program closes right after starting."
 msgstr "プログラムが開始直後に終了したときに、Eagle 分析を提供します。"
 
-#: bottles/frontend/views/bottle_preferences.py:280
+#: bottles/frontend/views/bottle_preferences.py:282
 msgid "Older NVIDIA drivers require HdrWsi and ENABLE_HDR_WSI=1 for HDR."
 msgstr "古い NVIDIA ドライバーでは、HDR 用に HdrWsi および ENABLE_HDR_WSI=1 が必要です。"
 
@@ -3101,6 +3113,10 @@ msgstr "事前実行スクリプト"
 msgid "Pre-run Script Arguments"
 msgstr "実行前スクリプトの引数"
 
+#: bottles/frontend/views/bottle_preferences.py:751
+msgid "Prefer XInput Compatibility"
+msgstr "XInput 互換性を優先する"
+
 #: bottles/frontend/ui/dialog-sandbox.blp:65
 msgid "Prefer raw HID for the selected devices in Wine. Changes may require restarting the container. In a dedicated Flatpak sandbox, HIDRAW requires access to all host-permitted devices; this selection does not restrict device permissions."
 msgstr "Wine で選択されたデバイスに対して raw HID を優先します。変更にはWine 実行環境の再起動が必要になる場合があります。専用の Flatpak サンドボックスでは、HIDRAW はホストによって許可されたすべてのデバイスへのアクセスを必要とします。この選択によってデバイスのアクセス許可が制限されることはありません。"
@@ -3221,11 +3237,11 @@ msgstr "保護"
 msgid "ProtonDB community reports: ODbL 1.0, contents DbCL 1.0.\nwinetricks data: LGPL-2.1-or-later."
 msgstr "ProtonDB コミュニティ レポート: ODbL 1.0、コンテンツ DbCL 1.0。\nwinetricks データ: LGPL-2.1 以降。"
 
-#: bottles/frontend/ui/details-preferences.blp:365
+#: bottles/frontend/ui/details-preferences.blp:379
 msgid "Provide a bundle of extra libraries for more compatibility with Steam games. Disable it if you run into issues."
 msgstr "Steam ゲームの互換性の向上のために、追加のライブラリ郡を提供します。不具合が発生する場合は無効にしてください。"
 
-#: bottles/frontend/ui/details-preferences.blp:344
+#: bottles/frontend/ui/details-preferences.blp:358
 msgid "Provide a bundle of extra libraries for more compatibility. Disable it if you run into issues."
 msgstr "互換性の向上のために、追加のライブラリ郡を提供します。不具合が発生する場合は無効にしてください。"
 
@@ -3474,13 +3490,17 @@ msgstr "使用時間統計をリセットしますか?"
 msgid "Reset to Container's Defaults"
 msgstr "Wine 実行環境のデフォルトにリセット"
 
-#: bottles/frontend/ui/details-preferences.blp:378 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
+#: bottles/frontend/ui/details-preferences.blp:392 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
 msgid "Reset to Default"
 msgstr "デフォルトにリセット"
 
 #: bottles/frontend/windows/winebridgeupdate.py:64
 msgid "Restart Bottles once internet is available to install it."
 msgstr "インターネットが利用可能になったら、Bottles を再起動してインストールします。"
+
+#: bottles/frontend/views/bottle_preferences.py:778
+msgid "Restart the container to apply controller settings."
+msgstr "コンテナーを再起動してコントローラー設定を適用します。"
 
 #: bottles/frontend/ui/importer.blp:49
 msgid "Restore a Container Backup"
@@ -3656,7 +3676,7 @@ msgstr "サンドボックスの設定"
 msgid "Save"
 msgstr "保存"
 
-#: bottles/frontend/ui/details-preferences.blp:450
+#: bottles/frontend/ui/details-preferences.blp:464
 msgid "Save Notes"
 msgstr "メモの保存"
 
@@ -3784,7 +3804,7 @@ msgstr "リソースファイルを選択"
 msgid "Select Runner Directory"
 msgstr "ランナーのディレクトリを選択"
 
-#: bottles/frontend/views/bottle_preferences.py:500 bottles/frontend/windows/launchoptions.py:438
+#: bottles/frontend/views/bottle_preferences.py:505 bottles/frontend/windows/launchoptions.py:438
 msgid "Select Working Directory"
 msgstr "カレントディレクトリを選択"
 
@@ -4079,7 +4099,7 @@ msgstr "インストールを開始"
 msgid "Start program"
 msgstr "プログラムの開始"
 
-#: bottles/frontend/ui/details-preferences.blp:355
+#: bottles/frontend/ui/details-preferences.blp:369
 msgid "Start programs through WineBridge by default for this container."
 msgstr "このWine 実行環境のデフォルトでは、WineBridge を通じてプログラムを開始します。"
 
@@ -4126,11 +4146,11 @@ msgstr "状態 {} はすでにアクティブです"
 msgid "States list retrieved successfully!"
 msgstr "状態一覧を正常に取得しました!"
 
-#: bottles/frontend/ui/details-preferences.blp:364
+#: bottles/frontend/ui/details-preferences.blp:378
 msgid "Steam Runtime"
 msgstr "Steam ランタイム"
 
-#: bottles/frontend/views/bottle_preferences.py:191
+#: bottles/frontend/views/bottle_preferences.py:193
 msgid "Steam Runtime was not detected. Install it or grant Bottles access to Steam files, then restart Bottles."
 msgstr "Steam ランタイムが検出されませんでした。これをインストールするか、Bottles に Steam ファイルへのアクセスを許可してから、Bottles を再起動します。"
 
@@ -4287,6 +4307,14 @@ msgstr "Wine 実行環境を複製できませんでした。"
 msgid "The container for \"{0}\" is unavailable."
 msgstr "「{0}」のWine 実行環境は使用できません。"
 
+#: bottles/frontend/views/bottle_preferences.py:744
+msgid "The controller settings could not be read."
+msgstr "コントローラー設定を読み取れませんでした。"
+
+#: bottles/frontend/views/bottle_preferences.py:776
+msgid "The controller settings could not be saved."
+msgstr "コントローラー設定を保存できませんでした。"
+
 #: bottles/frontend/widgets/library.py:229
 msgid "The cover image could not be opened."
 msgstr "カバー画像を開けませんでした。"
@@ -4323,7 +4351,7 @@ msgstr "新しいWine 実行環境用バージョン管理システムが利用�
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "Bottles がテンプレートを再構築する必要があるため、この環境の次のWine 実行環境の作成には時間がかかります。"
 
-#: bottles/frontend/views/bottle_preferences.py:570
+#: bottles/frontend/views/bottle_preferences.py:575
 msgid "The notes could not be saved."
 msgstr "メモを保存できませんでした。"
 
@@ -4414,7 +4442,7 @@ msgstr "データの消滅、破壊、プログラムの異常動作の原因と
 msgid "This component is not installable offline because its files are not cached."
 msgstr "このコンポーネントはファイルがキャッシュされていないため、オフラインでインストールできません。"
 
-#: bottles/frontend/views/bottle_preferences.py:464
+#: bottles/frontend/views/bottle_preferences.py:469
 msgid "This container name is already in use."
 msgstr "このWine 実行環境名はすでに使用中です。"
 
@@ -4426,11 +4454,11 @@ msgstr "これには時間がかかることがあります。"
 msgid "This dependency is not compatible with this container architecture."
 msgstr "この依存関係は、このWine 実行環境 ​​アーキテクチャと互換性がありません。"
 
-#: bottles/frontend/widgets/dependency.py:125
+#: bottles/frontend/widgets/dependency.py:124
 msgid "This dependency is not installable offline because its files are not cached."
 msgstr "ファイルがキャッシュされていないため、この依存関係はオフラインでインストールできません。"
 
-#: bottles/frontend/views/bottle_preferences.py:197 bottles/frontend/views/bottle_preferences.py:445 bottles/frontend/views/bottle_preferences.py:393
+#: bottles/frontend/views/bottle_preferences.py:199 bottles/frontend/views/bottle_preferences.py:450 bottles/frontend/views/bottle_preferences.py:398
 msgid "This feature is unavailable on your system."
 msgstr "この機能はお使いのシステムでは利用できません。"
 
@@ -4478,9 +4506,13 @@ msgstr "このリソースは不足しています。"
 msgid "This runner cannot create a 32-bit prefix. Select a 64-bit container."
 msgstr "このランナーは 32 ビットのプレフィックスを作成できません。 64 ビット コンテナーを選択します。"
 
-#: bottles/frontend/views/bottle_preferences.py:821
+#: bottles/frontend/views/bottle_preferences.py:877
 msgid "This runner has no Esync, so it will use its default."
 msgstr "このランナーには Esync がないため、デフォルトを使用します。"
+
+#: bottles/frontend/views/bottle_preferences.py:888
+msgid "This runner has no NTsync support. Fsync will be used."
+msgstr "このランナーは NTsync をサポートしていません。 Fsync が使用されます。"
 
 #: bottles/backend/managers/manager.py:705
 msgid "This runner is already provided by the system."
@@ -4527,7 +4559,7 @@ msgstr "閾値"
 msgid "Timestamp"
 msgstr "タイムスタンプ"
 
-#: bottles/frontend/views/bottle_preferences.py:400
+#: bottles/frontend/views/bottle_preferences.py:405
 msgid "To add it, please run:"
 msgstr "追加するには、次を実行してください。"
 
@@ -4773,7 +4805,7 @@ msgstr "「{}」の実行中は使用時間統計をリセットできません�
 msgid "Usage time tracking is disabled."
 msgstr "使用時間追跡が無効になっています。"
 
-#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:354
+#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:368
 msgid "Use WineBridge"
 msgstr "WineBridge を使用します"
 
@@ -4785,7 +4817,7 @@ msgstr "64 ビット Vulkan アプリケーションを使用します。問題�
 msgid "Use a lighter model with a small quality reduction."
 msgstr "品質の低下が少ない軽量モデルを使用してください。"
 
-#: bottles/frontend/ui/details-preferences.blp:324
+#: bottles/frontend/ui/details-preferences.blp:338
 msgid "Use a restricted/managed environment for this container."
 msgstr "このWine 実行環境で、制限、管理された環境を使用します。"
 
@@ -4955,7 +4987,7 @@ msgstr "WineBridge update"
 msgid "WineBridge update failed"
 msgstr "WineBridge update failed"
 
-#: bottles/frontend/ui/details-preferences.blp:374 bottles/frontend/ui/dialog-launch-options.blp:143
+#: bottles/frontend/ui/details-preferences.blp:388 bottles/frontend/ui/dialog-launch-options.blp:143
 msgid "Working Directory"
 msgstr "カレントディレクトリ"
 
@@ -5156,7 +5188,7 @@ msgstr "lsfg-vk"
 msgid "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-or-later."
 msgstr "lsfg-vk 1.x: MIT。\nlsfg-vk 2.x: GPL-3.0 以降。"
 
-#: bottles/frontend/views/bottle_preferences.py:360
+#: bottles/frontend/views/bottle_preferences.py:365
 msgid "lsfg-vk only supports 64-bit Vulkan applications."
 msgstr "lsfg-vk は 64 ビット Vulkan アプリケーションのみをサポートします。"
 
@@ -5280,7 +5312,7 @@ msgid "{reason} (x{evidence})"
 msgstr "{reason} (x{evidence})"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:198
+#: bottles/frontend/views/bottle_preferences.py:200
 msgid "{} To add this feature, please run"
 msgstr "{} To add this feature, please run"
 

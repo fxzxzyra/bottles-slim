@@ -35,7 +35,7 @@ msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for miss
 msgstr "\"{0}\" נסגר מיד לאחר ההפעלה. לסרוק אותו עם Eagle כדי לבדוק תלות חסרות, אורזים או איומים ידועים?"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:261
+#: bottles/frontend/widgets/dependency.py:260
 msgid "\"{0}\" failed to install"
 msgstr "התקנת „{0}” נכשלה"
 
@@ -45,7 +45,7 @@ msgid "\"{0}\" hidden"
 msgstr "„{0}” מוסתרת"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:241
+#: bottles/frontend/widgets/dependency.py:240
 msgid "\"{0}\" installed"
 msgstr "התקנת „{0}” הושלמה"
 
@@ -80,7 +80,7 @@ msgid "\"{0}\" showed"
 msgstr "„{0}” מופיעה"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:238
+#: bottles/frontend/widgets/dependency.py:237
 msgid "\"{0}\" uninstalled"
 msgstr "הוסרה התקנת „{0}”"
 
@@ -99,7 +99,7 @@ msgstr "%s זמין"
 msgid "%s template"
 msgstr "תבנית %s"
 
-#: bottles/frontend/ui/details-preferences.blp:399 bottles/frontend/views/bottle_preferences.py:524 bottles/frontend/views/new_bottle_dialog.py:99
+#: bottles/frontend/ui/details-preferences.blp:413 bottles/frontend/views/bottle_preferences.py:529 bottles/frontend/views/new_bottle_dialog.py:99
 msgid "(Default)"
 msgstr "(ברירת מחדל)"
 
@@ -274,7 +274,7 @@ msgstr "כל משתני סביבת המערכת יעברו בירושה"
 msgid "All triggers"
 msgstr "כל הטריגרים"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:154
 msgid "An error has occurred."
 msgstr "אירעה שגיאה."
 
@@ -336,7 +336,7 @@ msgstr "שפת יישום"
 msgid "Applied {} to this container"
 msgstr "הוחל {} על סביבת Wine זה"
 
-#: bottles/frontend/ui/registry-rule-entry.blp:25
+#: bottles/frontend/ui/registry-rule-entry.blp:25 bottles/frontend/views/bottle_preferences.py:761
 msgid "Apply"
 msgstr "הגשת בקשה"
 
@@ -482,7 +482,7 @@ msgid "Bottles Crash Report"
 msgstr "דוח קריסה של Bottles"
 
 # Translators: Bottles is a proper noun referring to the app
-#: bottles/frontend/ui/details-preferences.blp:343
+#: bottles/frontend/ui/details-preferences.blp:357
 msgid "Bottles Runtime"
 msgstr "Bottles זמן ריצה"
 
@@ -620,7 +620,7 @@ msgstr "מחשב..."
 msgid "Can't reach this program in the sandbox"
 msgstr "לא ניתן להגיע לתוכנית זו בארגז החול"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/bottle_preferences.py:760 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "ביטול"
 
@@ -1009,7 +1009,11 @@ msgstr "לוח בקרה"
 msgid "Control which variables from your system are visible to programs inside this container"
 msgstr "קבע אילו משתנים מהמערכת שלך גלויים לתוכניות בתוך סביבת Wine זה"
 
-#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:458
+#: bottles/frontend/ui/details-preferences.blp:322 bottles/frontend/views/bottle_preferences.py:753
+msgid "Controller Compatibility"
+msgstr "תאימות בקר"
+
+#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:463
 msgid "Copied to clipboard"
 msgstr "הועתק ללוח"
 
@@ -1017,7 +1021,7 @@ msgstr "הועתק ללוח"
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "מעתיק את הקובץ לתיקיה זמנית בתוך הסביבת Wine. קבצים המאוחסנים לידו אינם כלולים, כך שייתכן שהוא לא יפעל במלואו."
 
-#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:422 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "הפקודה העתקה"
 
@@ -1059,7 +1063,7 @@ msgstr "לא ניתן לגשת לערך שולחן העבודה עבור \"{0}\"
 msgid "Could not analyse this file."
 msgstr "לא ניתן לנתח קובץ זה."
 
-#: bottles/frontend/views/bottle_preferences.py:801
+#: bottles/frontend/views/bottle_preferences.py:857
 msgid "Could not change the synchronization mode."
 msgstr "לא ניתן לשנות את מצב הסנכרון."
 
@@ -1099,7 +1103,7 @@ msgstr "לא ניתן להסיר את הערך בשולחן העבודה עבו�
 msgid "Could not save the program: {0}"
 msgstr "לא ניתן לשמור את התוכנית: {0}"
 
-#: bottles/frontend/views/bottle_preferences.py:886
+#: bottles/frontend/views/bottle_preferences.py:968
 msgid "Could not switch to the selected runner."
 msgstr "לא ניתן היה לעבור לרץ שנבחר."
 
@@ -1247,7 +1251,7 @@ msgstr "רכיבי DLL"
 msgid "DLL Override"
 msgstr "עקיפה של DLL"
 
-#: bottles/frontend/ui/details-preferences.blp:407 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
+#: bottles/frontend/ui/details-preferences.blp:421 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
 msgid "DLL Overrides"
 msgstr "דריסות DLL"
 
@@ -1312,7 +1316,7 @@ msgstr "מנפה"
 msgid "Declining can cause instability, performance degradation, and incompatibilities with new Bottles releases."
 msgstr "ירידה עלולה לגרום לחוסר יציבות, ירידה בביצועים וחוסר תאימות עם מהדורות חדשות של Bottles."
 
-#: bottles/frontend/ui/details-preferences.blp:323 bottles/frontend/ui/new-bottle-dialog.blp:116
+#: bottles/frontend/ui/details-preferences.blp:337 bottles/frontend/ui/new-bottle-dialog.blp:116
 msgid "Dedicated Sandbox"
 msgstr "ארגז חול ייעודי"
 
@@ -1457,7 +1461,7 @@ msgid "Directory"
 msgstr "ספרייה"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:639
+#: bottles/frontend/views/bottle_preferences.py:642
 msgid "Directory that contains the data of \"{}\"."
 msgstr "תיקייה שמכילה את הנתונים של „{}”."
 
@@ -1465,7 +1469,7 @@ msgstr "תיקייה שמכילה את הנתונים של „{}”."
 msgid "Disable the default Z: drive"
 msgstr "השבת את ברירת המחדל של כונן Z:"
 
-#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:952 bottles/frontend/windows/launchoptions.py:455
+#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:1034 bottles/frontend/windows/launchoptions.py:455
 msgid "Disabled"
 msgstr "מושבת"
 
@@ -1709,7 +1713,7 @@ msgstr "הזן סיומות קבצים מופרדות בפסיקים. Bottles י
 msgid "Environment Variable"
 msgstr "משתנה סביבתי"
 
-#: bottles/frontend/ui/details-preferences.blp:420 bottles/frontend/ui/dialog-env-vars.blp:7
+#: bottles/frontend/ui/details-preferences.blp:434 bottles/frontend/ui/dialog-env-vars.blp:7
 msgid "Environment Variables"
 msgstr "משתני סביבה"
 
@@ -1865,7 +1869,7 @@ msgid "Failed to sandbox the container user directory."
 msgstr "נכשל בארגז החול של ספריית המשתמש של הסביבת Wine."
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1005
+#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1087
 msgid "Failed to update {component}"
 msgstr "נכשל עדכון {component}"
 
@@ -2100,6 +2104,10 @@ msgstr "הסתרת תוכניות מוסתרות"
 msgid "Hide Program"
 msgstr "הסתרת תוכנית"
 
+#: bottles/frontend/views/bottle_preferences.py:754
+msgid "Hide raw HID devices to improve XInput compatibility. Gyro and touchpad features may be unavailable."
+msgstr "הסתר התקני HID גולמיים כדי לשפר את תאימות XInput. ייתכן שתכונות הג'יירו ומשטח המגע לא יהיו זמינות."
+
 #: bottles/frontend/ui/details-preferences.blp:120
 msgid "High Dynamic Range"
 msgstr "טווח דינמי גבוה"
@@ -2217,7 +2225,7 @@ msgstr "התקנת תוכניות שנאצרו על ידי קהילתנו.\n\nק
 msgid "Install this Program"
 msgstr "התקנת תוכנית זו"
 
-#: bottles/frontend/views/bottle_preferences.py:162
+#: bottles/frontend/views/bottle_preferences.py:163
 msgid "Install vkbasalt-cli to edit vkBasalt settings."
 msgstr "התקן את vkbasalt-cli כדי לערוך את הגדרות vkBasalt."
 
@@ -2523,7 +2531,7 @@ msgstr "תפריט ראשי"
 msgid "Manage Branches"
 msgstr "נהל סניפים"
 
-#: bottles/frontend/ui/details-preferences.blp:433
+#: bottles/frontend/ui/details-preferences.blp:447
 msgid "Manage Drives"
 msgstr "ניהול כוננים"
 
@@ -2563,7 +2571,7 @@ msgstr "נהל הגדרות lsfg-vk"
 msgid "Manage reusable registry tweaks."
 msgstr "נהל שינויים ברישום לשימוש חוזר."
 
-#: bottles/frontend/ui/details-preferences.blp:327
+#: bottles/frontend/ui/details-preferences.blp:341
 msgid "Manage the Sandbox Permissions"
 msgstr "ניהול הרשאות ארגז החול"
 
@@ -2576,7 +2584,7 @@ msgid "MangoHud Settings"
 msgstr "הגדרות MangoHud"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:160 bottles/frontend/widgets/installer.py:85
+#: bottles/frontend/widgets/dependency.py:159 bottles/frontend/widgets/installer.py:85
 msgid "Manifest for {0}"
 msgstr "מניפסט עבור {0}"
 
@@ -2677,6 +2685,10 @@ msgstr "לא זמין"
 #: bottles/frontend/ui/details-preferences.blp:220
 msgid "NTSync"
 msgstr "NTSync"
+
+#: bottles/frontend/views/bottle_preferences.py:890
+msgid "NTsync is unavailable on this system. Fsync will be used."
+msgstr "NTsync אינו זמין במערכת זו. ייעשה שימוש ב-Fsync."
 
 #: bottles/backend/managers/manager.py:1930
 msgid "NVAPI"
@@ -2872,7 +2884,7 @@ msgstr "אין מספיק מקום בדיסק כדי ליצור תמונת מצ�
 msgid "Not installed"
 msgstr "לא מותקן"
 
-#: bottles/frontend/ui/details-preferences.blp:446
+#: bottles/frontend/ui/details-preferences.blp:460
 msgid "Notes"
 msgstr "הערות"
 
@@ -2900,7 +2912,7 @@ msgstr "OSS"
 msgid "Offer an Eagle analysis when a program closes right after starting."
 msgstr "הצע ניתוח Eagle כאשר תוכנית נסגרת מיד לאחר תחילתה."
 
-#: bottles/frontend/views/bottle_preferences.py:280
+#: bottles/frontend/views/bottle_preferences.py:282
 msgid "Older NVIDIA drivers require HdrWsi and ENABLE_HDR_WSI=1 for HDR."
 msgstr "מנהלי התקנים ישנים יותר של NVIDIA דורשים HdrWsi ו-ENABLE_HDR_WSI=1 עבור HDR."
 
@@ -3104,6 +3116,10 @@ msgstr "סקריפט הרצה מראש"
 msgid "Pre-run Script Arguments"
 msgstr "טיעוני סקריפט מופעלים מראש"
 
+#: bottles/frontend/views/bottle_preferences.py:751
+msgid "Prefer XInput Compatibility"
+msgstr "העדיפו תאימות XInput"
+
 #: bottles/frontend/ui/dialog-sandbox.blp:65
 msgid "Prefer raw HID for the selected devices in Wine. Changes may require restarting the container. In a dedicated Flatpak sandbox, HIDRAW requires access to all host-permitted devices; this selection does not restrict device permissions."
 msgstr "העדיפו HID גולמי עבור המכשירים שנבחרו ב-Wine. שינויים עשויים לדרוש הפעלה מחדש של הסביבת Wine. בארגז חול ייעודי של Flatpak, HIDRAW דורש גישה לכל המכשירים המותרים למארח; בחירה זו אינה מגבילה את הרשאות המכשיר."
@@ -3224,11 +3240,11 @@ msgstr "הגנה"
 msgid "ProtonDB community reports: ODbL 1.0, contents DbCL 1.0.\nwinetricks data: LGPL-2.1-or-later."
 msgstr "דוחות קהילת ProtonDB: ODbL 1.0, תוכן DbCL 1.0.\nנתוני winetricks: LGPL-2.1-או מאוחר יותר."
 
-#: bottles/frontend/ui/details-preferences.blp:365
+#: bottles/frontend/ui/details-preferences.blp:379
 msgid "Provide a bundle of extra libraries for more compatibility with Steam games. Disable it if you run into issues."
 msgstr "אספקת חבילת ספריות נוספות לשיפור התאימות עם משחקי Steam. יש להשבית זאת אם נתקלת בבעיות."
 
-#: bottles/frontend/ui/details-preferences.blp:344
+#: bottles/frontend/ui/details-preferences.blp:358
 msgid "Provide a bundle of extra libraries for more compatibility. Disable it if you run into issues."
 msgstr "אספקת חבילת ספריות נוספות לשיפור התאימות. יש להשבית זאת אם נתקלת בבעיות."
 
@@ -3477,13 +3493,17 @@ msgstr "לאפס את סטטיסטיקת זמן השימוש?"
 msgid "Reset to Container's Defaults"
 msgstr "שחזור לברירות המחדל של „סביבות Wine”"
 
-#: bottles/frontend/ui/details-preferences.blp:378 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
+#: bottles/frontend/ui/details-preferences.blp:392 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
 msgid "Reset to Default"
 msgstr "איפוס לברירת מחדל"
 
 #: bottles/frontend/windows/winebridgeupdate.py:64
 msgid "Restart Bottles once internet is available to install it."
 msgstr "הפעל מחדש את Bottles ברגע שהאינטרנט יהיה זמין להתקנתו."
+
+#: bottles/frontend/views/bottle_preferences.py:778
+msgid "Restart the container to apply controller settings."
+msgstr "הפעל מחדש את המיכל כדי להחיל את הגדרות הבקר."
 
 #: bottles/frontend/ui/importer.blp:49
 msgid "Restore a Container Backup"
@@ -3659,7 +3679,7 @@ msgstr "הגדרות ארגז חול"
 msgid "Save"
 msgstr "שמירה"
 
-#: bottles/frontend/ui/details-preferences.blp:450
+#: bottles/frontend/ui/details-preferences.blp:464
 msgid "Save Notes"
 msgstr "שמור הערות"
 
@@ -3787,7 +3807,7 @@ msgstr "בחירת קובץ משאבים"
 msgid "Select Runner Directory"
 msgstr "בחר מדריך כלי הרצה"
 
-#: bottles/frontend/views/bottle_preferences.py:500 bottles/frontend/windows/launchoptions.py:438
+#: bottles/frontend/views/bottle_preferences.py:505 bottles/frontend/windows/launchoptions.py:438
 msgid "Select Working Directory"
 msgstr "בחירת תיקיית עבודה"
 
@@ -4082,7 +4102,7 @@ msgstr "התחלת התקנה"
 msgid "Start program"
 msgstr "התחל את התוכנית"
 
-#: bottles/frontend/ui/details-preferences.blp:355
+#: bottles/frontend/ui/details-preferences.blp:369
 msgid "Start programs through WineBridge by default for this container."
 msgstr "הפעל תוכניות דרך WineBridge כברירת מחדל עבור סביבת Wine זה."
 
@@ -4129,11 +4149,11 @@ msgstr "המצב {} הוא כבר המצב הפעיל"
 msgid "States list retrieved successfully!"
 msgstr "רשימת המצבים אוחזרה בהצלחה!"
 
-#: bottles/frontend/ui/details-preferences.blp:364
+#: bottles/frontend/ui/details-preferences.blp:378
 msgid "Steam Runtime"
 msgstr "מערכת זמן הריצה של Steam"
 
-#: bottles/frontend/views/bottle_preferences.py:191
+#: bottles/frontend/views/bottle_preferences.py:193
 msgid "Steam Runtime was not detected. Install it or grant Bottles access to Steam files, then restart Bottles."
 msgstr "Steam זמן ריצה לא זוהה. התקן אותו או הענק ל-Bottles גישה לקבצי Steam, ולאחר מכן הפעל מחדש את Bottles."
 
@@ -4289,6 +4309,14 @@ msgstr "לא ניתן היה לשכפל את הסביבת Wine."
 msgid "The container for \"{0}\" is unavailable."
 msgstr "הסביבת Wine עבור \"{0}\" אינו זמין."
 
+#: bottles/frontend/views/bottle_preferences.py:744
+msgid "The controller settings could not be read."
+msgstr "לא ניתן היה לקרוא את הגדרות הבקר."
+
+#: bottles/frontend/views/bottle_preferences.py:776
+msgid "The controller settings could not be saved."
+msgstr "לא ניתן היה לשמור את הגדרות הבקר."
+
 #: bottles/frontend/widgets/library.py:229
 msgid "The cover image could not be opened."
 msgstr "לא ניתן היה לפתוח את תמונת השער."
@@ -4325,7 +4353,7 @@ msgstr "המערכת לניהול גרסאות סביבת Wine החדשה נחת
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "הסביבת Wine הבא עבור סביבה זו ייקח זמן רב יותר ליצור מכיוון ש-Bottles חייב לבנות מחדש את התבנית."
 
-#: bottles/frontend/views/bottle_preferences.py:570
+#: bottles/frontend/views/bottle_preferences.py:575
 msgid "The notes could not be saved."
 msgstr "לא ניתן היה לשמור את ההערות."
 
@@ -4416,7 +4444,7 @@ msgstr "עלול לגרום לאובדן או השחתה של נתונים וכ�
 msgid "This component is not installable offline because its files are not cached."
 msgstr "רכיב זה אינו ניתן להתקנה במצב לא מקוון מכיוון שהקבצים שלו אינם מאוחסנים במטמון."
 
-#: bottles/frontend/views/bottle_preferences.py:464
+#: bottles/frontend/views/bottle_preferences.py:469
 msgid "This container name is already in use."
 msgstr "שם הסביבת Wine הזה כבר בשימוש."
 
@@ -4428,11 +4456,11 @@ msgstr "זה עשוי לקחת זמן מה."
 msgid "This dependency is not compatible with this container architecture."
 msgstr "תלות זו אינה תואמת לארכיטקטורת הסביבות Wine הזו."
 
-#: bottles/frontend/widgets/dependency.py:125
+#: bottles/frontend/widgets/dependency.py:124
 msgid "This dependency is not installable offline because its files are not cached."
 msgstr "תלות זו אינה ניתנת להתקנה במצב לא מקוון מכיוון שהקבצים שלה אינם מאוחסנים במטמון."
 
-#: bottles/frontend/views/bottle_preferences.py:197 bottles/frontend/views/bottle_preferences.py:445 bottles/frontend/views/bottle_preferences.py:393
+#: bottles/frontend/views/bottle_preferences.py:199 bottles/frontend/views/bottle_preferences.py:450 bottles/frontend/views/bottle_preferences.py:398
 msgid "This feature is unavailable on your system."
 msgstr "תכונה זו אינה זמינה במערכת שלך."
 
@@ -4480,9 +4508,13 @@ msgstr "משאב זה חסר."
 msgid "This runner cannot create a 32-bit prefix. Select a 64-bit container."
 msgstr "כלי הרצה זה אינו יכול ליצור קידומת של 32 סיביות. בחר מיכל של 64 סיביות."
 
-#: bottles/frontend/views/bottle_preferences.py:821
+#: bottles/frontend/views/bottle_preferences.py:877
 msgid "This runner has no Esync, so it will use its default."
 msgstr "לכלי הרצה זה אין Esync, אז הוא ישתמש בברירת המחדל שלו."
+
+#: bottles/frontend/views/bottle_preferences.py:888
+msgid "This runner has no NTsync support. Fsync will be used."
+msgstr "לכלי הרצה זה אין תמיכה ב-NTsync. ייעשה שימוש ב-Fsync."
 
 #: bottles/backend/managers/manager.py:705
 msgid "This runner is already provided by the system."
@@ -4529,7 +4561,7 @@ msgstr "סף"
 msgid "Timestamp"
 msgstr "חותמת זמן"
 
-#: bottles/frontend/views/bottle_preferences.py:400
+#: bottles/frontend/views/bottle_preferences.py:405
 msgid "To add it, please run:"
 msgstr "כדי להוסיף אותו, אנא הפעל:"
 
@@ -4778,7 +4810,7 @@ msgstr "לא ניתן לאפס את הנתונים הסטטיסטיים של ז�
 msgid "Usage time tracking is disabled."
 msgstr "מעקב אחר זמן שימוש מושבת."
 
-#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:354
+#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:368
 msgid "Use WineBridge"
 msgstr "השתמש ב-WineBridge"
 
@@ -4790,7 +4822,7 @@ msgstr "השתמש ביישום Vulkan של 64 סיביות. השבת שכבות
 msgid "Use a lighter model with a small quality reduction."
 msgstr "השתמש בדגם קל יותר עם הפחתת איכות קטנה."
 
-#: bottles/frontend/ui/details-preferences.blp:324
+#: bottles/frontend/ui/details-preferences.blp:338
 msgid "Use a restricted/managed environment for this container."
 msgstr "שימוש בסביבה מוגבלת/מנוהלת עבור סביבת Wine זה."
 
@@ -4960,7 +4992,7 @@ msgstr "עדכון WineBridge"
 msgid "WineBridge update failed"
 msgstr "עדכון WineBridge נכשל"
 
-#: bottles/frontend/ui/details-preferences.blp:374 bottles/frontend/ui/dialog-launch-options.blp:143
+#: bottles/frontend/ui/details-preferences.blp:388 bottles/frontend/ui/dialog-launch-options.blp:143
 msgid "Working Directory"
 msgstr "תיקיית עבודה"
 
@@ -5161,7 +5193,7 @@ msgstr "lsfg-vk"
 msgid "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-or-later."
 msgstr "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-או מאוחר יותר."
 
-#: bottles/frontend/views/bottle_preferences.py:360
+#: bottles/frontend/views/bottle_preferences.py:365
 msgid "lsfg-vk only supports 64-bit Vulkan applications."
 msgstr "lsfg-vk תומך רק ביישומי Vulkan של 64 סיביות."
 
@@ -5294,7 +5326,7 @@ msgid "{reason} (x{evidence})"
 msgstr "{reason} (x{evidence})"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:198
+#: bottles/frontend/views/bottle_preferences.py:200
 msgid "{} To add this feature, please run"
 msgstr "{} כדי להוסיף תכונה זו, הפעל"
 

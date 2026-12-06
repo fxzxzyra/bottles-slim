@@ -35,7 +35,7 @@ msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for miss
 msgstr "\"{0}\" lukkede lige efter start. Scanne det med Eagle for at tjekke for manglende afhængigheder, pakker eller kendte trusler?"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:261
+#: bottles/frontend/widgets/dependency.py:260
 msgid "\"{0}\" failed to install"
 msgstr "Kunne ikke installere »{0}«"
 
@@ -45,7 +45,7 @@ msgid "\"{0}\" hidden"
 msgstr "\"{0}\" skjult"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:241
+#: bottles/frontend/widgets/dependency.py:240
 msgid "\"{0}\" installed"
 msgstr "»{0}« er installeret"
 
@@ -80,7 +80,7 @@ msgid "\"{0}\" showed"
 msgstr "\"{0}\" blev vist"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:238
+#: bottles/frontend/widgets/dependency.py:237
 msgid "\"{0}\" uninstalled"
 msgstr "»{0}« er afinstalleret"
 
@@ -99,7 +99,7 @@ msgstr "%s Tilgængelig"
 msgid "%s template"
 msgstr "%s skabelon"
 
-#: bottles/frontend/ui/details-preferences.blp:399 bottles/frontend/views/bottle_preferences.py:524 bottles/frontend/views/new_bottle_dialog.py:99
+#: bottles/frontend/ui/details-preferences.blp:413 bottles/frontend/views/bottle_preferences.py:529 bottles/frontend/views/new_bottle_dialog.py:99
 msgid "(Default)"
 msgstr "(Standard)"
 
@@ -278,7 +278,7 @@ msgstr "Alle systemmiljøvariabler vil blive nedarvet"
 msgid "All triggers"
 msgstr "Alle udløsere"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:154
 msgid "An error has occurred."
 msgstr "En fejl er opstået."
 
@@ -341,7 +341,7 @@ msgstr "Applikationssprog"
 msgid "Applied {} to this container"
 msgstr "Påført {} på denne Wine-miljø"
 
-#: bottles/frontend/ui/registry-rule-entry.blp:25
+#: bottles/frontend/ui/registry-rule-entry.blp:25 bottles/frontend/views/bottle_preferences.py:761
 msgid "Apply"
 msgstr "Anvend"
 
@@ -489,7 +489,7 @@ msgid "Bottles Crash Report"
 msgstr "Bottles Crash Report"
 
 # Translators: Bottles is a proper noun referring to the app
-#: bottles/frontend/ui/details-preferences.blp:343
+#: bottles/frontend/ui/details-preferences.blp:357
 msgid "Bottles Runtime"
 msgstr "Bottles Runtime"
 
@@ -632,7 +632,7 @@ msgstr "Beregner..."
 msgid "Can't reach this program in the sandbox"
 msgstr "Kan ikke nå dette program i sandkassen"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/bottle_preferences.py:760 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "Afbryd"
 
@@ -1032,7 +1032,11 @@ msgstr "Kontrolpanel"
 msgid "Control which variables from your system are visible to programs inside this container"
 msgstr "Kontroller, hvilke variabler fra dit system, der er synlige for programmer i denne Wine-miljø"
 
-#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:458
+#: bottles/frontend/ui/details-preferences.blp:322 bottles/frontend/views/bottle_preferences.py:753
+msgid "Controller Compatibility"
+msgstr "Controllerkompatibilitet"
+
+#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:463
 msgid "Copied to clipboard"
 msgstr "Kopieret til udklipsholder"
 
@@ -1040,7 +1044,7 @@ msgstr "Kopieret til udklipsholder"
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "Kopierer filen til en midlertidig mappe inde i Wine-miljøet. Filer, der er gemt ved siden af, er ikke inkluderet, så det fungerer muligvis ikke fuldt ud."
 
-#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:422 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "Kopiér kommando"
 
@@ -1082,7 +1086,7 @@ msgstr "Kunne ikke få adgang til skrivebordsindgangen for \"{0}\""
 msgid "Could not analyse this file."
 msgstr "Kunne ikke analysere denne fil."
 
-#: bottles/frontend/views/bottle_preferences.py:801
+#: bottles/frontend/views/bottle_preferences.py:857
 msgid "Could not change the synchronization mode."
 msgstr "Synkroniseringstilstanden kunne ikke ændres."
 
@@ -1122,7 +1126,7 @@ msgstr "Kunne ikke fjerne skrivebordsindgangen for \"{0}\""
 msgid "Could not save the program: {0}"
 msgstr "Kunne ikke gemme programmet: {0}"
 
-#: bottles/frontend/views/bottle_preferences.py:886
+#: bottles/frontend/views/bottle_preferences.py:968
 msgid "Could not switch to the selected runner."
 msgstr "Kunne ikke skifte til den valgte løber."
 
@@ -1277,7 +1281,7 @@ msgid "DLL Override"
 msgstr "DLL-tilsidesættelse"
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:407 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
+#: bottles/frontend/ui/details-preferences.blp:421 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
 msgid "DLL Overrides"
 msgstr "DLL-overskrivninger"
 
@@ -1346,7 +1350,7 @@ msgstr "Fejlfinding"
 msgid "Declining can cause instability, performance degradation, and incompatibilities with new Bottles releases."
 msgstr "Faldende kan forårsage ustabilitet, ydeevneforringelse og inkompatibilitet med nye Bottles-udgivelser."
 
-#: bottles/frontend/ui/details-preferences.blp:323 bottles/frontend/ui/new-bottle-dialog.blp:116
+#: bottles/frontend/ui/details-preferences.blp:337 bottles/frontend/ui/new-bottle-dialog.blp:116
 msgid "Dedicated Sandbox"
 msgstr "Dedikeret sandkasse"
 
@@ -1496,7 +1500,7 @@ msgid "Directory"
 msgstr "Directory"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:639
+#: bottles/frontend/views/bottle_preferences.py:642
 msgid "Directory that contains the data of \"{}\"."
 msgstr "Bibliotek, der indeholder dataene for \"{}\"."
 
@@ -1504,7 +1508,7 @@ msgstr "Bibliotek, der indeholder dataene for \"{}\"."
 msgid "Disable the default Z: drive"
 msgstr "Deaktiver standard Z:-drevet"
 
-#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:952 bottles/frontend/windows/launchoptions.py:455
+#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:1034 bottles/frontend/windows/launchoptions.py:455
 msgid "Disabled"
 msgstr "Deaktiveret"
 
@@ -1756,7 +1760,7 @@ msgid "Environment Variable"
 msgstr "Miljøvariabel"
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:420 bottles/frontend/ui/dialog-env-vars.blp:7
+#: bottles/frontend/ui/details-preferences.blp:434 bottles/frontend/ui/dialog-env-vars.blp:7
 msgid "Environment Variables"
 msgstr "Miljøvariabler"
 
@@ -1917,7 +1921,7 @@ msgid "Failed to sandbox the container user directory."
 msgstr "Kunne ikke sandboxe flaskebrugerbiblioteket."
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1005
+#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1087
 msgid "Failed to update {component}"
 msgstr "Kunne ikke opdatere {component}"
 
@@ -2157,6 +2161,10 @@ msgstr "Programmer"
 msgid "Hide Program"
 msgstr "Programmer"
 
+#: bottles/frontend/views/bottle_preferences.py:754
+msgid "Hide raw HID devices to improve XInput compatibility. Gyro and touchpad features may be unavailable."
+msgstr "Skjul rå HID-enheder for at forbedre XInput-kompatibiliteten. Gyro- og touchpad-funktioner er muligvis ikke tilgængelige."
+
 #: bottles/frontend/ui/details-preferences.blp:120
 msgid "High Dynamic Range"
 msgstr "Højt dynamisk område"
@@ -2278,7 +2286,7 @@ msgstr "Installer programmer kurateret af vores fællesskab.\n\nFiler på denne 
 msgid "Install this Program"
 msgstr "Installerede programmer"
 
-#: bottles/frontend/views/bottle_preferences.py:162
+#: bottles/frontend/views/bottle_preferences.py:163
 msgid "Install vkbasalt-cli to edit vkBasalt settings."
 msgstr "Installer vkbasalt-cli for at redigere vkBasalt-indstillinger."
 
@@ -2596,7 +2604,7 @@ msgid "Manage Branches"
 msgstr "Administrer filialer"
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:433
+#: bottles/frontend/ui/details-preferences.blp:447
 msgid "Manage Drives"
 msgstr "Administrer kørere"
 
@@ -2637,7 +2645,7 @@ msgid "Manage reusable registry tweaks."
 msgstr "Administrer genbrugelige tweaks i registreringsdatabasen."
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:327
+#: bottles/frontend/ui/details-preferences.blp:341
 msgid "Manage the Sandbox Permissions"
 msgstr "Versionering"
 
@@ -2650,7 +2658,7 @@ msgid "MangoHud Settings"
 msgstr "MangoHud Indstillinger"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:160 bottles/frontend/widgets/installer.py:85
+#: bottles/frontend/widgets/dependency.py:159 bottles/frontend/widgets/installer.py:85
 msgid "Manifest for {0}"
 msgstr "Manifest for {0}"
 
@@ -2754,6 +2762,10 @@ msgstr "N/A"
 #: bottles/frontend/ui/details-preferences.blp:220
 msgid "NTSync"
 msgstr "NTSync"
+
+#: bottles/frontend/views/bottle_preferences.py:890
+msgid "NTsync is unavailable on this system. Fsync will be used."
+msgstr "NTsync er ikke tilgængelig på dette system. Fsync vil blive brugt."
 
 #: bottles/backend/managers/manager.py:1930
 msgid "NVAPI"
@@ -2957,7 +2969,7 @@ msgstr "Ikke nok diskplads til at oprette et snapshot! Kræver mindst {0} ledig 
 msgid "Not installed"
 msgstr "Ikke installeret"
 
-#: bottles/frontend/ui/details-preferences.blp:446
+#: bottles/frontend/ui/details-preferences.blp:460
 msgid "Notes"
 msgstr "Bemærkninger"
 
@@ -2985,7 +2997,7 @@ msgstr "OSS"
 msgid "Offer an Eagle analysis when a program closes right after starting."
 msgstr "Tilbyd en Eagle-analyse, når et program lukker lige efter start."
 
-#: bottles/frontend/views/bottle_preferences.py:280
+#: bottles/frontend/views/bottle_preferences.py:282
 msgid "Older NVIDIA drivers require HdrWsi and ENABLE_HDR_WSI=1 for HDR."
 msgstr "Ældre NVIDIA-drivere kræver HdrWsi og ENABLE_HDR_WSI=1 for HDR."
 
@@ -3193,6 +3205,10 @@ msgstr "Forudgående script"
 msgid "Pre-run Script Arguments"
 msgstr "Forudgående scriptargumenter"
 
+#: bottles/frontend/views/bottle_preferences.py:751
+msgid "Prefer XInput Compatibility"
+msgstr "Foretrækker XInput-kompatibilitet"
+
 #: bottles/frontend/ui/dialog-sandbox.blp:65
 msgid "Prefer raw HID for the selected devices in Wine. Changes may require restarting the container. In a dedicated Flatpak sandbox, HIDRAW requires access to all host-permitted devices; this selection does not restrict device permissions."
 msgstr "Foretrækker rå HID for de valgte enheder i Wine. Ændringer kan kræve genstart af Wine-miljøet. I en dedikeret Flatpak sandbox kræver HIDRAW adgang til alle værtsgodkendte enheder; dette valg begrænser ikke enhedstilladelser."
@@ -3315,11 +3331,11 @@ msgstr "Beskyttelse"
 msgid "ProtonDB community reports: ODbL 1.0, contents DbCL 1.0.\nwinetricks data: LGPL-2.1-or-later."
 msgstr "ProtonDB-fællesskabsrapporter: ODbL 1.0, indhold DbCL 1.0.\nwinetricks data: LGPL-2.1-eller-senere."
 
-#: bottles/frontend/ui/details-preferences.blp:365
+#: bottles/frontend/ui/details-preferences.blp:379
 msgid "Provide a bundle of extra libraries for more compatibility with Steam games. Disable it if you run into issues."
 msgstr "Giv et bundt ekstra biblioteker for mere kompatibilitet med Steam-spil. Deaktiver det, hvis du støder på problemer."
 
-#: bottles/frontend/ui/details-preferences.blp:344
+#: bottles/frontend/ui/details-preferences.blp:358
 msgid "Provide a bundle of extra libraries for more compatibility. Disable it if you run into issues."
 msgstr "Giv et bundt ekstra biblioteker for mere kompatibilitet. Deaktiver det, hvis du støder på problemer."
 
@@ -3579,13 +3595,17 @@ msgid "Reset to Container's Defaults"
 msgstr "Detaljer om Wine-miljø"
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:378 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
+#: bottles/frontend/ui/details-preferences.blp:392 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
 msgid "Reset to Default"
 msgstr "Detaljer om Flaske"
 
 #: bottles/frontend/windows/winebridgeupdate.py:64
 msgid "Restart Bottles once internet is available to install it."
 msgstr "Genstart Bottles, når internettet er tilgængeligt for at installere det."
+
+#: bottles/frontend/views/bottle_preferences.py:778
+msgid "Restart the container to apply controller settings."
+msgstr "Genstart beholderen for at anvende controllerindstillinger."
 
 #: bottles/frontend/ui/importer.blp:49
 msgid "Restore a Container Backup"
@@ -3766,7 +3786,7 @@ msgstr "Sandbox-indstillinger"
 msgid "Save"
 msgstr "Gem"
 
-#: bottles/frontend/ui/details-preferences.blp:450
+#: bottles/frontend/ui/details-preferences.blp:464
 msgid "Save Notes"
 msgstr "Gem noter"
 
@@ -3903,7 +3923,7 @@ msgid "Select Runner Directory"
 msgstr "Vælg Kører Directory"
 
 #, fuzzy
-#: bottles/frontend/views/bottle_preferences.py:500 bottles/frontend/windows/launchoptions.py:438
+#: bottles/frontend/views/bottle_preferences.py:505 bottles/frontend/windows/launchoptions.py:438
 msgid "Select Working Directory"
 msgstr "Arbjedsmappe"
 
@@ -4213,7 +4233,7 @@ msgstr "Operationer"
 msgid "Start program"
 msgstr "Start program"
 
-#: bottles/frontend/ui/details-preferences.blp:355
+#: bottles/frontend/ui/details-preferences.blp:369
 msgid "Start programs through WineBridge by default for this container."
 msgstr "Start programmer gennem WineBridge som standard for denne Wine-miljø."
 
@@ -4262,11 +4282,11 @@ msgid "States list retrieved successfully!"
 msgstr "Statuslisten blev hentet med succes!"
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:364
+#: bottles/frontend/ui/details-preferences.blp:378
 msgid "Steam Runtime"
 msgstr "Flaskenavn"
 
-#: bottles/frontend/views/bottle_preferences.py:191
+#: bottles/frontend/views/bottle_preferences.py:193
 msgid "Steam Runtime was not detected. Install it or grant Bottles access to Steam files, then restart Bottles."
 msgstr "Steam Runtime blev ikke fundet. Installer det eller giv Bottles adgang til Steam-filer, og genstart derefter Bottles."
 
@@ -4425,6 +4445,14 @@ msgstr "Wine-miljøet kunne ikke duplikeres."
 msgid "The container for \"{0}\" is unavailable."
 msgstr "Wine-miljøet til \"{0}\" er ikke tilgængelig."
 
+#: bottles/frontend/views/bottle_preferences.py:744
+msgid "The controller settings could not be read."
+msgstr "Controllerindstillingerne kunne ikke læses."
+
+#: bottles/frontend/views/bottle_preferences.py:776
+msgid "The controller settings could not be saved."
+msgstr "Controllerindstillingerne kunne ikke gemmes."
+
 #: bottles/frontend/widgets/library.py:229
 msgid "The cover image could not be opened."
 msgstr "Forsidebilledet kunne ikke åbnes."
@@ -4461,7 +4489,7 @@ msgstr "Det nye flaskeversionssystem er landet."
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "Den næste Wine-miljø til dette miljø vil tage længere tid at oprette, fordi Bottles skal genopbygge skabelonen."
 
-#: bottles/frontend/views/bottle_preferences.py:570
+#: bottles/frontend/views/bottle_preferences.py:575
 msgid "The notes could not be saved."
 msgstr "Noterne kunne ikke gemmes."
 
@@ -4553,7 +4581,7 @@ msgid "This component is not installable offline because its files are not cache
 msgstr "Denne komponent kan ikke installeres offline, fordi dens filer ikke er cachelagret."
 
 #, fuzzy
-#: bottles/frontend/views/bottle_preferences.py:464
+#: bottles/frontend/views/bottle_preferences.py:469
 msgid "This container name is already in use."
 msgstr "Specialtegn er ikke tilladt!"
 
@@ -4565,12 +4593,12 @@ msgstr "Dette kan tage et stykke tid."
 msgid "This dependency is not compatible with this container architecture."
 msgstr "Denne afhængighed er ikke kompatibel med denne flaskearkitektur."
 
-#: bottles/frontend/widgets/dependency.py:125
+#: bottles/frontend/widgets/dependency.py:124
 msgid "This dependency is not installable offline because its files are not cached."
 msgstr "Denne afhængighed kan ikke installeres offline, fordi dens filer ikke er cachelagret."
 
 #, fuzzy
-#: bottles/frontend/views/bottle_preferences.py:197 bottles/frontend/views/bottle_preferences.py:445 bottles/frontend/views/bottle_preferences.py:393
+#: bottles/frontend/views/bottle_preferences.py:199 bottles/frontend/views/bottle_preferences.py:450 bottles/frontend/views/bottle_preferences.py:398
 msgid "This feature is unavailable on your system."
 msgstr "Spilletilstand er enten ikke tilgængelig på dit system, eller kører ikke."
 
@@ -4619,9 +4647,13 @@ msgstr "Denne ressource mangler."
 msgid "This runner cannot create a 32-bit prefix. Select a 64-bit container."
 msgstr "Denne Kører kan ikke oprette et 32-bit præfiks. Vælg en 64-bit container."
 
-#: bottles/frontend/views/bottle_preferences.py:821
+#: bottles/frontend/views/bottle_preferences.py:877
 msgid "This runner has no Esync, so it will use its default."
 msgstr "Denne Kører har ingen Esync, så den vil bruge sin standard."
+
+#: bottles/frontend/views/bottle_preferences.py:888
+msgid "This runner has no NTsync support. Fsync will be used."
+msgstr "Denne Kører har ingen NTsync-understøttelse. Fsync vil blive brugt."
 
 #: bottles/backend/managers/manager.py:705
 msgid "This runner is already provided by the system."
@@ -4668,7 +4700,7 @@ msgstr "Tærskel"
 msgid "Timestamp"
 msgstr "Tidsstempel"
 
-#: bottles/frontend/views/bottle_preferences.py:400
+#: bottles/frontend/views/bottle_preferences.py:405
 msgid "To add it, please run:"
 msgstr "For at tilføje det, kør venligst:"
 
@@ -4922,7 +4954,7 @@ msgstr "Brugstidsstatistikker kan ikke nulstilles, mens \"{}\" kører. Luk progr
 msgid "Usage time tracking is disabled."
 msgstr "Sporing af brugstid er deaktiveret."
 
-#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:354
+#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:368
 msgid "Use WineBridge"
 msgstr "Brug WineBridge"
 
@@ -4934,7 +4966,7 @@ msgstr "Brug en 64-bit Vulkan-applikation. Deaktiver andre Vulkan-lag, hvis du s
 msgid "Use a lighter model with a small quality reduction."
 msgstr "Brug en lettere model med en lille kvalitetsreduktion."
 
-#: bottles/frontend/ui/details-preferences.blp:324
+#: bottles/frontend/ui/details-preferences.blp:338
 msgid "Use a restricted/managed environment for this container."
 msgstr "Brug et begrænset/administreret miljø til denne Wine-miljø."
 
@@ -5113,7 +5145,7 @@ msgid "WineBridge update failed"
 msgstr "WineBridge-opdatering mislykkedes"
 
 #, fuzzy
-#: bottles/frontend/ui/details-preferences.blp:374 bottles/frontend/ui/dialog-launch-options.blp:143
+#: bottles/frontend/ui/details-preferences.blp:388 bottles/frontend/ui/dialog-launch-options.blp:143
 msgid "Working Directory"
 msgstr "Arbjedsmappe"
 
@@ -5318,7 +5350,7 @@ msgstr "lsfg-vk"
 msgid "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-or-later."
 msgstr "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-eller-senere."
 
-#: bottles/frontend/views/bottle_preferences.py:360
+#: bottles/frontend/views/bottle_preferences.py:365
 msgid "lsfg-vk only supports 64-bit Vulkan applications."
 msgstr "lsfg-vk understøtter kun 64-bit Vulkan-applikationer."
 
@@ -5445,7 +5477,7 @@ msgid "{reason} (x{evidence})"
 msgstr "{reason} (x{evidence})"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:198
+#: bottles/frontend/views/bottle_preferences.py:200
 msgid "{} To add this feature, please run"
 msgstr "{} For at tilføje denne funktion skal du køre"
 

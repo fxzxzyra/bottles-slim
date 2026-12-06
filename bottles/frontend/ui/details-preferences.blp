@@ -318,6 +318,20 @@ template $DetailsPreferences: Adw.PreferencesPage {
       model: StringList str_list_languages {};
     }
 
+    Adw.ActionRow row_controller_compatibility {
+      title: _("Controller Compatibility");
+      activatable: true;
+
+      Adw.Spinner spinner_controller {
+        visible: false;
+        valign: center;
+      }
+
+      Image {
+        icon-name: "go-next-symbolic";
+      }
+    }
+
     Adw.ActionRow row_sandbox {
       activatable-widget: switch_sandbox;
       title: _("Dedicated Sandbox");

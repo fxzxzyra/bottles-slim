@@ -315,7 +315,7 @@ def test_esync_warning_follows_selected_runner(monkeypatch, runner_factory, sync
     view = SimpleNamespace(config=config, _esync_warning=indicator)
     probe = Mock(return_value=not compiled)
     monkeypatch.setattr(module, "is_esync_missing", probe)
-    module.PreferencesView._PreferencesView__update_esync_warning(view, sync)
+    module.PreferencesView._PreferencesView__update_sync_warning(view, sync)
     probe.assert_called_once_with(shlex.quote(info.wine_for_arch(config.Arch)))
     indicator.set_visible.assert_called_once_with(visible)
 
@@ -350,7 +350,7 @@ def test_sync_stays_locked_until_completion_and_restores_failed_selection(monkey
     view = SimpleNamespace(
         config=config, combo_sync=combo, manager=Mock(), queue=Mock(),
         window=SimpleNamespace(show_toast=Mock()),
-        _PreferencesView__update_esync_warning=Mock(),
+        _PreferencesView__update_sync_warning=Mock(),
     )
     method = module.PreferencesView._PreferencesView__set_sync_type
     view._PreferencesView__set_sync_type = lambda *_args: method(view)
@@ -534,7 +534,7 @@ def test_runner_switch_finishes_without_reentering_runtime_toggle(monkeypatch, c
     view._PreferencesView__set_steam_runtime_switch = (
         module.PreferencesView._PreferencesView__set_steam_runtime_switch.__get__(view)
     )
-    view._PreferencesView__update_esync_warning = Mock()
+    view._PreferencesView__update_sync_warning = Mock()
     jobs = []
     monkeypatch.setattr(module, "RunAsync", lambda *args, **kwargs: jobs.append(kwargs))
 
@@ -559,3 +559,124 @@ def test_runner_switch_finishes_without_reentering_runtime_toggle(monkeypatch, c
     if connected:
         view.switch_steam_runtime.set_active(False)
         toggled.assert_called_once()
+
+
+@pytest.mark.parametrize("outcome", ["success", "failure", "exception", "changed-container"])
+def test_controller_settings_load_in_background_and_ignore_stale_container(monkeypatch, outcome):
+    from gi.repository import Adw
+    from bottles.backend.models.result import Result
+    from bottles.frontend.views import bottle_preferences as module
+
+    config = BottleConfig()
+    keys = Mock()
+    monkeypatch.setattr(module, "RegKeys", lambda current: keys if current is config else None)
+    view = SimpleNamespace(
+        config=config, row_controller_compatibility=Adw.ActionRow(),
+        spinner_controller=Adw.Spinner(), window=SimpleNamespace(show_toast=Mock()),
+        _PreferencesView__controller_compatibility_dialog=Mock(),
+    )
+    jobs = []
+    monkeypatch.setattr(module, "RunAsync", lambda func, **kwargs: jobs.append((func, kwargs)))
+
+    module.PreferencesView._PreferencesView__show_controller_compatibility(view)
+
+    assert not view.row_controller_compatibility.get_sensitive()
+    assert view.spinner_controller.get_visible()
+    assert jobs[0][0] == keys.get_xinput_compatibility
+    if outcome == "changed-container":
+        view.config = BottleConfig()
+    jobs[0][1]["callback"](
+        None if outcome == "exception" else Result(outcome != "failure", data=True),
+        OSError("Wine failed") if outcome == "exception" else False,
+    )
+    assert view.row_controller_compatibility.get_sensitive()
+    assert not view.spinner_controller.get_visible()
+    if outcome == "success":
+        view._PreferencesView__controller_compatibility_dialog.assert_called_once_with(keys, True)
+    else:
+        view._PreferencesView__controller_compatibility_dialog.assert_not_called()
+    assert view.window.show_toast.called is (outcome in ("failure", "exception"))
+
+
+@pytest.mark.parametrize("response, changed", [("cancel", True), ("apply", False), ("apply", True)])
+@pytest.mark.parametrize("outcome", ["success", "failure", "exception"])
+def test_controller_settings_apply_only_changes_and_release_busy_state(monkeypatch, response, changed, outcome):
+    from gi.repository import Adw, Gtk
+    from bottles.backend.models.result import Result
+    from bottles.frontend.views import bottle_preferences as module
+
+    presented = []
+    monkeypatch.setattr(Adw.AlertDialog, "present", lambda dialog, parent: presented.append((dialog, parent)))
+    jobs = []
+    monkeypatch.setattr(module, "RunAsync", lambda func, **kwargs: jobs.append((func, kwargs)))
+    view = SimpleNamespace(
+        row_controller_compatibility=Adw.ActionRow(), spinner_controller=Adw.Spinner(visible=False),
+        window=SimpleNamespace(show_toast=Mock()),
+    )
+    keys = Mock()
+    module.PreferencesView._PreferencesView__controller_compatibility_dialog(view, keys, False)
+    dialog, parent = presented[0]
+    assert parent is view.window
+    toggle = dialog.get_extra_child()
+    assert isinstance(toggle, Gtk.CheckButton)
+    assert not toggle.get_active()
+    toggle.set_active(changed)
+    dialog.emit("response", response)
+
+    if response != "apply" or not changed:
+        assert jobs == []
+        view.window.show_toast.assert_not_called()
+        assert view.row_controller_compatibility.get_sensitive()
+        return
+    assert jobs[0][0] == keys.set_xinput_compatibility
+    assert jobs[0][1]["enabled"] is True
+    assert not view.row_controller_compatibility.get_sensitive()
+    assert view.spinner_controller.get_visible()
+    jobs[0][1]["callback"](
+        None if outcome == "exception" else Result(outcome == "success"),
+        OSError("Registry write failed") if outcome == "exception" else False,
+    )
+    assert view.row_controller_compatibility.get_sensitive()
+    assert not view.spinner_controller.get_visible()
+    view.window.show_toast.assert_called_once()
+
+
+def test_ntsync_warning_tracks_device_runner_and_selected_mode(monkeypatch, local_runner):
+    import shlex
+    from gi.repository import Adw, Gtk
+    from bottles.frontend.views import bottle_preferences as module
+
+    state = {"device": False, "compiled": False}
+    probes = []
+    def available(runner=None):
+        probes.append(runner)
+        return state["device"] and (runner is None or state["compiled"])
+    monkeypatch.setattr(module, "is_ntsync_available", available)
+    monkeypatch.setattr(module, "is_esync_missing", lambda runner: False)
+    view = SimpleNamespace(
+        config=BottleConfig(Runner=local_runner.identifier),
+        combo_sync=Adw.ComboRow(), _esync_warning=Gtk.MenuButton(),
+    )
+    for name in ("__add_unavailable_indicator", "__create_unavailable_popover"):
+        name = "_PreferencesView" + name
+        setattr(view, name, getattr(module.PreferencesView, name).__get__(view))
+    update = lambda mode: module.PreferencesView._PreferencesView__update_sync_warning(view, mode)
+
+    update("ntsync")
+    warning = view._ntsync_warning
+    device_message = warning.get_tooltip_text()
+    assert warning.get_visible()
+    assert probes == [shlex.quote(local_runner.wine_for_arch(view.config.Arch)), None]
+    state["device"] = True
+    update("ntsync")
+    assert view._ntsync_warning is warning
+    assert warning.get_visible()
+    assert warning.get_tooltip_text() != device_message
+    state["compiled"] = True
+    update("ntsync")
+    assert not warning.get_visible()
+    state["compiled"] = False
+    update("wine")
+    assert not warning.get_visible()
+    update("ntsync")
+    assert warning.get_visible()

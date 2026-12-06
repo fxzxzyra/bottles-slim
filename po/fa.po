@@ -35,7 +35,7 @@ msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for miss
 msgstr "\"{0}\" بلافاصله پس از شروع بسته شد. آن را با Eagle اسکن کنید تا وابستگی‌های گمشده، بسته‌کننده‌ها یا تهدیدات شناخته‌شده را بررسی کنید؟"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:261
+#: bottles/frontend/widgets/dependency.py:260
 msgid "\"{0}\" failed to install"
 msgstr "نصب «{0}» شکست خورد"
 
@@ -45,7 +45,7 @@ msgid "\"{0}\" hidden"
 msgstr "«{0}» نهفته"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:241
+#: bottles/frontend/widgets/dependency.py:240
 msgid "\"{0}\" installed"
 msgstr "«{0}» نصب شد"
 
@@ -80,7 +80,7 @@ msgid "\"{0}\" showed"
 msgstr "«{0}» نمایان"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:238
+#: bottles/frontend/widgets/dependency.py:237
 msgid "\"{0}\" uninstalled"
 msgstr "نصب «{0}» حذف شد"
 
@@ -99,7 +99,7 @@ msgstr "%s موجود است"
 msgid "%s template"
 msgstr "قالب %s"
 
-#: bottles/frontend/ui/details-preferences.blp:399 bottles/frontend/views/bottle_preferences.py:524 bottles/frontend/views/new_bottle_dialog.py:99
+#: bottles/frontend/ui/details-preferences.blp:413 bottles/frontend/views/bottle_preferences.py:529 bottles/frontend/views/new_bottle_dialog.py:99
 msgid "(Default)"
 msgstr "(پیش‌گزیده)"
 
@@ -274,7 +274,7 @@ msgstr "همه متغیرهای محیطی سیستم به ارث می رسند"
 msgid "All triggers"
 msgstr "همه محرک ها"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:154
 msgid "An error has occurred."
 msgstr "خطایی رخ داده است."
 
@@ -336,7 +336,7 @@ msgstr "زبان برنامه"
 msgid "Applied {} to this container"
 msgstr "{} را روی این محیط Wine اعمال کرد"
 
-#: bottles/frontend/ui/registry-rule-entry.blp:25
+#: bottles/frontend/ui/registry-rule-entry.blp:25 bottles/frontend/views/bottle_preferences.py:761
 msgid "Apply"
 msgstr "درخواست کنید"
 
@@ -482,7 +482,7 @@ msgid "Bottles Crash Report"
 msgstr "گزارش خرابی Bottles"
 
 # Translators: Bottles is a proper noun referring to the app
-#: bottles/frontend/ui/details-preferences.blp:343
+#: bottles/frontend/ui/details-preferences.blp:357
 msgid "Bottles Runtime"
 msgstr "Bottles زمان اجرا"
 
@@ -620,7 +620,7 @@ msgstr "در حال محاسبه…"
 msgid "Can't reach this program in the sandbox"
 msgstr "نمی توان به این برنامه در جعبه ایمنی دسترسی پیدا کرد"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/bottle_preferences.py:760 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "لغو"
 
@@ -1007,7 +1007,11 @@ msgstr "تابلوی واپایش"
 msgid "Control which variables from your system are visible to programs inside this container"
 msgstr "کنترل کنید که کدام متغیرها از سیستم شما برای برنامه های داخل این محیط Wine قابل مشاهده است"
 
-#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:458
+#: bottles/frontend/ui/details-preferences.blp:322 bottles/frontend/views/bottle_preferences.py:753
+msgid "Controller Compatibility"
+msgstr "سازگاری با کنترلر"
+
+#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:463
 msgid "Copied to clipboard"
 msgstr "در کلیپ بورد کپی شد"
 
@@ -1015,7 +1019,7 @@ msgstr "در کلیپ بورد کپی شد"
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "فایل را در یک پوشه موقت داخل محیط Wine کپی می کند. فایل های ذخیره شده در کنار آن گنجانده نشده است، بنابراین ممکن است به طور کامل کار نکند."
 
-#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:422 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "دستور کپی"
 
@@ -1057,7 +1061,7 @@ msgstr "دسترسی به ورودی دسکتاپ برای \"{0}\" امکان پ
 msgid "Could not analyse this file."
 msgstr "نمی توان این فایل را تجزیه و تحلیل کرد."
 
-#: bottles/frontend/views/bottle_preferences.py:801
+#: bottles/frontend/views/bottle_preferences.py:857
 msgid "Could not change the synchronization mode."
 msgstr "نمی‌توان حالت همگام‌سازی را تغییر داد."
 
@@ -1097,7 +1101,7 @@ msgstr "ورودی دسکتاپ برای \"{0}\" حذف نشد"
 msgid "Could not save the program: {0}"
 msgstr "برنامه ذخیره نشد: {0}"
 
-#: bottles/frontend/views/bottle_preferences.py:886
+#: bottles/frontend/views/bottle_preferences.py:968
 msgid "Could not switch to the selected runner."
 msgstr "نمی‌توان به دونده انتخاب‌شده سوئیچ کرد."
 
@@ -1245,7 +1249,7 @@ msgstr "مولّفه‌های DLL"
 msgid "DLL Override"
 msgstr "لغو DLL"
 
-#: bottles/frontend/ui/details-preferences.blp:407 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
+#: bottles/frontend/ui/details-preferences.blp:421 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
 msgid "DLL Overrides"
 msgstr "پایمالی DLLها"
 
@@ -1310,7 +1314,7 @@ msgstr "اشکال‌زدا"
 msgid "Declining can cause instability, performance degradation, and incompatibilities with new Bottles releases."
 msgstr "کاهش می تواند باعث بی ثباتی، کاهش عملکرد و ناسازگاری با نسخه های جدید Bottles شود."
 
-#: bottles/frontend/ui/details-preferences.blp:323 bottles/frontend/ui/new-bottle-dialog.blp:116
+#: bottles/frontend/ui/details-preferences.blp:337 bottles/frontend/ui/new-bottle-dialog.blp:116
 msgid "Dedicated Sandbox"
 msgstr "گودال ماسهٔ اختصاصی"
 
@@ -1455,7 +1459,7 @@ msgid "Directory"
 msgstr "دایرکتوری"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:639
+#: bottles/frontend/views/bottle_preferences.py:642
 msgid "Directory that contains the data of \"{}\"."
 msgstr "دایرکتوری حاوی داده های \"{}\"."
 
@@ -1463,7 +1467,7 @@ msgstr "دایرکتوری حاوی داده های \"{}\"."
 msgid "Disable the default Z: drive"
 msgstr "درایو پیش فرض Z: را غیرفعال کنید"
 
-#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:952 bottles/frontend/windows/launchoptions.py:455
+#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:1034 bottles/frontend/windows/launchoptions.py:455
 msgid "Disabled"
 msgstr "از کار افتاده"
 
@@ -1707,7 +1711,7 @@ msgstr "پسوندهای فایل را که با کاما از هم جدا شد�
 msgid "Environment Variable"
 msgstr "متغیر محیطی"
 
-#: bottles/frontend/ui/details-preferences.blp:420 bottles/frontend/ui/dialog-env-vars.blp:7
+#: bottles/frontend/ui/details-preferences.blp:434 bottles/frontend/ui/dialog-env-vars.blp:7
 msgid "Environment Variables"
 msgstr "متغیّرهای محیطی"
 
@@ -1863,7 +1867,7 @@ msgid "Failed to sandbox the container user directory."
 msgstr "جعبه ایمنی فهرست کاربر محیط Wine انجام نشد."
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1005
+#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1087
 msgid "Failed to update {component}"
 msgstr "به روز رسانی {component} انجام نشد"
 
@@ -2098,6 +2102,10 @@ msgstr "نهفتن برنامه‌های نهفته"
 msgid "Hide Program"
 msgstr "نهفتن برنامه"
 
+#: bottles/frontend/views/bottle_preferences.py:754
+msgid "Hide raw HID devices to improve XInput compatibility. Gyro and touchpad features may be unavailable."
+msgstr "دستگاه‌های HID خام را برای بهبود سازگاری XInput مخفی کنید. ویژگی‌های ژیروسکوپ و صفحه لمسی ممکن است در دسترس نباشند."
+
 #: bottles/frontend/ui/details-preferences.blp:120
 msgid "High Dynamic Range"
 msgstr "محدوده دینامیکی بالا"
@@ -2215,7 +2223,7 @@ msgstr "برنامه هایی را نصب کنید که توسط انجمن ما
 msgid "Install this Program"
 msgstr "نصب این برنامه"
 
-#: bottles/frontend/views/bottle_preferences.py:162
+#: bottles/frontend/views/bottle_preferences.py:163
 msgid "Install vkbasalt-cli to edit vkBasalt settings."
 msgstr "vkbasalt-cli را برای ویرایش تنظیمات vkBasalt نصب کنید."
 
@@ -2521,7 +2529,7 @@ msgstr "فهرست اصلی"
 msgid "Manage Branches"
 msgstr "شعبه ها را مدیریت کنید"
 
-#: bottles/frontend/ui/details-preferences.blp:433
+#: bottles/frontend/ui/details-preferences.blp:447
 msgid "Manage Drives"
 msgstr "مدیریت گرداننده‌ها"
 
@@ -2561,7 +2569,7 @@ msgstr "تنظیمات lsfg-vk را مدیریت کنید"
 msgid "Manage reusable registry tweaks."
 msgstr "ترفندهای رجیستری قابل استفاده مجدد را مدیریت کنید."
 
-#: bottles/frontend/ui/details-preferences.blp:327
+#: bottles/frontend/ui/details-preferences.blp:341
 msgid "Manage the Sandbox Permissions"
 msgstr "مجوزهای Sandbox را مدیریت کنید"
 
@@ -2574,7 +2582,7 @@ msgid "MangoHud Settings"
 msgstr "تنظیمات MangoHud"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:160 bottles/frontend/widgets/installer.py:85
+#: bottles/frontend/widgets/dependency.py:159 bottles/frontend/widgets/installer.py:85
 msgid "Manifest for {0}"
 msgstr "بیانیه برای {0}"
 
@@ -2675,6 +2683,10 @@ msgstr "N/A"
 #: bottles/frontend/ui/details-preferences.blp:220
 msgid "NTSync"
 msgstr "NTSync"
+
+#: bottles/frontend/views/bottle_preferences.py:890
+msgid "NTsync is unavailable on this system. Fsync will be used."
+msgstr "NTsync در این سیستم در دسترس نیست. Fsync استفاده خواهد شد."
 
 #: bottles/backend/managers/manager.py:1930
 msgid "NVAPI"
@@ -2870,7 +2882,7 @@ msgstr "فضای دیسک کافی برای ایجاد یک عکس فوری وج
 msgid "Not installed"
 msgstr "نصب نشده است"
 
-#: bottles/frontend/ui/details-preferences.blp:446
+#: bottles/frontend/ui/details-preferences.blp:460
 msgid "Notes"
 msgstr "یادداشت ها"
 
@@ -2898,7 +2910,7 @@ msgstr "OSS"
 msgid "Offer an Eagle analysis when a program closes right after starting."
 msgstr "هنگامی که یک برنامه بلافاصله پس از شروع بسته می شود، تجزیه و تحلیل Eagle را ارائه دهید."
 
-#: bottles/frontend/views/bottle_preferences.py:280
+#: bottles/frontend/views/bottle_preferences.py:282
 msgid "Older NVIDIA drivers require HdrWsi and ENABLE_HDR_WSI=1 for HDR."
 msgstr "درایورهای قدیمی NVIDIA به HdrWsi و ENABLE_HDR_WSI=1 برای HDR نیاز دارند."
 
@@ -3102,6 +3114,10 @@ msgstr "اسکریپت پیش از اجرا"
 msgid "Pre-run Script Arguments"
 msgstr "پیش از اجرای آرگومان های اسکریپت"
 
+#: bottles/frontend/views/bottle_preferences.py:751
+msgid "Prefer XInput Compatibility"
+msgstr "سازگاری XInput را ترجیح دهید"
+
 #: bottles/frontend/ui/dialog-sandbox.blp:65
 msgid "Prefer raw HID for the selected devices in Wine. Changes may require restarting the container. In a dedicated Flatpak sandbox, HIDRAW requires access to all host-permitted devices; this selection does not restrict device permissions."
 msgstr "HID خام را برای دستگاه های انتخابی در Wine ترجیح دهید. تغییرات ممکن است نیاز به راه اندازی مجدد محیط Wine داشته باشد. در Sandbox اختصاصی Flatpak، HIDRAW نیاز به دسترسی به همه دستگاه‌های مجاز میزبان دارد. این انتخاب مجوزهای دستگاه را محدود نمی کند."
@@ -3222,11 +3238,11 @@ msgstr "حفاظت"
 msgid "ProtonDB community reports: ODbL 1.0, contents DbCL 1.0.\nwinetricks data: LGPL-2.1-or-later."
 msgstr "گزارش های انجمن ProtonDB: ODbL 1.0، محتویات DbCL 1.0.\nداده‌های winetricks: LGPL-2.1 یا بالاتر."
 
-#: bottles/frontend/ui/details-preferences.blp:365
+#: bottles/frontend/ui/details-preferences.blp:379
 msgid "Provide a bundle of extra libraries for more compatibility with Steam games. Disable it if you run into issues."
 msgstr "مجموعه ای از کتابخانه های اضافی را برای سازگاری بیشتر با بازی های Steam فراهم کنید. در صورت بروز مشکل آن را غیرفعال کنید."
 
-#: bottles/frontend/ui/details-preferences.blp:344
+#: bottles/frontend/ui/details-preferences.blp:358
 msgid "Provide a bundle of extra libraries for more compatibility. Disable it if you run into issues."
 msgstr "مجموعه ای از کتابخانه های اضافی را برای سازگاری بیشتر فراهم کنید. در صورت بروز مشکل آن را غیرفعال کنید."
 
@@ -3475,13 +3491,17 @@ msgstr "آمار زمان استفاده بازنشانی شود؟"
 msgid "Reset to Container's Defaults"
 msgstr "بازنشانی به پیش‌گزیدهٔ محیط‌های Wine"
 
-#: bottles/frontend/ui/details-preferences.blp:378 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
+#: bottles/frontend/ui/details-preferences.blp:392 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
 msgid "Reset to Default"
 msgstr "بازنشانی به پیش‌گزیده"
 
 #: bottles/frontend/windows/winebridgeupdate.py:64
 msgid "Restart Bottles once internet is available to install it."
 msgstr "برای نصب Bottles پس از دسترسی به اینترنت، آن را مجدداً راه اندازی کنید."
+
+#: bottles/frontend/views/bottle_preferences.py:778
+msgid "Restart the container to apply controller settings."
+msgstr "برای اعمال تنظیمات کنترلر، کانتینر را مجددا راه اندازی کنید."
 
 #: bottles/frontend/ui/importer.blp:49
 msgid "Restore a Container Backup"
@@ -3657,7 +3677,7 @@ msgstr "تنظیمات گودال ماسه"
 msgid "Save"
 msgstr "ذخیره"
 
-#: bottles/frontend/ui/details-preferences.blp:450
+#: bottles/frontend/ui/details-preferences.blp:464
 msgid "Save Notes"
 msgstr "یادداشت ها را ذخیره کنید"
 
@@ -3785,7 +3805,7 @@ msgstr "گزینش پروندهٔ منبع"
 msgid "Select Runner Directory"
 msgstr "دایرکتوری اجراگر را انتخاب کنید"
 
-#: bottles/frontend/views/bottle_preferences.py:500 bottles/frontend/windows/launchoptions.py:438
+#: bottles/frontend/views/bottle_preferences.py:505 bottles/frontend/windows/launchoptions.py:438
 msgid "Select Working Directory"
 msgstr "گزینش شاخهٔ کاری"
 
@@ -4080,7 +4100,7 @@ msgstr "آغاز نصب"
 msgid "Start program"
 msgstr "برنامه را شروع کنید"
 
-#: bottles/frontend/ui/details-preferences.blp:355
+#: bottles/frontend/ui/details-preferences.blp:369
 msgid "Start programs through WineBridge by default for this container."
 msgstr "برنامه ها را از طریق WineBridge به طور پیش فرض برای این محیط Wine شروع کنید."
 
@@ -4127,11 +4147,11 @@ msgstr "وضعیت {} همان وضعیت فعال است"
 msgid "States list retrieved successfully!"
 msgstr "سیاهه وضعیت با موفقیت گرفته شد!"
 
-#: bottles/frontend/ui/details-preferences.blp:364
+#: bottles/frontend/ui/details-preferences.blp:378
 msgid "Steam Runtime"
 msgstr "زمان اجرای استیم"
 
-#: bottles/frontend/views/bottle_preferences.py:191
+#: bottles/frontend/views/bottle_preferences.py:193
 msgid "Steam Runtime was not detected. Install it or grant Bottles access to Steam files, then restart Bottles."
 msgstr "زمان اجرا Steam شناسایی نشد. آن را نصب کنید یا به Bottles اجازه دسترسی به فایل های Steam بدهید، سپس Bottles را مجددا راه اندازی کنید."
 
@@ -4287,6 +4307,14 @@ msgstr ""
 msgid "The container for \"{0}\" is unavailable."
 msgstr "محیط Wine \"{0}\" در دسترس نیست."
 
+#: bottles/frontend/views/bottle_preferences.py:744
+msgid "The controller settings could not be read."
+msgstr "تنظیمات کنترلر خوانده نشد."
+
+#: bottles/frontend/views/bottle_preferences.py:776
+msgid "The controller settings could not be saved."
+msgstr "تنظیمات کنترلر ذخیره نشد."
+
 #: bottles/frontend/widgets/library.py:229
 msgid "The cover image could not be opened."
 msgstr ""
@@ -4323,7 +4351,7 @@ msgstr ""
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr ""
 
-#: bottles/frontend/views/bottle_preferences.py:570
+#: bottles/frontend/views/bottle_preferences.py:575
 msgid "The notes could not be saved."
 msgstr "یادداشت ها ذخیره نمی شوند."
 
@@ -4414,7 +4442,7 @@ msgstr "این می تواند باعث از بین رفتن داده ها، خ�
 msgid "This component is not installable offline because its files are not cached."
 msgstr "این کامپوننت به صورت آفلاین قابل نصب نیست زیرا فایل های آن کش نیستند."
 
-#: bottles/frontend/views/bottle_preferences.py:464
+#: bottles/frontend/views/bottle_preferences.py:469
 msgid "This container name is already in use."
 msgstr "این نام محیط Wine در حال حاضر در حال استفاده است."
 
@@ -4426,11 +4454,11 @@ msgstr "ممکن است کمی طول بکشد."
 msgid "This dependency is not compatible with this container architecture."
 msgstr "این وابستگی با این معماری محیط Wine سازگار نیست."
 
-#: bottles/frontend/widgets/dependency.py:125
+#: bottles/frontend/widgets/dependency.py:124
 msgid "This dependency is not installable offline because its files are not cached."
 msgstr "این وابستگی به صورت آفلاین قابل نصب نیست زیرا فایل های آن در حافظه پنهان ذخیره نمی شوند."
 
-#: bottles/frontend/views/bottle_preferences.py:197 bottles/frontend/views/bottle_preferences.py:445 bottles/frontend/views/bottle_preferences.py:393
+#: bottles/frontend/views/bottle_preferences.py:199 bottles/frontend/views/bottle_preferences.py:450 bottles/frontend/views/bottle_preferences.py:398
 msgid "This feature is unavailable on your system."
 msgstr "این ویژگی در سیستم شما در دسترس نیست."
 
@@ -4478,9 +4506,13 @@ msgstr "این منبع وجود ندارد."
 msgid "This runner cannot create a 32-bit prefix. Select a 64-bit container."
 msgstr "این اجراگر نمی تواند یک پیشوند 32 بیتی ایجاد کند. یک ظرف 64 بیتی را انتخاب کنید."
 
-#: bottles/frontend/views/bottle_preferences.py:821
+#: bottles/frontend/views/bottle_preferences.py:877
 msgid "This runner has no Esync, so it will use its default."
 msgstr "این اجراگر Esync ندارد، بنابراین از پیش فرض خود استفاده می کند."
+
+#: bottles/frontend/views/bottle_preferences.py:888
+msgid "This runner has no NTsync support. Fsync will be used."
+msgstr "این اجراگر پشتیبانی از NTsync ندارد. Fsync استفاده خواهد شد."
 
 #: bottles/backend/managers/manager.py:705
 msgid "This runner is already provided by the system."
@@ -4527,7 +4559,7 @@ msgstr "آستانه"
 msgid "Timestamp"
 msgstr "مهر زمانی"
 
-#: bottles/frontend/views/bottle_preferences.py:400
+#: bottles/frontend/views/bottle_preferences.py:405
 msgid "To add it, please run:"
 msgstr "برای اضافه کردن آن، لطفاً اجرا کنید:"
 
@@ -4774,7 +4806,7 @@ msgstr "در حالی که \"{}\" در حال اجرا است، آمار زما�
 msgid "Usage time tracking is disabled."
 msgstr "ردیابی زمان استفاده غیرفعال است."
 
-#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:354
+#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:368
 msgid "Use WineBridge"
 msgstr "از WineBridge استفاده کنید"
 
@@ -4786,7 +4818,7 @@ msgstr "از یک برنامه 64 بیتی Vulkan استفاده کنید. اگ�
 msgid "Use a lighter model with a small quality reduction."
 msgstr "از مدل سبک تر با کاهش کیفیت کمی استفاده کنید."
 
-#: bottles/frontend/ui/details-preferences.blp:324
+#: bottles/frontend/ui/details-preferences.blp:338
 msgid "Use a restricted/managed environment for this container."
 msgstr "از یک محیط محدود/مدیریت شده برای این محیط Wine استفاده کنید."
 
@@ -4956,7 +4988,7 @@ msgstr "بروزرسانی WineBridge"
 msgid "WineBridge update failed"
 msgstr "به روز رسانی WineBridge ناموفق بود"
 
-#: bottles/frontend/ui/details-preferences.blp:374 bottles/frontend/ui/dialog-launch-options.blp:143
+#: bottles/frontend/ui/details-preferences.blp:388 bottles/frontend/ui/dialog-launch-options.blp:143
 msgid "Working Directory"
 msgstr "شاخهٔ کاری"
 
@@ -5157,7 +5189,7 @@ msgstr "lsfg-vk"
 msgid "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-or-later."
 msgstr "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0 یا بالاتر."
 
-#: bottles/frontend/views/bottle_preferences.py:360
+#: bottles/frontend/views/bottle_preferences.py:365
 msgid "lsfg-vk only supports 64-bit Vulkan applications."
 msgstr "lsfg-vk فقط از برنامه های 64 بیتی Vulkan پشتیبانی می کند."
 
@@ -5284,7 +5316,7 @@ msgid "{reason} (x{evidence})"
 msgstr "{reason} (x{evidence})"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:198
+#: bottles/frontend/views/bottle_preferences.py:200
 msgid "{} To add this feature, please run"
 msgstr "{} برای اضافه کردن این ویژگی، لطفا اجرا کنید"
 

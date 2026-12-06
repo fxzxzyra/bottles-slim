@@ -35,7 +35,7 @@ msgid "\"{0}\" closed right after starting. Scan it with Eagle to check for miss
 msgstr "\"{0}\" zatvoren odmah nakon pokretanja. Skenirati ga pomoću Eagle da provjerite da li nedostaju zavisnosti, pakeri ili poznate prijetnje?"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:261
+#: bottles/frontend/widgets/dependency.py:260
 msgid "\"{0}\" failed to install"
 msgstr "Instalacija \"{0}\" nije uspjela"
 
@@ -45,7 +45,7 @@ msgid "\"{0}\" hidden"
 msgstr "\"{0}\" skriveno"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:241
+#: bottles/frontend/widgets/dependency.py:240
 msgid "\"{0}\" installed"
 msgstr "\"{0}\" je instaliran"
 
@@ -80,7 +80,7 @@ msgid "\"{0}\" showed"
 msgstr "\"{0}\" prikazano"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:238
+#: bottles/frontend/widgets/dependency.py:237
 msgid "\"{0}\" uninstalled"
 msgstr "\"{0}\" je deinstaliran"
 
@@ -99,7 +99,7 @@ msgstr "%s dostupan"
 msgid "%s template"
 msgstr "%s predložak"
 
-#: bottles/frontend/ui/details-preferences.blp:399 bottles/frontend/views/bottle_preferences.py:524 bottles/frontend/views/new_bottle_dialog.py:99
+#: bottles/frontend/ui/details-preferences.blp:413 bottles/frontend/views/bottle_preferences.py:529 bottles/frontend/views/new_bottle_dialog.py:99
 msgid "(Default)"
 msgstr "(Zadano)"
 
@@ -273,7 +273,7 @@ msgstr "Sve varijable sistemskog okruženja bit će naslijeđene"
 msgid "All triggers"
 msgstr "Svi okidači"
 
-#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:155
+#: bottles/frontend/views/bottle_dependencies.py:246 bottles/frontend/widgets/dependency.py:154
 msgid "An error has occurred."
 msgstr "Došlo je do greške."
 
@@ -335,7 +335,7 @@ msgstr "Jezik aplikacije"
 msgid "Applied {} to this container"
 msgstr "Primijenjen {} na ovu Wine okruženje"
 
-#: bottles/frontend/ui/registry-rule-entry.blp:25
+#: bottles/frontend/ui/registry-rule-entry.blp:25 bottles/frontend/views/bottle_preferences.py:761
 msgid "Apply"
 msgstr "Primijeniti"
 
@@ -479,7 +479,7 @@ msgstr "Narudžba Wine okruženje"
 msgid "Bottles Crash Report"
 msgstr "Izvještaj o padu Bottles"
 
-#: bottles/frontend/ui/details-preferences.blp:343
+#: bottles/frontend/ui/details-preferences.blp:357
 msgid "Bottles Runtime"
 msgstr "Bottles Vrijeme izvođenja"
 
@@ -617,7 +617,7 @@ msgstr "Izračunavanje…"
 msgid "Can't reach this program in the sandbox"
 msgstr "Ne mogu doći do ovog programa u sandboxu"
 
-#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
+#: bottles/frontend/ui/dialog-bottle-picker.blp:17 bottles/frontend/ui/dialog-rename.blp:16 bottles/frontend/ui/dialog-run-args.blp:19 bottles/frontend/utils/sandbox_guard.py:74 bottles/frontend/utils/sandbox_guard.py:169 bottles/frontend/views/bottle_preferences.py:760 bottles/frontend/views/preferences.py:578 bottles/frontend/windows/playtimegraph.py:138
 msgid "Cancel"
 msgstr "Otkaži"
 
@@ -1005,7 +1005,11 @@ msgstr "Kontrolna tabla"
 msgid "Control which variables from your system are visible to programs inside this container"
 msgstr "Kontrolišite koje su varijable iz vašeg sistema vidljive programima unutar ove Wine okruženja"
 
-#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:458
+#: bottles/frontend/ui/details-preferences.blp:322 bottles/frontend/views/bottle_preferences.py:753
+msgid "Controller Compatibility"
+msgstr "Kompatibilnost kontrolera"
+
+#: bottles/frontend/utils/flatpak.py:61 bottles/frontend/views/bottle_preferences.py:463
 msgid "Copied to clipboard"
 msgstr "Kopirano u međuspremnik"
 
@@ -1013,7 +1017,7 @@ msgstr "Kopirano u međuspremnik"
 msgid "Copies the file into a temporary folder inside the container. Files stored next to it are not included, so it may not work fully."
 msgstr "Kopira datoteku u privremenu fasciklu unutar Wine okruženja. Fajlovi pohranjeni pored njega nisu uključeni, tako da možda neće raditi u potpunosti."
 
-#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:417 bottles/frontend/widgets/program.py:731
+#: bottles/frontend/utils/flatpak.py:91 bottles/frontend/views/bottle_preferences.py:422 bottles/frontend/widgets/program.py:731
 msgid "Copy command"
 msgstr "Komanda za kopiranje"
 
@@ -1055,7 +1059,7 @@ msgstr "Nije moguće pristupiti unosu na radnoj površini za \"{0}\""
 msgid "Could not analyse this file."
 msgstr "Nije moguće analizirati ovaj fajl."
 
-#: bottles/frontend/views/bottle_preferences.py:801
+#: bottles/frontend/views/bottle_preferences.py:857
 msgid "Could not change the synchronization mode."
 msgstr "Nije moguće promijeniti način sinhronizacije."
 
@@ -1095,7 +1099,7 @@ msgstr "Nije moguće ukloniti unos sa radne površine za \"{0}\""
 msgid "Could not save the program: {0}"
 msgstr "Nije moguće sačuvati program: {0}"
 
-#: bottles/frontend/views/bottle_preferences.py:886
+#: bottles/frontend/views/bottle_preferences.py:968
 msgid "Could not switch to the selected runner."
 msgstr "Nije moguće prebaciti se na odabrani trkač."
 
@@ -1243,7 +1247,7 @@ msgstr "DLL komponente"
 msgid "DLL Override"
 msgstr "DLL nadjačavanje"
 
-#: bottles/frontend/ui/details-preferences.blp:407 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
+#: bottles/frontend/ui/details-preferences.blp:421 bottles/frontend/ui/dialog-dll-overrides.blp:7 bottles/frontend/ui/dialog-dll-overrides.blp:12
 msgid "DLL Overrides"
 msgstr "DLL nadjačavanja"
 
@@ -1308,7 +1312,7 @@ msgstr "Debuger"
 msgid "Declining can cause instability, performance degradation, and incompatibilities with new Bottles releases."
 msgstr "Smanjenje može uzrokovati nestabilnost, degradaciju performansi i nekompatibilnost s novim izdanjima Bottles."
 
-#: bottles/frontend/ui/details-preferences.blp:323 bottles/frontend/ui/new-bottle-dialog.blp:116
+#: bottles/frontend/ui/details-preferences.blp:337 bottles/frontend/ui/new-bottle-dialog.blp:116
 msgid "Dedicated Sandbox"
 msgstr "Namjenski sandbox"
 
@@ -1453,7 +1457,7 @@ msgid "Directory"
 msgstr "Imenik"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:639
+#: bottles/frontend/views/bottle_preferences.py:642
 msgid "Directory that contains the data of \"{}\"."
 msgstr "Direktorij koji sadrži podatke \"{}\"."
 
@@ -1461,7 +1465,7 @@ msgstr "Direktorij koji sadrži podatke \"{}\"."
 msgid "Disable the default Z: drive"
 msgstr "Onemogućite podrazumevani Z: disk"
 
-#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:952 bottles/frontend/windows/launchoptions.py:455
+#: bottles/frontend/ui/dialog-launch-options.blp:178 bottles/frontend/ui/dll-override-entry.blp:13 bottles/frontend/ui/preferences.blp:225 bottles/frontend/views/bottle_preferences.py:1034 bottles/frontend/windows/launchoptions.py:455
 msgid "Disabled"
 msgstr "Onemogućeno"
 
@@ -1705,7 +1709,7 @@ msgstr "Unesite ekstenzije datoteke odvojene zarezima. Bottles će ovaj program 
 msgid "Environment Variable"
 msgstr "Varijabla okruženja"
 
-#: bottles/frontend/ui/details-preferences.blp:420 bottles/frontend/ui/dialog-env-vars.blp:7
+#: bottles/frontend/ui/details-preferences.blp:434 bottles/frontend/ui/dialog-env-vars.blp:7
 msgid "Environment Variables"
 msgstr "Varijable okruženja"
 
@@ -1861,7 +1865,7 @@ msgid "Failed to sandbox the container user directory."
 msgstr "Neuspješno postavljanje u sandbox korisničkog direktorija Wine okruženja."
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1005
+#: bottles/frontend/views/bottle_details.py:609 bottles/frontend/views/bottle_preferences.py:1087
 msgid "Failed to update {component}"
 msgstr "Ažuriranje {component} nije uspjelo"
 
@@ -2096,6 +2100,10 @@ msgstr "Sakrij skrivene programe"
 msgid "Hide Program"
 msgstr "Sakrij program"
 
+#: bottles/frontend/views/bottle_preferences.py:754
+msgid "Hide raw HID devices to improve XInput compatibility. Gyro and touchpad features may be unavailable."
+msgstr "Sakrijte neobrađene HID uređaje da poboljšate kompatibilnost XInputa. Funkcije žiroskopa i tačpeda možda neće biti dostupne."
+
 #: bottles/frontend/ui/details-preferences.blp:120
 msgid "High Dynamic Range"
 msgstr "Visoki dinamički opseg"
@@ -2213,7 +2221,7 @@ msgstr "Instalirajte programe koje je kurirala naša zajednica.\n\nDatoteke na o
 msgid "Install this Program"
 msgstr "Instalirajte ovaj program"
 
-#: bottles/frontend/views/bottle_preferences.py:162
+#: bottles/frontend/views/bottle_preferences.py:163
 msgid "Install vkbasalt-cli to edit vkBasalt settings."
 msgstr "Instalirajte vkbasalt-cli za uređivanje vkBasalt postavki."
 
@@ -2519,7 +2527,7 @@ msgstr "Glavni meni"
 msgid "Manage Branches"
 msgstr "Upravljanje granama"
 
-#: bottles/frontend/ui/details-preferences.blp:433
+#: bottles/frontend/ui/details-preferences.blp:447
 msgid "Manage Drives"
 msgstr "Upravljanje diskovima"
 
@@ -2559,7 +2567,7 @@ msgstr "Upravljajte postavkama lsfg-vk"
 msgid "Manage reusable registry tweaks."
 msgstr "Upravljajte podešavanjima registra za višekratnu upotrebu."
 
-#: bottles/frontend/ui/details-preferences.blp:327
+#: bottles/frontend/ui/details-preferences.blp:341
 msgid "Manage the Sandbox Permissions"
 msgstr "Upravljajte dozvolama za Sandbox"
 
@@ -2572,7 +2580,7 @@ msgid "MangoHud Settings"
 msgstr "MangoHud postavke"
 
 #, python-brace-format
-#: bottles/frontend/widgets/dependency.py:160 bottles/frontend/widgets/installer.py:85
+#: bottles/frontend/widgets/dependency.py:159 bottles/frontend/widgets/installer.py:85
 msgid "Manifest for {0}"
 msgstr "Manifest za {0}"
 
@@ -2673,6 +2681,10 @@ msgstr "N/A"
 #: bottles/frontend/ui/details-preferences.blp:220
 msgid "NTSync"
 msgstr "NTsync"
+
+#: bottles/frontend/views/bottle_preferences.py:890
+msgid "NTsync is unavailable on this system. Fsync will be used."
+msgstr "NTsync nije dostupan na ovom sistemu. Koristit će se Fsync."
 
 #: bottles/backend/managers/manager.py:1930
 msgid "NVAPI"
@@ -2868,7 +2880,7 @@ msgstr "Nema dovoljno prostora na disku za kreiranje snimka! Zahtijeva najmanje 
 msgid "Not installed"
 msgstr "Nije instalirano"
 
-#: bottles/frontend/ui/details-preferences.blp:446
+#: bottles/frontend/ui/details-preferences.blp:460
 msgid "Notes"
 msgstr "Napomene"
 
@@ -2896,7 +2908,7 @@ msgstr "OSS"
 msgid "Offer an Eagle analysis when a program closes right after starting."
 msgstr "Ponudite Eagle analizu kada se program zatvori odmah nakon pokretanja."
 
-#: bottles/frontend/views/bottle_preferences.py:280
+#: bottles/frontend/views/bottle_preferences.py:282
 msgid "Older NVIDIA drivers require HdrWsi and ENABLE_HDR_WSI=1 for HDR."
 msgstr "Stariji NVIDIA drajveri zahtevaju HdrWsi i ENABLE_HDR_WSI=1 za HDR."
 
@@ -3100,6 +3112,10 @@ msgstr "Skripta prije pokretanja"
 msgid "Pre-run Script Arguments"
 msgstr "Argumenti skripte prije pokretanja"
 
+#: bottles/frontend/views/bottle_preferences.py:751
+msgid "Prefer XInput Compatibility"
+msgstr "Preferirajte XInput kompatibilnost"
+
 #: bottles/frontend/ui/dialog-sandbox.blp:65
 msgid "Prefer raw HID for the selected devices in Wine. Changes may require restarting the container. In a dedicated Flatpak sandbox, HIDRAW requires access to all host-permitted devices; this selection does not restrict device permissions."
 msgstr "Preferirajte sirovi HID za odabrane uređaje u Wine. Promjene mogu zahtijevati ponovno pokretanje Wine okruženja. U namjenskom Flatpak sandboxu, HIDRAW zahtijeva pristup svim uređajima kojima je host dozvoljen; ovaj odabir ne ograničava dozvole uređaja."
@@ -3220,11 +3236,11 @@ msgstr "Zaštita"
 msgid "ProtonDB community reports: ODbL 1.0, contents DbCL 1.0.\nwinetricks data: LGPL-2.1-or-later."
 msgstr "Izvještaji zajednice ProtonDB: ODbL 1.0, sadržaj DbCL 1.0.\nwinetricks podaci: LGPL-2.1 ili noviji."
 
-#: bottles/frontend/ui/details-preferences.blp:365
+#: bottles/frontend/ui/details-preferences.blp:379
 msgid "Provide a bundle of extra libraries for more compatibility with Steam games. Disable it if you run into issues."
 msgstr "Obezbedite paket dodatnih biblioteka za veću kompatibilnost sa Steam igrama. Onemogućite ga ako naiđete na probleme."
 
-#: bottles/frontend/ui/details-preferences.blp:344
+#: bottles/frontend/ui/details-preferences.blp:358
 msgid "Provide a bundle of extra libraries for more compatibility. Disable it if you run into issues."
 msgstr "Obezbedite skup dodatnih biblioteka za veću kompatibilnost. Onemogućite ga ako naiđete na probleme."
 
@@ -3473,13 +3489,17 @@ msgstr "Poništiti statistiku vremena upotrebe?"
 msgid "Reset to Container's Defaults"
 msgstr "Vratite na zadane postavke Wine okruženja"
 
-#: bottles/frontend/ui/details-preferences.blp:378 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
+#: bottles/frontend/ui/details-preferences.blp:392 bottles/frontend/ui/dialog-launch-options.blp:76 bottles/frontend/ui/dialog-launch-options.blp:113 bottles/frontend/ui/dialog-launch-options.blp:150 bottles/frontend/ui/new-bottle-dialog.blp:160
 msgid "Reset to Default"
 msgstr "Vrati na zadano"
 
 #: bottles/frontend/windows/winebridgeupdate.py:64
 msgid "Restart Bottles once internet is available to install it."
 msgstr "Ponovo pokrenite Bottles kada internet bude dostupan da biste ga instalirali."
+
+#: bottles/frontend/views/bottle_preferences.py:778
+msgid "Restart the container to apply controller settings."
+msgstr "Ponovo pokrenite kontejner da biste primijenili postavke kontrolera."
 
 #: bottles/frontend/ui/importer.blp:49
 msgid "Restore a Container Backup"
@@ -3655,7 +3675,7 @@ msgstr "Postavke sandboxa"
 msgid "Save"
 msgstr "Sačuvaj"
 
-#: bottles/frontend/ui/details-preferences.blp:450
+#: bottles/frontend/ui/details-preferences.blp:464
 msgid "Save Notes"
 msgstr "Sačuvaj bilješke"
 
@@ -3783,7 +3803,7 @@ msgstr "Odaberite datoteku resursa"
 msgid "Select Runner Directory"
 msgstr "Odaberite Pokretač direktorij"
 
-#: bottles/frontend/views/bottle_preferences.py:500 bottles/frontend/windows/launchoptions.py:438
+#: bottles/frontend/views/bottle_preferences.py:505 bottles/frontend/windows/launchoptions.py:438
 msgid "Select Working Directory"
 msgstr "Odaberite radni imenik"
 
@@ -4078,7 +4098,7 @@ msgstr "Pokrenite instalaciju"
 msgid "Start program"
 msgstr "Pokrenite program"
 
-#: bottles/frontend/ui/details-preferences.blp:355
+#: bottles/frontend/ui/details-preferences.blp:369
 msgid "Start programs through WineBridge by default for this container."
 msgstr "Pokreni programe preko WineBridge prema zadanim postavkama za ovu Wine okruženje."
 
@@ -4124,11 +4144,11 @@ msgstr "Stanje {} je već aktivno stanje"
 msgid "States list retrieved successfully!"
 msgstr "Lista država je uspješno preuzeta!"
 
-#: bottles/frontend/ui/details-preferences.blp:364
+#: bottles/frontend/ui/details-preferences.blp:378
 msgid "Steam Runtime"
 msgstr "Steam Vrijeme izvođenja"
 
-#: bottles/frontend/views/bottle_preferences.py:191
+#: bottles/frontend/views/bottle_preferences.py:193
 msgid "Steam Runtime was not detected. Install it or grant Bottles access to Steam files, then restart Bottles."
 msgstr "Steam Vrijeme izvođenja nije otkriveno. Instalirajte ga ili dodijelite Bottles pristup Steam datotekama, a zatim ponovo pokrenite Bottles."
 
@@ -4284,6 +4304,14 @@ msgstr "Wine okruženje se ne može duplirati."
 msgid "The container for \"{0}\" is unavailable."
 msgstr "Wine okruženje za \"{0}\" nije dostupna."
 
+#: bottles/frontend/views/bottle_preferences.py:744
+msgid "The controller settings could not be read."
+msgstr "Postavke kontrolera se ne mogu pročitati."
+
+#: bottles/frontend/views/bottle_preferences.py:776
+msgid "The controller settings could not be saved."
+msgstr "Postavke kontrolera se ne mogu sačuvati."
+
 #: bottles/frontend/widgets/library.py:229
 msgid "The cover image could not be opened."
 msgstr "Naslovna slika se ne može otvoriti."
@@ -4320,7 +4348,7 @@ msgstr "Novi sistem verzija Wine okruženje je stigao."
 msgid "The next container for this environment will take longer to create because Bottles must rebuild the template."
 msgstr "Kreiranje sljedeće Wine okruženja za ovo okruženje će trajati duže jer Bottles mora ponovo izgraditi predložak."
 
-#: bottles/frontend/views/bottle_preferences.py:570
+#: bottles/frontend/views/bottle_preferences.py:575
 msgid "The notes could not be saved."
 msgstr "Bilješke se ne mogu sačuvati."
 
@@ -4411,7 +4439,7 @@ msgstr "Ovo može uzrokovati gubitak podataka, oštećenje i kvar programa."
 msgid "This component is not installable offline because its files are not cached."
 msgstr "Ova komponenta se ne može instalirati van mreže jer njene datoteke nisu keširane."
 
-#: bottles/frontend/views/bottle_preferences.py:464
+#: bottles/frontend/views/bottle_preferences.py:469
 msgid "This container name is already in use."
 msgstr "Ovaj naziv Wine okruženja je već u upotrebi."
 
@@ -4423,11 +4451,11 @@ msgstr "Ovo bi moglo potrajati."
 msgid "This dependency is not compatible with this container architecture."
 msgstr "Ova zavisnost nije kompatibilna s ovom arhitekturom Wine okruženja."
 
-#: bottles/frontend/widgets/dependency.py:125
+#: bottles/frontend/widgets/dependency.py:124
 msgid "This dependency is not installable offline because its files are not cached."
 msgstr "Ova zavisnost se ne može instalirati van mreže jer njene datoteke nisu keširane."
 
-#: bottles/frontend/views/bottle_preferences.py:197 bottles/frontend/views/bottle_preferences.py:445 bottles/frontend/views/bottle_preferences.py:393
+#: bottles/frontend/views/bottle_preferences.py:199 bottles/frontend/views/bottle_preferences.py:450 bottles/frontend/views/bottle_preferences.py:398
 msgid "This feature is unavailable on your system."
 msgstr "Ova funkcija nije dostupna na vašem sistemu."
 
@@ -4475,9 +4503,13 @@ msgstr "Ovaj resurs nedostaje."
 msgid "This runner cannot create a 32-bit prefix. Select a 64-bit container."
 msgstr "Ovaj Pokretač ne može kreirati 32-bitni prefiks. Odaberite 64-bitni kontejner."
 
-#: bottles/frontend/views/bottle_preferences.py:821
+#: bottles/frontend/views/bottle_preferences.py:877
 msgid "This runner has no Esync, so it will use its default."
 msgstr "Ovaj Pokretač nema Esync, tako da će koristiti svoj default."
+
+#: bottles/frontend/views/bottle_preferences.py:888
+msgid "This runner has no NTsync support. Fsync will be used."
+msgstr "Ovaj Pokretač nema podršku za NTsync. Koristit će se Fsync."
 
 #: bottles/backend/managers/manager.py:705
 msgid "This runner is already provided by the system."
@@ -4524,7 +4556,7 @@ msgstr "Prag"
 msgid "Timestamp"
 msgstr "Vremenska oznaka"
 
-#: bottles/frontend/views/bottle_preferences.py:400
+#: bottles/frontend/views/bottle_preferences.py:405
 msgid "To add it, please run:"
 msgstr "Da biste ga dodali, pokrenite:"
 
@@ -4772,7 +4804,7 @@ msgstr "Statistika vremena upotrebe ne može se resetovati dok je \"{}\" pokrenu
 msgid "Usage time tracking is disabled."
 msgstr "Praćenje vremena upotrebe je onemogućeno."
 
-#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:354
+#: bottles/frontend/ui/details-bottle.blp:151 bottles/frontend/ui/details-preferences.blp:368
 msgid "Use WineBridge"
 msgstr "Koristite WineBridge"
 
@@ -4784,7 +4816,7 @@ msgstr "Koristite 64-bitnu aplikaciju Vulkan. Onemogućite druge Vulkan slojeve 
 msgid "Use a lighter model with a small quality reduction."
 msgstr "Koristite lakši model sa malim smanjenjem kvaliteta."
 
-#: bottles/frontend/ui/details-preferences.blp:324
+#: bottles/frontend/ui/details-preferences.blp:338
 msgid "Use a restricted/managed environment for this container."
 msgstr "Koristite ograničeno/upravljano okruženje za ovu Wine okruženje."
 
@@ -4952,7 +4984,7 @@ msgstr "ažuriranje WineBridge"
 msgid "WineBridge update failed"
 msgstr "ažuriranje WineBridge nije uspjelo"
 
-#: bottles/frontend/ui/details-preferences.blp:374 bottles/frontend/ui/dialog-launch-options.blp:143
+#: bottles/frontend/ui/details-preferences.blp:388 bottles/frontend/ui/dialog-launch-options.blp:143
 msgid "Working Directory"
 msgstr "Radni imenik"
 
@@ -5153,7 +5185,7 @@ msgstr "lsfg-vk"
 msgid "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0-or-later."
 msgstr "lsfg-vk 1.x: MIT.\nlsfg-vk 2.x: GPL-3.0 ili noviji."
 
-#: bottles/frontend/views/bottle_preferences.py:360
+#: bottles/frontend/views/bottle_preferences.py:365
 msgid "lsfg-vk only supports 64-bit Vulkan applications."
 msgstr "lsfg-vk podržava samo 64-bitne Vulkan aplikacije."
 
@@ -5283,7 +5315,7 @@ msgid "{reason} (x{evidence})"
 msgstr "{reason} (x{evidence})"
 
 #, python-brace-format
-#: bottles/frontend/views/bottle_preferences.py:198
+#: bottles/frontend/views/bottle_preferences.py:200
 msgid "{} To add this feature, please run"
 msgstr "{} Da biste dodali ovu funkciju, pokrenite"
 
