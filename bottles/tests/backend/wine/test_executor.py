@@ -1821,3 +1821,39 @@ def test_winecfg_reads_the_effective_windows_version(monkeypatch, output, expect
     if expected:
         assert result.data == expected
     assert calls == [{"args": "-v", "communicate": True, "capture_stderr": True, "action_name": "get_windows_version"}]
+
+
+@pytest.mark.parametrize("language, expected", [
+    ("sys", "en_US.UTF-8"),
+    ("zh_CN", "zh_CN.UTF-8"),
+    ("de_DE.ISO-8859-1", "de_DE.ISO-8859-1"),
+])
+@pytest.mark.parametrize("override", [None, "container", "program", "both"])
+def test_container_language_overrides_only_inherited_locale(
+    monkeypatch, local_runner, language, expected, override,
+):
+    monkeypatch.setenv("LC_ALL", "en_US.UTF-8")
+    command = WineCommand.__new__(WineCommand)
+    command.config = _make_config()
+    command.config.Runner = local_runner.identifier
+    command.config.Language = language
+    command.config.Parameters.use_runtime = False
+    command.config.Parameters.use_eac_runtime = False
+    command.config.Parameters.use_be_runtime = False
+    command.runner = shlex.quote(local_runner.wine_for_arch(command.config.Arch))
+    command.minimal = True
+    command.terminal = False
+    command.gamescope_activated = False
+    if override in ("container", "both"):
+        command.config.Environment_Variables["LC_ALL"] = "ja_JP.UTF-8"
+        expected = "ja_JP.UTF-8"
+    environment = {}
+    if override in ("program", "both"):
+        environment["LC_ALL"] = "ko_KR.UTF-8"
+        expected = "ko_KR.UTF-8"
+    monkeypatch.setattr(winecommand.GPUUtils, "get_gpu", lambda _self: {
+        "prime": {"discrete": None, "integrated": None}, "vendors": {},
+    })
+    monkeypatch.setattr(winecommand.DisplayUtils, "check_nvidia_device", lambda: None)
+
+    assert command.get_env(environment)["LC_ALL"] == expected
