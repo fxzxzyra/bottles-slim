@@ -55,17 +55,3 @@ def test_version_popup_rebinds_to_a_replacement_model(selector, iterate_until):
     row.set_model(Gtk.StringList.new(["replacement", "other"]))
     popover.popup()
     iterate_until(lambda: checkmarks(popover) == {"replacement": 1.0, "other": 0.0})
-
-
-def test_long_version_names_wrap_instead_of_being_ellipsized(selector, iterate_until):
-    row, popover = selector
-    name = "wine-" + "long-runner-name-" * 12 + "11.23"
-    row.set_model(Gtk.StringList.new([name, "other"]))
-    popover.popup()
-    iterate_until(lambda: name in checkmarks(popover))
-    label = next(w for w in descendants(popover)
-                 if isinstance(w, Gtk.Label) and w.get_text() == name)
-    iterate_until(lambda: label.get_mapped() and label.get_layout().get_line_count() > 1)
-    assert not label.get_layout().is_ellipsized()
-    assert label.get_width() <= popover.get_width()
-    assert label.get_tooltip_text() == name

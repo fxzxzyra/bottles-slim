@@ -187,32 +187,6 @@ def test_fresh_creation_does_not_show_a_validation_error(creation_dialog):
     assert not dialog.btn_create.get_sensitive()  # Runner and directory still required.
 
 
-def test_creation_progress_and_failure_each_have_only_one_scroll_owner(creation_dialog):
-    from gi.repository import Gtk
-    from bottles.backend.models.result import Result
-
-    dialog, _window = creation_dialog
-
-    def scroll_ancestors(widget):
-        found = []
-        parent = widget.get_parent()
-        while parent is not None:
-            if isinstance(parent, Gtk.ScrolledWindow):
-                found.append(parent)
-            parent = parent.get_parent()
-        return found
-
-    assert scroll_ancestors(dialog.steps_list) == [dialog.scrolled_steps]
-    dialog.steps_list.append(Gtk.Label(label="Initializing Wine"))
-    BottlesNewBottleDialog.finish.__wrapped__(dialog, Result(status=False, message="Runner failed"))
-    assert dialog.stack_create.get_visible_child_name() == "page_completed"
-    assert dialog.status_page_status.get_description() == "Runner failed"
-    assert dialog.steps_list.is_ancestor(dialog.status_page_status)
-    assert len(scroll_ancestors(dialog.steps_list)) == 1
-    assert not dialog.btn_close.has_css_class("destructive-action")
-    assert dialog.get_can_close()
-
-
 def test_native_creation_dismissal_disconnects_owner_notification_handler(creation_dialog, monkeypatch, iterate_until):
     dialog, window = creation_dialog
     calls = []

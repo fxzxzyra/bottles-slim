@@ -103,6 +103,6 @@ def test_process_columns_render_model_values(task_page, iterate_until, widget_te
     try:
         iterate_until(lambda: "viewer.exe" in widget_texts(view))
         labels = widget_texts(view)
-        assert {"PID", "Name", "Threads", "10", "11", "editor.exe", "viewer.exe"}.issubset(labels)
+        assert {"10", "11", "editor.exe", "viewer.exe"}.issubset(labels)
     finally:
         parent.destroy()

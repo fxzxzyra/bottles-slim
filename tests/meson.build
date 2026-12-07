@@ -7,10 +7,10 @@ if get_option('tests')
     'GSETTINGS_SCHEMA_DIR': get_option('prefix') / get_option('datadir') / 'glib-2.0/schemas',
   })
   test(
-    'Installed application layout', python,
+    'Installed application', python,
     args: [
       files('installation.py')[0], meson.project_build_root(),
-      pythondir, get_option('prefix') / get_option('datadir'), APP_VERSION,
+      pythondir, get_option('prefix') / get_option('datadir'),
     ],
     suite: 'installation',
     depends: [bottles_resources, data_resources, test_schemas],

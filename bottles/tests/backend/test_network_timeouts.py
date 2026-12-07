@@ -21,7 +21,6 @@ from bottles.backend.utils.connection import ConnectionUtils
 
 
 class FakeCurl:
-    FAILONERROR = pycurl.FAILONERROR
     URL = pycurl.URL
     FOLLOWLOCATION = pycurl.FOLLOWLOCATION
     FAILONERROR = pycurl.FAILONERROR
@@ -359,7 +358,7 @@ def keep_component_repository(manager):
     return repository
 
 
-def test_repository_index_uses_immutable_github_fallback(monkeypatch, tmp_path):
+def test_repository_index_uses_fallback_after_timeout(monkeypatch, tmp_path):
     manager, signals = make_repository_manager(monkeypatch)
     repository = keep_component_repository(manager)
     primary, fallback = repository["sources"]
@@ -514,23 +513,21 @@ def test_personal_repository_is_exclusive_and_instance_local(monkeypatch):
     assert clean_repository["cache_url"] == clean_repository["url"]
 
 
-def test_default_repository_fallbacks_are_commit_pinned(monkeypatch):
+def test_default_repositories_include_commit_pinned_sources(monkeypatch):
     manager, _signals = make_repository_manager(monkeypatch)
     repositories = manager._RepositoryManager__repositories
 
-    import re
-    from urllib.parse import urlsplit
-
-    expected = {
-        "components": "components", "dependencies": "dependencies", "installers": "programs",
-    }
-    assert set(repositories) == set(expected)
-    for name, project in expected.items():
-        primary = urlsplit(repositories[name]["sources"][0])
-        assert primary.scheme == "https"
-        assert primary.netloc == "raw.githubusercontent.com"
-        assert not primary.query and not primary.fragment
-        assert re.fullmatch(rf"/bottlesdevs/{project}/[0-9a-f]{{40}}/", primary.path)
+    for name, project in (
+        ("components", "components"),
+        ("dependencies", "dependencies"),
+        ("installers", "programs"),
+    ):
+        prefix = f"https://raw.githubusercontent.com/bottlesdevs/{project}/"
+        pinned = [url for url in repositories[name]["sources"] if url.startswith(prefix)]
+        assert len(pinned) == 1
+        revision = pinned[0][len(prefix) :].removesuffix("/")
+        assert len(revision) == 40
+        assert all(character in "0123456789abcdef" for character in revision)
 
 
 

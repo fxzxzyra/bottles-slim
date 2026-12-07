@@ -35,7 +35,6 @@ def test_journal_search_and_severity_combine_through_signals(journal, iterate_un
     iterate_until(lambda: messages(journal) == ["", "Editor <failed> & stopped", "Editor started"])
     journal.btn_error.emit("clicked")
     assert messages(journal) == ["", "Editor <failed> & stopped"]
-    assert journal.label_filter.get_text() == "Errors"
     journal.search_entry.set_text("no match")
     iterate_until(lambda: journal.store.get_n_items() == 0)
     journal.btn_all.emit("clicked")

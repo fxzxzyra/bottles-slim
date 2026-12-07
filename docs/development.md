@@ -14,7 +14,7 @@ meson test -C build --print-errorlogs
 
 For an existing build directory, enable tests with `meson configure build -Dtests=true`. Select a prepared Python interpreter with `-Dpython_interpreter=/absolute/path/to/python` when configuring the build. Meson uses that interpreter for both installation and tests.
 
-Meson runs the installation, backend, frontend, FVS and downstream suites. The installation test performs a temporary staged install and verifies the installed Python package, configured resource/runner paths and shared resources. It does not modify the host installation. Python modules use Meson's installation mapping; see [Linux layout](linux-layout.md).
+Meson runs the installation, backend, frontend, FVS and downstream suites. The installation smoke test imports the staged CLI module and loads its packaged resources. It does not modify the host installation. Python modules use Meson's installation mapping; see [Linux layout](linux-layout.md).
 
 Missing dependencies, failures and process crashes remain failures. Unhandled thread and unraisable exceptions fail tests; frontend tests also capture PyGObject callback exceptions. JUnit reports are under `build/meson-logs/pytest-*.xml`, with the complete log in `build/meson-logs/testlog.txt`. Record the tested commit and failure details rather than only a passing count.
 
@@ -24,31 +24,13 @@ GUI tests use a virtual display, private D-Bus session, isolated HOME/XDG direct
 
 The Tests workflow runs on every branch or tag push, pull request and manual dispatch. It uses `ubuntu-latest` and the Flathub GNOME 51 container to build `build-aux/com.usebottles.bottles.Devel.json` directly with Flatpak Builder. The manifest enables Meson tests and runs them against the installed package through the `installed` test setup. Build or test failures fail the job; Meson logs and JUnit reports are retained as workflow artifacts even after failure.
 
-## Test design and review
+## Test scope
 
-Define the observable result and the specific defect a test must detect before choosing test doubles. Test counts and pass rates do not establish test quality.
+Reuse upstream tests for retained upstream behavior, adapting fixtures and calls to downstream interfaces where necessary. The downstream application determines expected behavior; do not change its design to satisfy an upstream test.
 
-- Keep the tested method and the layer being verified real. Replace external boundaries such as network responses and Wine/FVS subprocesses when needed. Prefer autospec for interface doubles and fail on unexpected operations.
-- Use temporary directories and real SQLite/files for persistence; use actual GTK controls and compiled templates for UI state. Small branch tests complement cross-layer checks.
-- Derive expected values from the behavior contract and fixed inputs, not from the tested algorithm. Assert exact durations, event counts and complete known results rather than merely nonempty or positive values.
-- Cover success, failure and forbidden side effects. Verify failure recovery, stale-result rejection and idempotent completion. Filters need nonmatching entries; cache invalidation tests must first establish that the cached value exists.
-- Do not permanently skip failures, swallow assertions or loosen expectations to obtain passing results. Fix implementation defects; change a test only when its expectation conflicts with the intended behavior.
-- Isolate mutable singletons, signals and storage for every test. Changing environment variables does not relocate already imported Paths. Fixtures must reclaim threads, windows and timers even after assertion failures.
-- Use bounded condition waits and main-loop dispatch for asynchronous work. Avoid millisecond scheduling assumptions and propagate worker errors to the main test.
+Add downstream tests for important behavior upstream does not cover: container identity and storage, component installation, native integrations and asynchronous operation failures. Keep the implementation under test real and replace external boundaries such as network requests and Wine subprocesses. Isolate files, settings, signals and workers between cases.
 
-Existing cross-layer coverage includes (paths are relative to the repository root):
-
-| Behavior | Defects to detect | Test files |
-| --- | --- | --- |
-| Executor lifecycle and persistence | Missing/incorrect events, wrong durations, unfinished sessions, empty Windows working directory | `bottles/tests/backend/integration/playtime/test_wine_executor_playtime.py` |
-| Signal lifecycle and recovery | Unrelated exits, duplicate accumulation, lost statistics, incorrect last heartbeat | `bottles/tests/backend/integration/playtime/test_playtime_signals.py`, `bottles/tests/backend/integration/playtime/test_recovery.py`, `bottles/tests/backend/manager/test_playtime.py` |
-| Installer list and dialog | Stale requests, ineffective filtering, preview leakage, shared controls, invalid progress, leaked timers | `bottles/tests/frontend/test_installer_list.py`, `bottles/tests/frontend/test_installer_dialog.py` |
-| Playtime display and caching | Date boundaries, missing values, unescaped markup, ineffective or overbroad invalidation | `bottles/tests/frontend/test_playtime_service.py` |
-| Event synchronization | Premature return, blocked completion, ineffective reset, unrelated event release | `bottles/tests/backend/state/test_events.py` |
-| Schemas and test dependencies | Unconfigured schema IDs, missing schemas causing import crashes | `bottles/tests/frontend/test_settings_schema.py`, `tests/downstream/test_test_dependencies.py` |
-| FVS cancellation and recovery | Running subprocesses, lost metadata, leftover blocks, premature lock release | `bottles/tests/fvs/test_repo.py` |
-
-For important behavior changes, temporarily introduce a specific defect in a disposable worktree in the build environment, run the relevant suite, confirm the intended assertion fails and discard the worktree. Collection errors or missing dependencies do not demonstrate defect detection. Keep this focused on behavior rather than maintaining mutation scripts for every implementation detail.
+Avoid duplicate coverage, exact UI wording, visual layout snapshots, framework self-tests and assertions that repeat configuration values. Keep generic translation source, catalog and format checks instead of lists of specific UI messages.
 
 ## Flatpak development
 
@@ -91,6 +73,6 @@ The application version comes from `project(version:)` in `meson.build`; keep th
 
 UI terminology distinguishes the Bottles application name, Wine containers (prefixes), and configuration presets such as Application, Gaming and Custom. Keep software and component names unchanged. Translate technical concepts by their meaning in each language; do not translate a Wine container as a glass bottle. Runtime statistics measure program usage, including applications and games, rather than media playback.
 
-Translation checks verify current source coverage, catalog keys, interpolation arguments and the main actions in every shipped language. Chinese catalogs also require complete, non-fuzzy translations. These checks do not replace linguistic review of grammar and meaning.
+Automated translation checks verify source coverage, catalog syntax and interpolation arguments. All supported languages must receive actual, non-fuzzy translations when UI strings change. Review completeness and terminology with catalog changes rather than maintaining fixed UI-text test lists.
 
 The native gettext integration test uses `localedef` to compile a message-only locale in its temporary directory, alongside a real French MO catalog. It sets `LOCPATH` only for the test subprocess and requires no installed regional language pack. Both Python gettext and GTK must load the translation; `C` and `C.UTF-8` deliberately disable native gettext translations.

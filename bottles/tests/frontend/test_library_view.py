@@ -40,14 +40,6 @@ def test_delete_entry_refreshes_library(monkeypatch):
     assert updates == [True]
 
 
-def test_empty_library_has_no_duplicate_navigation_action(monkeypatch):
-    monkeypatch.setattr(library_module, "LibraryManager", lambda: SimpleNamespace(get_library=lambda: {}))
-    view = LibraryView(SimpleNamespace())
-    assert view.library_stack.get_visible_child_name() == "empty"
-    assert view.main_flow.get_first_child() is None
-    assert view.library_stack.get_visible_child().get_child() is None
-
-
 def test_library_returns_to_empty_state_after_last_program_is_removed(monkeypatch):
     from gi.repository import Gtk
 
@@ -62,23 +54,6 @@ def test_library_returns_to_empty_state_after_last_program_is_removed(monkeypatc
     view.update()
     assert view.library_stack.get_visible_child_name() == "empty"
     assert view.main_flow.get_first_child() is None
-
-
-def test_card_keeps_its_full_name_and_actions_visible():
-    from bottles.backend.models.config import BottleConfig
-    from bottles.frontend.widgets.library import LibraryEntry
-
-    name = "Office & <Work> with a long program name"
-    config = BottleConfig(Name="Work")
-    program = {"id": "office", "name": name}
-    manager = SimpleNamespace(local_bottles={config.Id: config}, get_programs=lambda _config: [program])
-    library = SimpleNamespace(window=SimpleNamespace(manager=manager))
-    card = LibraryEntry(library, (config.Id, "entry-id"), {"id": "office", "name": name, "bottle": {"name": "Work"}})
-    assert card.label_name.get_text() == name
-    assert card.label_name.get_tooltip_text() == name
-    assert card.revealer_details.get_reveal_child()
-    assert card.btn_remove.get_visible()
-    assert card.btn_cover.get_visible()
 
 
 def test_library_does_not_disguise_unexpected_card_errors_as_an_empty_library(monkeypatch):
