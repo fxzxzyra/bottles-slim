@@ -4,6 +4,8 @@ import importlib.util
 from pathlib import Path
 from types import SimpleNamespace
 
+import pytest
+
 SPEC = importlib.util.spec_from_file_location(
     "test_entry_point", Path(__file__).resolve().parents[2] / "tests/run.py"
 )
@@ -75,3 +77,35 @@ def test_preflight_rejects_outdated_ui_libraries(monkeypatch):
         "GI Gtk requires >= 4.10, found 4.8",
         "GI Adw requires >= 1.7, found 1.4",
     ]
+
+
+@pytest.mark.parametrize("display", [":97", ""])
+def test_test_entry_reuses_existing_display_and_isolates_session(monkeypatch, tmp_path, display):
+    import os
+
+    monkeypatch.setenv("DISPLAY", display)
+    monkeypatch.setenv("XAUTHORITY", "/tmp/test-display-auth")
+    monkeypatch.setenv("BOTTLES_TEST_RESOURCE", str(tmp_path / "installed.gresource"))
+    monkeypatch.setattr(entry.sys, "argv", [
+        "run.py", "--group", "downstream", "--build-root", str(tmp_path),
+    ])
+    calls = []
+    def launch(command, *, env, cwd):
+        calls.append(command)
+        expected = ["dbus-run-session", "--", entry.sys.executable]
+        if not display:
+            expected = ["xvfb-run", "-a", *expected]
+        assert command[:len(expected)] == expected
+        assert command[-1] == "--worker"
+        assert env["DISPLAY"] == display
+        assert env["XAUTHORITY"] == "/tmp/test-display-auth"
+        assert env["GSETTINGS_BACKEND"] == "memory"
+        assert env["LIBGL_ALWAYS_SOFTWARE"] == "1"
+        assert env["HOME"] != os.environ.get("HOME")
+        assert Path(env["HOME"]).is_dir()
+        assert Path(cwd).is_dir()
+        return 19
+    monkeypatch.setattr(entry.subprocess, "call", launch)
+
+    assert entry.main() == 19
+    assert len(calls) == 1

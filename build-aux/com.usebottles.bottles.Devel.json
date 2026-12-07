@@ -326,6 +326,12 @@
       "name": "bottles",
       "builddir": true,
       "buildsystem": "meson",
+      "build-options": {
+        "build-args": [
+          "--share=ipc",
+          "--socket=x11"
+        ]
+      },
       "config-opts": [
         "-Dprofile=development",
         "-Dtests=true"

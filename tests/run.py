@@ -190,11 +190,14 @@ def main() -> int:
         }
         for key, value in defaults.items():
             environment.setdefault(key, str(value))
-        return subprocess.call([
-            "xvfb-run", "-a", "dbus-run-session", "--", sys.executable,
+        command = [
+            "dbus-run-session", "--", sys.executable,
             str(Path(__file__).resolve()), "--group", args.group,
             "--build-root", str(build), "--worker",
-        ], env=environment, cwd=temporary)
+        ]
+        if not environment.get("DISPLAY"):
+            command = ["xvfb-run", "-a", *command]
+        return subprocess.call(command, env=environment, cwd=temporary)
 
 
 if __name__ == "__main__":

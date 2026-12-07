@@ -28,7 +28,11 @@ if get_option('tests')
       '\nPrepare requirements.txt, requirements.dev.txt and GI typelibs in this interpreter, or select a prepared interpreter with -Dpython_interpreter=/absolute/path/to/python.',
     )
   endif
-  find_program('xvfb-run', required: true)
+  display = run_command(
+    python, '-c', 'import os; print(os.environ.get("DISPLAY", ""))',
+    check: true,
+  ).stdout().strip()
+  find_program('xvfb-run', required: display == '')
   find_program('dbus-run-session', required: true)
   find_program('localedef', required: true)
   foreach group : ['backend', 'frontend', 'fvs', 'downstream']
