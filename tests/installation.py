@@ -51,7 +51,14 @@ def main():
             raise RuntimeError("The application name was translated or replaced")
         if any(value != name for key, value in entry.items() if key.startswith("name[")):
             raise RuntimeError("A localized desktop name replaces the Bottles brand")
-        environment = dict(os.environ, PYTHONPATH=str(staged_package))
+        staged_schemas = stage / (data_root / "glib-2.0/schemas").relative_to("/")
+        subprocess.run([
+            "glib-compile-schemas", "--strict", str(staged_schemas),
+        ], check=True)
+        environment = dict(
+            os.environ, PYTHONPATH=str(staged_package),
+            GSETTINGS_SCHEMA_DIR=str(staged_schemas), GSETTINGS_BACKEND="memory",
+        )
         subprocess.run([
             sys.executable, "-c",
             "from pathlib import Path; import bottles; "
