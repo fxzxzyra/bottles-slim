@@ -10,7 +10,7 @@ if get_option('tests')
     'Installed application layout', python,
     args: [
       files('installation.py')[0], meson.project_build_root(),
-      pythondir, get_option('prefix') / get_option('datadir'),
+      pythondir, get_option('prefix') / get_option('datadir'), APP_VERSION,
     ],
     suite: 'installation',
     depends: [bottles_resources, data_resources, test_schemas],

@@ -11,7 +11,8 @@ import tempfile
 
 
 def main():
-    build, package_root, data_root = map(Path, sys.argv[1:])
+    build, package_root, data_root = map(Path, sys.argv[1:4])
+    expected_version = sys.argv[4]
     resources = data_root / "bottles/resources"
     runners = data_root / "bottles/runners"
     with tempfile.TemporaryDirectory(prefix="bottles-installation-") as directory:
@@ -70,17 +71,18 @@ def main():
             "assert Path(bottles.__file__).resolve() == Path(sys.argv[1]).resolve(); "
             "assert params.PKGDATADIR == sys.argv[2]; "
             "assert params.SYSTEM_RUNNERS_DIR == sys.argv[3]; "
-            "assert params.APP_VERSION == frontend.APP_VERSION; "
+            "assert params.APP_VERSION == frontend.APP_VERSION == sys.argv[4]; "
             "assert '@' not in frontend.APP_ID + frontend.APP_VERSION",
             str(staged_package / "bottles/__init__.py"), str(resources), str(runners),
+            expected_version,
         ], cwd=stage, env=environment, check=True)
         version = subprocess.check_output([
             sys.executable, "-m", "bottles.frontend.cli.cli", "--version",
         ], cwd=stage, env=environment, text=True).strip()
-        if version != "Bottles " + json.loads(subprocess.check_output([
-            "meson", "introspect", "--projectinfo", str(build),
-        ], text=True))["version"]:
-            raise RuntimeError("The installed CLI reports an incorrect application version")
+        if version != "Bottles " + expected_version:
+            raise RuntimeError(
+                f"Installed CLI version mismatch: expected 'Bottles {expected_version}', got {version!r}"
+            )
 
 
 if __name__ == "__main__":
