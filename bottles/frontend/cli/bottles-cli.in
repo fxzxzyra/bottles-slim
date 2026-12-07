@@ -1,0 +1,10 @@
+#!@PYTHON@
+
+import sys
+
+sys.path.insert(1, "@pythondir@")
+
+from bottles.frontend.cli.cli import main
+
+if __name__ == "__main__":
+    main()

@@ -1,6 +1,4 @@
-#!@PYTHON@
-
-# cli.in
+# cli.py
 #
 # Copyright 2020 mirkobrombin <brombin94@gmail.com>
 #
@@ -32,14 +30,6 @@ import gi
 warnings.filterwarnings("ignore")  # suppress GTK warnings
 gi.require_version("Gtk", "4.0")
 
-APP_VERSION = "@APP_VERSION@"
-pkgdatadir = "@pkgdatadir@"
-# noinspection DuplicatedCode
-gresource_path = f"{pkgdatadir}/bottles.gresource"
-sys.path.insert(1, "@pythondir@")
-
-signal.signal(signal.SIGINT, signal.SIG_DFL)
-
 # ruff: noqa: E402
 from gi.repository import Gio
 
@@ -69,7 +59,7 @@ from bottles.backend.wine.wineserver import WineServer
 from bottles.backend.wine.winecommand import WineCommand
 from bottles.backend.wine.winepath import WinePath
 from bottles.frontend.cli.utils import serialize_arguments
-from bottles.frontend.params import APP_ID
+from bottles.frontend.params import APP_ID, APP_VERSION
 
 
 # noinspection DuplicatedCode
@@ -985,5 +975,10 @@ class CLI:
         sys.stdout.write("Re-generate after every bottle change.\n")
 
 
+def main():
+    signal.signal(signal.SIGINT, signal.SIG_DFL)
+    CLI()
+
+
 if __name__ == "__main__":
-    cli = CLI()
+    main()

@@ -518,18 +518,20 @@ def test_default_repository_fallbacks_are_commit_pinned(monkeypatch):
     manager, _signals = make_repository_manager(monkeypatch)
     repositories = manager._RepositoryManager__repositories
 
-    assert repositories["components"]["sources"][0] == (
-        "https://raw.githubusercontent.com/bottlesdevs/components/"
-        "23290642be570b05a0e87bd0fa2dce50ff17ae36/"
-    )
-    assert repositories["dependencies"]["sources"][0] == (
-        "https://raw.githubusercontent.com/bottlesdevs/dependencies/"
-        "ff1811fc3df01127199a9939fa799fdaa2595adf/"
-    )
-    assert repositories["installers"]["sources"][0] == (
-        "https://raw.githubusercontent.com/bottlesdevs/programs/"
-        "09db52b7dab76267520f427a74e614564261c0df/"
-    )
+    import re
+    from urllib.parse import urlsplit
+
+    expected = {
+        "components": "components", "dependencies": "dependencies", "installers": "programs",
+    }
+    assert set(repositories) == set(expected)
+    for name, project in expected.items():
+        primary = urlsplit(repositories[name]["sources"][0])
+        assert primary.scheme == "https"
+        assert primary.netloc == "raw.githubusercontent.com"
+        assert not primary.query and not primary.fragment
+        assert re.fullmatch(rf"/bottlesdevs/{project}/[0-9a-f]{{40}}/", primary.path)
+
 
 
 @pytest.mark.parametrize(

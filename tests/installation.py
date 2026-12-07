@@ -27,6 +27,13 @@ def main():
         expected_init = str(package_root / "bottles/__init__.py")
         if expected_init not in installed.values():
             raise RuntimeError("Bottles package is absent from Python's installation mapping")
+        source_root = Path(__file__).resolve().parents[1]
+        for source in (source_root / "bottles").rglob("*.py"):
+            relative = source.relative_to(source_root)
+            if "tests" in relative.parts or relative == Path("bottles/frontend/bottles.py"):
+                continue
+            if not (staged_package / relative).is_file():
+                raise RuntimeError(f"Missing installed Python module: {relative}")
         for name in ("bottles.gresource", "data.gresource", "eagle-intel.sqlite", "eagle.yar"):
             if not (staged_resources / name).is_file():
                 raise RuntimeError(f"Missing installed resource: {name}")
@@ -50,7 +57,9 @@ def main():
             "from pathlib import Path; import bottles; "
             "from bottles.backend import params; "
             "from bottles.frontend import params as frontend; "
+            "from bottles.frontend.cli import cli; "
             "import sys; "
+            "assert Path(cli.__file__).resolve() == Path(sys.argv[1]).parent / 'frontend/cli/cli.py'; "
             "assert Path(bottles.__file__).resolve() == Path(sys.argv[1]).resolve(); "
             "assert params.PKGDATADIR == sys.argv[2]; "
             "assert params.SYSTEM_RUNNERS_DIR == sys.argv[3]; "
@@ -58,6 +67,13 @@ def main():
             "assert '@' not in frontend.APP_ID + frontend.APP_VERSION",
             str(staged_package / "bottles/__init__.py"), str(resources), str(runners),
         ], cwd=stage, env=environment, check=True)
+        version = subprocess.check_output([
+            sys.executable, "-m", "bottles.frontend.cli.cli", "--version",
+        ], cwd=stage, env=environment, text=True).strip()
+        if version != "Bottles " + json.loads(subprocess.check_output([
+            "meson", "introspect", "--projectinfo", str(build),
+        ], text=True))["version"]:
+            raise RuntimeError("The installed CLI reports an incorrect application version")
 
 
 if __name__ == "__main__":
